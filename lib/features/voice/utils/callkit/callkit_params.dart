@@ -32,7 +32,7 @@ CallKitParams buildVoiceCallKitParams({
   return CallKitParams(
     id: callKitId,
     nameCaller: display.nameCaller,
-    appName: 'Fluxer',
+    appName: 'Horizont',
     avatar: display.avatar,
     handle: display.handle,
     type: kVoiceCallKitAudioType,
@@ -99,7 +99,7 @@ CallKitParams buildIncomingCallRingParams({
   return CallKitParams(
     id: callKitId,
     nameCaller: display.nameCaller,
-    appName: 'Fluxer',
+    appName: 'Horizont',
     avatar: display.avatar,
     handle: display.handle,
     type: kVoiceCallKitAudioType,

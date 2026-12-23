@@ -7,13 +7,13 @@
         "ar" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "مشاركة إلى Fluxer"
+            "value" : "مشاركة إلى Horizont"
           }
         },
         "bg" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Сподели във Fluxer"
+            "value" : "Сподели във Horizont"
           }
         },
         "cs" : {
@@ -25,43 +25,43 @@
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Del til Fluxer"
+            "value" : "Del til Horizont"
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "An Fluxer senden"
+            "value" : "An Horizont senden"
           }
         },
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Κοινοποίηση στο Fluxer"
+            "value" : "Κοινοποίηση στο Horizont"
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Share to Fluxer"
+            "value" : "Share to Horizont"
           }
         },
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Share to Fluxer"
+            "value" : "Share to Horizont"
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Compartir en Fluxer"
+            "value" : "Compartir en Horizont"
           }
         },
         "es-419" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Compartir en Fluxer"
+            "value" : "Compartir en Horizont"
           }
         },
         "fi" : {
@@ -73,25 +73,25 @@
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Partager sur Fluxer"
+            "value" : "Partager sur Horizont"
           }
         },
         "he" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "שיתוף ל-Fluxer"
+            "value" : "שיתוף ל-Horizont"
           }
         },
         "hi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Fluxer पर शेयर करें"
+            "value" : "Horizont पर शेयर करें"
           }
         },
         "hr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Dijeli u Fluxer"
+            "value" : "Dijeli u Horizont"
           }
         },
         "hu" : {
@@ -103,109 +103,109 @@
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Bagikan ke Fluxer"
+            "value" : "Bagikan ke Horizont"
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Condividi su Fluxer"
+            "value" : "Condividi su Horizont"
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Fluxerに共有"
+            "value" : "Horizontに共有"
           }
         },
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Fluxer로 공유"
+            "value" : "Horizont로 공유"
           }
         },
         "lt" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Bendrinti per Fluxer"
+            "value" : "Bendrinti per Horizont"
           }
         },
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Del til Fluxer"
+            "value" : "Del til Horizont"
           }
         },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Delen via Fluxer"
+            "value" : "Delen via Horizont"
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Udostępnij w Fluxer"
+            "value" : "Udostępnij w Horizont"
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Compartilhar no Fluxer"
+            "value" : "Compartilhar no Horizont"
           }
         },
         "ro" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Trimite în Fluxer"
+            "value" : "Trimite în Horizont"
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Отправить в Fluxer"
+            "value" : "Отправить в Horizont"
           }
         },
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Dela till Fluxer"
+            "value" : "Dela till Horizont"
           }
         },
         "th" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "แชร์ไปยัง Fluxer"
+            "value" : "แชร์ไปยัง Horizont"
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Fluxer'a Paylaş"
+            "value" : "Horizont'a Paylaş"
           }
         },
         "uk" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Поділитися у Fluxer"
+            "value" : "Поділитися у Horizont"
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Chia sẻ lên Fluxer"
+            "value" : "Chia sẻ lên Horizont"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "分享到 Fluxer"
+            "value" : "分享到 Horizont"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "分享到 Fluxer"
+            "value" : "分享到 Horizont"
           }
         }
       }

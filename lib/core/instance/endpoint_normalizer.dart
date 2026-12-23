@@ -112,8 +112,7 @@ bool passkeysSupportedFor(String apiBaseUrl) {
   if (passkeysUnavailableOnPlatform) {
     return false;
   }
-  return defaultTargetPlatform != TargetPlatform.iOS ||
-      const InstanceEndpointNormalizer().isOfficialInstanceInput(apiBaseUrl);
+  return defaultTargetPlatform != TargetPlatform.iOS;
 }
 
 const List<String> _localNetworkHostSuffixes = <String>[

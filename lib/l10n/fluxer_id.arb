@@ -1081,7 +1081,7 @@
         "placeholders": {
             "productName": {
                 "type": "String",
-                "example": "Plutonium"
+                "example": "Premium"
             }
         }
     },
@@ -1094,7 +1094,7 @@
             },
             "productName": {
                 "type": "String",
-                "example": "Plutonium"
+                "example": "Premium"
             }
         }
     },
@@ -1107,7 +1107,7 @@
             },
             "productName": {
                 "type": "String",
-                "example": "Plutonium"
+                "example": "Premium"
             }
         }
     },
@@ -1120,7 +1120,7 @@
             },
             "productName": {
                 "type": "String",
-                "example": "Plutonium"
+                "example": "Premium"
             }
         }
     },
@@ -1133,7 +1133,7 @@
             },
             "productName": {
                 "type": "String",
-                "example": "Plutonium"
+                "example": "Premium"
             }
         }
     },
@@ -1180,7 +1180,7 @@
         "placeholders": {
             "productName": {
                 "type": "String",
-                "example": "Plutonium"
+                "example": "Premium"
             }
         }
     },
@@ -1230,11 +1230,11 @@
     },
     "giftVisionaryCannotRedeemTitle": "Tidak dapat menukarkan hadiah ini",
     "@giftVisionaryCannotRedeemTitle": {
-        "description": "Error modal title when a Visionary user cannot redeem Plutonium."
+        "description": "Error modal title when a Visionary user cannot redeem Premium."
     },
-    "giftVisionaryCannotRedeemMessage": "Akun Visionary tidak dapat menukarkan hadiah Plutonium. Salin tautannya untuk membagikannya dengan teman saja.",
+    "giftVisionaryCannotRedeemMessage": "Akun Visionary tidak dapat menukarkan hadiah Premium. Salin tautannya untuk membagikannya dengan teman saja.",
     "@giftVisionaryCannotRedeemMessage": {
-        "description": "Error modal body when a Visionary user cannot redeem Plutonium."
+        "description": "Error modal body when a Visionary user cannot redeem Premium."
     },
     "giftCopyLink": "Salin tautan hadiah",
     "@giftCopyLink": {
@@ -1941,7 +1941,7 @@
     "@emojiCategoryFlags": {
         "description": "Flags category."
     },
-    "emojiPlutoniumUpsellText": "Buka {emojiCount} dari {communityCount} dengan Plutonium.",
+    "emojiPlutoniumUpsellText": "Buka {emojiCount} dari {communityCount} dengan Premium.",
     "@emojiPlutoniumUpsellText": {
         "description": "Upsell banner text in emoji picker for non-premium users.",
         "placeholders": {
@@ -1955,7 +1955,7 @@
     },
     "emojiPlutoniumUpsellDismiss": "Jangan tampilkan ini lagi",
     "@emojiPlutoniumUpsellDismiss": {
-        "description": "Dismiss link on the Plutonium upsell banner."
+        "description": "Dismiss link on the Premium upsell banner."
     },
     "emojiPlutoniumUpsellCustomEmoji": "{count, plural, =1{1 emoji kustom} other{{count} emoji kustom}}",
     "@emojiPlutoniumUpsellCustomEmoji": {
@@ -2073,11 +2073,11 @@
     "@imageFileTooLarge": {
         "description": "Error when a selected image exceeds the maximum file size."
     },
-    "animatedAvatarsRequirePlutonium": "Avatar animasi memerlukan Plutonium",
+    "animatedAvatarsRequirePlutonium": "Avatar animasi memerlukan Premium",
     "@animatedAvatarsRequirePlutonium": {
         "description": "Toast shown when non-premium user tries uploading animated avatar."
     },
-    "animatedBannersRequirePlutonium": "Banner animasi memerlukan Plutonium",
+    "animatedBannersRequirePlutonium": "Banner animasi memerlukan Premium",
     "@animatedBannersRequirePlutonium": {
         "description": "Toast shown when non-premium user tries uploading animated banner."
     },
@@ -2173,7 +2173,7 @@
     "@customTagIsTemporary": {
         "description": "Title for the temporary tag warning sheet."
     },
-    "customTagTemporaryBodyWithDate": "Tag 4 digit kustom Anda hanya tersedia selama langganan Plutonium Anda aktif. Saat langganan Anda berakhir pada {date}, tag Anda akan kembali ke nomor yang ditetapkan secara acak setelah masa tenggang 3 hari.",
+    "customTagTemporaryBodyWithDate": "Tag 4 digit kustom Anda hanya tersedia selama langganan Premium Anda aktif. Saat langganan Anda berakhir pada {date}, tag Anda akan kembali ke nomor yang ditetapkan secara acak setelah masa tenggang 3 hari.",
     "@customTagTemporaryBodyWithDate": {
         "description": "Warning body when premium subscription has a known expiry date.",
         "placeholders": {
@@ -2182,7 +2182,7 @@
             }
         }
     },
-    "customTagTemporaryBody": "Tag 4 digit kustom Anda hanya tersedia selama langganan Plutonium Anda aktif. Saat langganan Anda berakhir, tag Anda akan kembali ke nomor yang ditetapkan secara acak setelah masa tenggang 3 hari.",
+    "customTagTemporaryBody": "Tag 4 digit kustom Anda hanya tersedia selama langganan Premium Anda aktif. Saat langganan Anda berakhir, tag Anda akan kembali ke nomor yang ditetapkan secara acak setelah masa tenggang 3 hari.",
     "@customTagTemporaryBody": {
         "description": "Warning body when premium subscription expiry date is unknown."
     },
@@ -2190,11 +2190,11 @@
     "@iUnderstandContinue": {
         "description": "Button to acknowledge a warning and proceed."
     },
-    "premiumWarningPendingDiscriminator": "Jika Anda menyimpan nama pengguna ini, tag 4 digit kustom Anda akan kembali menjadi nomor acak saat langganan Plutonium Anda berakhir. Jika langganan Anda gagal diperpanjang, Anda akan memiliki masa tenggang 3 hari sebelum tag berubah.",
+    "premiumWarningPendingDiscriminator": "Jika Anda menyimpan nama pengguna ini, tag 4 digit kustom Anda akan kembali menjadi nomor acak saat langganan Premium Anda berakhir. Jika langganan Anda gagal diperpanjang, Anda akan memiliki masa tenggang 3 hari sebelum tag berubah.",
     "@premiumWarningPendingDiscriminator": {
         "description": "Warning shown when premium user is about to change their discriminator."
     },
-    "premiumWarningActiveDiscriminator": "Tag 4 digit kustom Anda (#{discriminator}) aktif selama langganan Plutonium Anda aktif. Jika langganan Anda berakhir atau gagal diperpanjang setelah masa tenggang 3 hari, tag Anda akan kembali menjadi nomor acak.",
+    "premiumWarningActiveDiscriminator": "Tag 4 digit kustom Anda (#{discriminator}) aktif selama langganan Premium Anda aktif. Jika langganan Anda berakhir atau gagal diperpanjang setelah masa tenggang 3 hari, tag Anda akan kembali menjadi nomor acak.",
     "@premiumWarningActiveDiscriminator": {
         "description": "Warning shown when premium user already has a custom discriminator.",
         "placeholders": {
@@ -2205,7 +2205,7 @@
     },
     "premiumUpsellCustomizeTag": "Sesuaikan tag 4 digit Anda atau simpan saat mengganti nama pengguna Anda",
     "@premiumUpsellCustomizeTag": {
-        "description": "Upsell text encouraging non-premium users to get Plutonium for tag customization."
+        "description": "Upsell text encouraging non-premium users to get Premium for tag customization."
     },
     "fluxerTagUpdated": "Nama pengguna diperbarui",
     "@fluxerTagUpdated": {
@@ -2239,9 +2239,9 @@
     "@changeFluxerTag": {
         "description": "Button label to open the username change flow."
     },
-    "customizeTagWithPlutoniumTooltip": "Sesuaikan tag 4 digit Anda (#{discriminator}) sesuka hati dengan Plutonium",
+    "customizeTagWithPlutoniumTooltip": "Sesuaikan tag 4 digit Anda (#{discriminator}) sesuka hati dengan Premium",
     "@customizeTagWithPlutoniumTooltip": {
-        "description": "Tooltip on the Plutonium upsell button next to the username button.",
+        "description": "Tooltip on the Premium upsell button next to the username button.",
         "placeholders": {
             "discriminator": {
                 "type": "String"
@@ -2252,7 +2252,7 @@
     "@changeUsernameAndTagHint": {
         "description": "Hint text below the username buttons."
     },
-    "customTagSubscriptionWarning": "Tag kustom Anda (#{discriminator}) terikat pada langganan Plutonium Anda dan akan kembali menjadi tag acak jika kedaluwarsa.",
+    "customTagSubscriptionWarning": "Tag kustom Anda (#{discriminator}) terikat pada langganan Premium Anda dan akan kembali menjadi tag acak jika kedaluwarsa.",
     "@customTagSubscriptionWarning": {
         "description": "Warning shown when user has a premium discriminator that is not lifetime.",
         "placeholders": {
@@ -2321,38 +2321,38 @@
     "@emojiPickerTitle": {
         "description": "Title for the emoji picker sheet."
     },
-    "plutoniumBadgePrivacyTitle": "Privasi Lencana Plutonium",
+    "plutoniumBadgePrivacyTitle": "Privasi Lencana Premium",
     "@plutoniumBadgePrivacyTitle": {
         "description": "Heading for the premium badge privacy settings section."
     },
-    "plutoniumBadgePrivacyDescription": "Atur cara lencana Plutonium Anda ditampilkan kepada orang lain",
+    "plutoniumBadgePrivacyDescription": "Atur cara lencana Premium Anda ditampilkan kepada orang lain",
     "@plutoniumBadgePrivacyDescription": {
         "description": "Subheading for the premium badge privacy settings section."
     },
-    "hidePlutoniumBadgeLabel": "Sembunyikan lencana Plutonium sepenuhnya",
+    "hidePlutoniumBadgeLabel": "Sembunyikan lencana Premium sepenuhnya",
     "@hidePlutoniumBadgeLabel": {
-        "description": "Label for the toggle to hide the Plutonium badge."
+        "description": "Label for the toggle to hide the Premium badge."
     },
-    "hidePlutoniumBadgeDescription": "Sembunyikan lencana Plutonium Anda sepenuhnya dari pengguna lain",
+    "hidePlutoniumBadgeDescription": "Sembunyikan lencana Premium Anda sepenuhnya dari pengguna lain",
     "@hidePlutoniumBadgeDescription": {
-        "description": "Description for the toggle to hide the Plutonium badge."
+        "description": "Description for the toggle to hide the Premium badge."
     },
-    "hidePlutoniumPurchaseDate": "Sembunyikan tanggal pembelian Plutonium",
+    "hidePlutoniumPurchaseDate": "Sembunyikan tanggal pembelian Premium",
     "@hidePlutoniumPurchaseDate": {
-        "description": "Label for the toggle to hide the Plutonium purchase date."
+        "description": "Label for the toggle to hide the Premium purchase date."
     },
-    "hidePlutoniumPurchaseDateWithDate": "Sembunyikan tanggal pembelian Plutonium ({date})",
+    "hidePlutoniumPurchaseDateWithDate": "Sembunyikan tanggal pembelian Premium ({date})",
     "@hidePlutoniumPurchaseDateWithDate": {
-        "description": "Label for the toggle to hide the Plutonium purchase date, showing the actual date.",
+        "description": "Label for the toggle to hide the Premium purchase date, showing the actual date.",
         "placeholders": {
             "date": {
                 "type": "String"
             }
         }
     },
-    "hidePurchaseDateDescription": "Hapus saat Anda pertama kali membeli Plutonium dari lencana Anda",
+    "hidePurchaseDateDescription": "Hapus saat Anda pertama kali membeli Premium dari lencana Anda",
     "@hidePurchaseDateDescription": {
-        "description": "Description for the toggle to hide the Plutonium purchase date."
+        "description": "Description for the toggle to hide the Premium purchase date."
     },
     "maskVisionaryAsSubscription": "Samarkan Visionary sebagai langganan",
     "@maskVisionaryAsSubscription": {
@@ -2379,21 +2379,21 @@
     "@hideVisionaryIdDescription": {
         "description": "Description for the toggle to hide the Visionary ID badge."
     },
-    "avatarDescriptionNonPremium": "JPEG, PNG, WebP. Maks 10MB. Rekomendasi: 512×512px. Avatar animasi (GIF) memerlukan Plutonium.",
+    "avatarDescriptionNonPremium": "JPEG, PNG, WebP. Maks 10MB. Rekomendasi: 512×512px. Avatar animasi (GIF) memerlukan Premium.",
     "@avatarDescriptionNonPremium": {
-        "description": "Avatar helper text for non-premium users, mentioning Plutonium requirement for animated avatars."
+        "description": "Avatar helper text for non-premium users, mentioning Premium requirement for animated avatars."
     },
     "bannerPlutoniumUpsell": "Sesuaikan profil Anda dengan gambar banner statis atau animasi agar profil Anda menonjol.",
     "@bannerPlutoniumUpsell": {
         "description": "Upsell text shown in place of banner upload for non-premium users."
     },
-    "getPlutonium": "Dapatkan Plutonium",
+    "getPlutonium": "Dapatkan Premium",
     "@getPlutonium": {
-        "description": "Button label for the Plutonium upsell call-to-action."
+        "description": "Button label for the Premium upsell call-to-action."
     },
-    "plutoniumNotAvailableTitle": "Plutonium",
+    "plutoniumNotAvailableTitle": "Premium",
     "@plutoniumNotAvailableTitle": {
-        "description": "Title for the Plutonium not-available-yet bottom sheet."
+        "description": "Title for the Premium not-available-yet bottom sheet."
     },
     "profilePreviewLabel": "Pratinjau",
     "@profilePreviewLabel": {
@@ -2440,7 +2440,7 @@
     "@communityNicknameLabel": {
         "description": "Label for the community nickname field"
     },
-    "perGuildPremiumUpsellText": "Menyesuaikan banner, warna aksen, dan bio untuk masing-masing komunitas memerlukan Plutonium. Nama panggilan, avatar, dan kata ganti komunitas gratis untuk semua orang. Avatar animasi memerlukan Plutonium.",
+    "perGuildPremiumUpsellText": "Menyesuaikan banner, warna aksen, dan bio untuk masing-masing komunitas memerlukan Premium. Nama panggilan, avatar, dan kata ganti komunitas gratis untuk semua orang. Avatar animasi memerlukan Premium.",
     "@perGuildPremiumUpsellText": {
         "description": "Upsell text for per-guild premium features"
     },
@@ -3277,7 +3277,7 @@
     },
     "userProfilePremiumSubscriberSinceTooltip": "Pelanggan {premiumProductFullName} sejak {date}",
     "@userProfilePremiumSubscriberSinceTooltip": {
-        "description": "Badge label with a date in the user profile badges popout. Preserve {premiumProductFullName} and {date}; they are inserted by code. premiumProductFullName is the instance product name followed by its premium product name, for example Fluxer Plutonium. In English, keep \"subscriber since\" lowercase. Other locales should use natural local capitalization.",
+        "description": "Badge label with a date in the user profile badges popout. Preserve {premiumProductFullName} and {date}; they are inserted by code. premiumProductFullName is the instance product name followed by its premium product name, for example Premium. In English, keep \"subscriber since\" lowercase. Other locales should use natural local capitalization.",
         "placeholders": {
             "premiumProductFullName": {
                 "type": "String"
@@ -4339,7 +4339,7 @@
     },
     "systemDmComposerBarrier": "Pengumuman sistem dari staf {productName}. Kamu tidak bisa membalas di sini.",
     "@systemDmComposerBarrier": {
-        "description": "Read-only system DM barrier message. productName is the Fluxer product name.",
+        "description": "Read-only system DM barrier message. productName is the Horizont product name.",
         "placeholders": {
             "productName": {
                 "type": "String"
@@ -5048,7 +5048,7 @@
     "@connectionRemoveFailed": {
         "description": "Toast shown when the delete request fails."
     },
-    "connectionTokenSavedToast": "Fluxer-verifikasi tersimpan",
+    "connectionTokenSavedToast": "Horizont-verifikasi tersimpan",
     "@connectionTokenSavedToast": {
         "description": "Toast shown after the token file is saved successfully."
     },
@@ -5308,7 +5308,7 @@
     },
     "lookAndFeelCollapseDMsLabel": "Ringkas DM ke Folder",
     "@lookAndFeelCollapseDMsLabel": {
-        "description": "Toggle label — collapse unread DMs into the Fluxer button folder."
+        "description": "Toggle label — collapse unread DMs into the Horizont button folder."
     },
     "lookAndFeelCollapseDMsDescription": "Jika diaktifkan, DM yang belum dibaca di bilah sisi guild akan diciutkan ke dalam folder pada tombol {productName}. Klik tombol {productName} saat berada di halaman DM untuk memperluas atau menciutkan folder.",
     "@lookAndFeelCollapseDMsDescription": {
@@ -5877,7 +5877,7 @@
     },
     "accessibilityReducedMotionOverrideLabel": "Kurangi gerakan",
     "@accessibilityReducedMotionOverrideLabel": {
-        "description": "Toggle label for reducing motion in Fluxer."
+        "description": "Toggle label for reducing motion in Horizont."
     },
     "accessibilityReducedMotionOverrideSyncedDescription": "Nonaktifkan animasi dan transisi. Saat ini mengikuti pengaturan sistemmu.",
     "@accessibilityReducedMotionOverrideSyncedDescription": {
@@ -6858,7 +6858,7 @@
     },
     "characterCounterRemainingPlutoniumUpsell": "{remaining} karakter tersisa. Dapatkan {productName} untuk menulis hingga {premiumMaxLength} karakter.",
     "@characterCounterRemainingPlutoniumUpsell": {
-        "description": "Character counter tooltip with a Plutonium upsell when nearing the limit.",
+        "description": "Character counter tooltip with a Premium upsell when nearing the limit.",
         "placeholders": {
             "remaining": {
                 "type": "int"
@@ -7840,7 +7840,7 @@
         "placeholders": {
             "productName": {
                 "type": "String",
-                "example": "Fluxer"
+                "example": "Horizont"
             }
         }
     },
@@ -8511,7 +8511,7 @@
     },
     "addGuildImportTemplateInvalid": "Data templat komunitas tidak valid atau rusak.",
     "@addGuildImportTemplateInvalid": {
-        "description": "API error when Fluxer rejects the imported community template payload."
+        "description": "API error when Horizont rejects the imported community template payload."
     },
     "chatMessageRemoveAllReactionsConfirmTitle": "Hapus semua reaksi",
     "@chatMessageRemoveAllReactionsConfirmTitle": {
@@ -10286,26 +10286,26 @@
     "@userSettingsNavSecurityLogin": {
         "description": "User settings navigation item for security and login settings."
     },
-    "userSettingsNavFluxerPlutonium": "Fluxer Plutonium",
+    "userSettingsNavFluxerPlutonium": "Premium",
     "@userSettingsNavFluxerPlutonium": {
-        "description": "User settings navigation item for Fluxer Plutonium subscription settings."
+        "description": "User settings navigation item for Premium subscription settings."
     },
     "userSettingsNavGiftsAndCodes": "Hadiah",
     "@userSettingsNavGiftsAndCodes": {
         "description": "User settings navigation item for gifts and promo codes."
     },
     "giftSettingsClaimAccountTitle": "Klaim akunmu",
-    "giftSettingsClaimAccountDescription": "Klaim akun Anda untuk menukarkan atau mengelola kode hadiah Plutonium.",
+    "giftSettingsClaimAccountDescription": "Klaim akun Anda untuk menukarkan atau mengelola kode hadiah Premium.",
     "giftSettingsRedeemTitle": "Tukarkan hadiah",
-    "giftSettingsRedeemDescription": "Masukkan kode hadiah untuk menukarkan Plutonium ke akun Anda.",
+    "giftSettingsRedeemDescription": "Masukkan kode hadiah untuk menukarkan Premium ke akun Anda.",
     "giftSettingsRedeemPlaceholder": "Masukkan kode hadiah…",
     "giftSettingsRedeemButton": "Tukarkan",
-    "giftSettingsRedeemSuccess": "Hadiah berhasil ditukarkan. Nikmati Plutonium Anda.",
+    "giftSettingsRedeemSuccess": "Hadiah berhasil ditukarkan. Nikmati Premium Anda.",
     "giftSettingsPurchasedTitle": "Hadiah yang dibeli",
-    "giftSettingsPurchasedDescription": "Kelola kode hadiah Plutonium yang telah Anda beli. Bagikan URL hadiah kepada seseorang yang spesial atau tukarkan untuk diri Anda sendiri!",
+    "giftSettingsPurchasedDescription": "Kelola kode hadiah Premium yang telah Anda beli. Bagikan URL hadiah kepada seseorang yang spesial atau tukarkan untuk diri Anda sendiri!",
     "giftSettingsEmptyTitle": "Belum ada hadiah",
-    "giftSettingsEmptyDescription": "Beli hadiah Plutonium dari tab Plutonium untuk dibagikan kepada teman.",
-    "giftSettingsGoToPlutonium": "Buka Plutonium",
+    "giftSettingsEmptyDescription": "Beli hadiah Premium dari tab Premium untuk dibagikan kepada teman.",
+    "giftSettingsGoToPlutonium": "Buka Premium",
     "giftSettingsLoadFailedTitle": "Gagal memuat inventaris hadiah",
     "giftSettingsLoadFailedDescription": "Coba lagi nanti.",
     "giftSettingsTryAgain": "Coba lagi",
@@ -10342,8 +10342,8 @@
     "premiumMonthly": "Bulanan",
     "premiumYearly": "Tahunan",
     "premiumBuyGift": "Beli hadiah",
-    "premiumScrollPrompt": "Gulir ke bawah untuk melihat semua keuntungan yang disertakan dengan Plutonium",
-    "premiumFreeVsPlutonium": "Gratis vs Plutonium",
+    "premiumScrollPrompt": "Gulir ke bawah untuk melihat semua keuntungan yang disertakan dengan Premium",
+    "premiumFreeVsPlutonium": "Gratis vs Premium",
     "premiumFreeColumn": "Gratis",
     "premiumGiftBannerOne": "Anda punya kode hadiah baru yang menunggu!",
     "premiumGiftBannerMany": "Anda punya {count} kode hadiah baru yang menunggu!",
@@ -10396,13 +10396,13 @@
             }
         }
     },
-    "premiumGiftGraceEnded": "Waktu gratis Anda telah berakhir. Berlangganan untuk melanjutkan Plutonium.",
+    "premiumGiftGraceEnded": "Waktu gratis Anda telah berakhir. Berlangganan untuk melanjutkan Premium.",
     "@premiumGiftGraceEnded": {
-        "description": "Plutonium settings summary line shown during the grace period after gifted Plutonium time runs out."
+        "description": "Premium settings summary line shown during the grace period after gifted Premium time runs out."
     },
     "premiumGiftTimeAddedAfterSubscription": "Anda akan dikenakan biaya sekarang. Sisa waktu hadiah Anda ditambahkan setelah periode berbayar Anda, jadi tidak ada yang terbuang.",
     "@premiumGiftTimeAddedAfterSubscription": {
-        "description": "Note next to the subscription plans when the user still has gifted Plutonium time left."
+        "description": "Note next to the subscription plans when the user still has gifted Premium time left."
     },
     "premiumComparisonFeatureColumn": "Fitur",
     "premiumDisclaimerRefund": "Pengembalian dana mandiri tersedia dalam 3 hari setelah pembayaran, sekali setiap 30 hari. Mengembalikan dana langganan akan membatalkannya. Pembeli di UE/EEA melepaskan hak penarikan 14 hari saat checkout untuk mengakses konten segera. Gunakan tombol pengembalian dana dalam aplikasi, bukan tolak bayar. Tolak bayar dapat membatasi akunmu secara permanen. Stripe menangani pembayaran dengan aman. Kami tidak pernah melihat nomor kartu lengkapmu.",
@@ -10413,11 +10413,11 @@
     "premiumPlanUnavailable": "Paket ini tidak tersedia. Hubungi dukungan.",
     "premiumPlanUnavailableSelfHosted": "Paket ini tidak tersedia. Hubungi administrator instance ini.",
     "@premiumPlanUnavailableSelfHosted": {
-        "description": "Error shown on a self-hosted instance when the selected Plutonium plan is not available. Names no support mailbox."
+        "description": "Error shown on a self-hosted instance when the selected Premium plan is not available. Names no support mailbox."
     },
     "premiumDistributionPriceNote": "Harga di versi aplikasi ini sedikit lebih tinggi karena {percent} dari setiap pembayaran digunakan untuk biaya distribusinya.",
     "@premiumDistributionPriceNote": {
-        "description": "Note under the Plutonium plan prices in app builds whose prices include an extra charge for the place the app was installed from. percent is a formatted percentage such as 5%.",
+        "description": "Note under the Premium plan prices in app builds whose prices include an extra charge for the place the app was installed from. percent is a formatted percentage such as 5%.",
         "placeholders": {
             "percent": {
                 "type": "String"
@@ -10425,7 +10425,7 @@
         }
     },
     "premiumCompletePaymentTitle": "Selesaikan pembayaran",
-    "premiumCompletePaymentBody": "Anda sekarang diarahkan ke Stripe untuk menyelesaikan pembayaran. Kembali ke Fluxer setelah selesai.",
+    "premiumCompletePaymentBody": "Anda sekarang diarahkan ke Stripe untuk menyelesaikan pembayaran. Kembali ke Horizont setelah selesai.",
     "premiumChoosePaymentMethodTitle": "Pilih metode pembayaran",
     "premiumPixPaymentPromptDescription": "Bayar dengan Pix otomatis untuk mengotorisasi tagihan berulang langsung dari bank Brasil Anda. Atau pilih gunakan kartu untuk memasukkan kartu kredit di layar Stripe berikutnya.",
     "premiumUsePix": "Gunakan Pix",
@@ -10437,7 +10437,7 @@
     "premiumAlreadyVisionaryTitle": "Kamu sudah menjadi Visionary",
     "premiumAlreadyVisionaryBody": "Visionary sudah mencakup akses permanen, jadi langganan berulang tidak diperlukan. Kamu masih bisa membeli hadiah untuk orang lain.",
     "premiumExistingSubscriptionTitle": "Langganan sudah ada",
-    "premiumExistingSubscriptionBody": "Kami menemukan langganan Fluxer Plutonium yang sudah ada untuk akun ini. Kelola di portal penagihan aman untuk memperbarui detail pembayaran atau memeriksa status perpanjangan. Jika baru saja membayar, tunggu sebentar dan buka kembali halaman ini.",
+    "premiumExistingSubscriptionBody": "Kami menemukan langganan Premium yang sudah ada untuk akun ini. Kelola di portal penagihan aman untuk memperbarui detail pembayaran atau memeriksa status perpanjangan. Jika baru saja membayar, tunggu sebentar dan buka kembali halaman ini.",
     "premiumPurchasesDisabledTitle": "Pembelian tidak tersedia",
     "premiumPurchasesDisabledBody": "Pembelian dinonaktifkan untuk akun ini. Hubungi {supportEmail} jika ini terlihat salah.",
     "@premiumPurchasesDisabledBody": {
@@ -10452,8 +10452,8 @@
     "@premiumPurchasesDisabledBodySelfHosted": {
         "description": "Shown on a self-hosted instance when purchases are disabled for the account. Names no email address."
     },
-    "premiumClaimAccountToPurchase": "Klaim akun Anda untuk membeli Fluxer Plutonium.",
-    "premiumVerifyEmailToPurchase": "Anda perlu memverifikasi email Anda sebelum dapat membeli Fluxer Plutonium.",
+    "premiumClaimAccountToPurchase": "Klaim akun Anda untuk membeli Premium.",
+    "premiumVerifyEmailToPurchase": "Anda perlu memverifikasi email Anda sebelum dapat membeli Premium.",
     "premiumPerkCommunities": "Komunitas",
     "premiumPerkMessageCharacterLimit": "Batas karakter pesan",
     "premiumPerkFileUploadSize": "Ukuran unggahan file",
@@ -10492,8 +10492,8 @@
     "storePlutoniumHighlightsMore": "Dan lainnya",
     "storePlutoniumRenewsThroughPlay": "Diperbarui secara otomatis melalui Google Play sampai Anda membatalkan.",
     "storePlutoniumRenewsThroughAppStore": "Diperbarui secara otomatis melalui App Store sampai Anda membatalkan.",
-    "storePlutoniumAlreadySubscribed": "Anda sudah memiliki langganan Fluxer Plutonium.",
-    "storePlutoniumWaiting": "Pembelian diterima. Plutonium akan muncul di sini setelah aktif.",
+    "storePlutoniumAlreadySubscribed": "Anda sudah memiliki langganan Premium.",
+    "storePlutoniumWaiting": "Pembelian diterima. Premium akan muncul di sini setelah aktif.",
     "storePlutoniumVisionaryStatus": "Visionary sudah termasuk akses permanen, jadi langganan berulang tidak diperlukan.",
     "userSettingsNavPrivacyDashboard": "Dasbor Privasi",
     "@userSettingsNavPrivacyDashboard": {
@@ -10713,7 +10713,7 @@
         "placeholders": {
             "productName": {
                 "type": "String",
-                "example": "Fluxer"
+                "example": "Horizont"
             }
         }
     },
@@ -10735,7 +10735,7 @@
         "placeholders": {
             "productName": {
                 "type": "String",
-                "example": "Fluxer"
+                "example": "Horizont"
             }
         }
     },
@@ -11027,9 +11027,9 @@
     },
     "notificationsPushRelaySectionTitle": "Relai notifikasi push",
     "@notificationsPushRelaySectionTitle": {
-        "description": "Notification settings section title for the Fluxer push relay."
+        "description": "Notification settings section title for the Horizont push relay."
     },
-    "notificationsPushRelaySectionDescription": "{pushProvider} hanya mengirim notifikasi push lewat layanannya sendiri, jadi notifikasi untuk perangkat ini melewati relai Fluxer.",
+    "notificationsPushRelaySectionDescription": "{pushProvider} hanya mengirim notifikasi push lewat layanannya sendiri, jadi notifikasi untuk perangkat ini melewati relai Horizont.",
     "@notificationsPushRelaySectionDescription": {
         "description": "Notification settings section description explaining why the push relay exists.",
         "placeholders": {
@@ -11038,9 +11038,9 @@
             }
         }
     },
-    "notificationsPushRelayConsentLabel": "Gunakan relai push Fluxer",
+    "notificationsPushRelayConsentLabel": "Gunakan relai push Horizont",
     "@notificationsPushRelayConsentLabel": {
-        "description": "Toggle label for agreeing to the Fluxer push relay on this device."
+        "description": "Toggle label for agreeing to the Horizont push relay on this device."
     },
     "notificationsPushRelayConsentDescription": "Menonaktifkan ini menghapus pendaftaran push perangkat ini, sehingga perangkat berhenti menerima notifikasi push.",
     "@notificationsPushRelayConsentDescription": {
@@ -11048,9 +11048,9 @@
     },
     "pushRelayConsentTitle": "Relai notifikasi push",
     "@pushRelayConsentTitle": {
-        "description": "Title of the one-time Fluxer push relay consent sheet."
+        "description": "Title of the one-time Horizont push relay consent sheet."
     },
-    "pushRelayConsentDescription": "{pushProvider} hanya mengirim notifikasi push lewat layanannya sendiri, jadi notifikasi untuk perangkat ini melewati relai Fluxer.",
+    "pushRelayConsentDescription": "{pushProvider} hanya mengirim notifikasi push lewat layanannya sendiri, jadi notifikasi untuk perangkat ini melewati relai Horizont.",
     "@pushRelayConsentDescription": {
         "description": "Subtitle of the push relay consent sheet explaining why the relay exists.",
         "placeholders": {
@@ -11348,7 +11348,7 @@
     "@userSettingsNavAppLogs": {
         "description": "User settings navigation item for in-app logs."
     },
-    "userSettingsNavFluxerAppPrivacyPolicy": "Kebijakan privasi aplikasi Fluxer",
+    "userSettingsNavFluxerAppPrivacyPolicy": "Kebijakan privasi aplikasi Horizont",
     "userSettingsNavDeveloperTools": "Alat pengembang",
     "@userSettingsNavDeveloperTools": {
         "description": "User settings navigation item for staff developer tools."
@@ -11600,25 +11600,25 @@
     "@instanceUrlLabel": {
         "description": "Label for the self-hosted instance URL input on the login screen."
     },
-    "instanceUrlPlaceholder": "Masukkan URL instance (contoh: fluxer.com)",
+    "instanceUrlPlaceholder": "Masukkan URL instance (contoh: chat.horizontmc.eu)",
     "@instanceUrlPlaceholder": {
         "description": "Placeholder for the self-hosted instance URL input."
     },
-    "instanceUrlHelper": "Gunakan fluxer.com untuk instance resmi, atau URL persis dari instance yang di-host sendiri.",
+    "instanceUrlHelper": "Gunakan chat.horizontmc.eu untuk instance resmi, atau URL persis dari instance yang di-host sendiri.",
     "@instanceUrlHelper": {
         "description": "Helper text explaining official vs self-hosted instance URLs."
     },
-    "resetToDefaultInstance": "Atur ulang ke Fluxer",
+    "resetToDefaultInstance": "Atur ulang ke Horizont",
     "@resetToDefaultInstance": {
-        "description": "Tooltip for the button that resets the instance URL to the official Fluxer instance."
+        "description": "Tooltip for the button that resets the instance URL to the official Horizont instance."
     },
     "instanceConnect": "Sambungkan",
     "@instanceConnect": {
-        "description": "Button label to connect to a custom Fluxer instance."
+        "description": "Button label to connect to a custom Horizont instance."
     },
     "instanceConnecting": "Menyambungkan…",
     "@instanceConnecting": {
-        "description": "Status text while discovering a custom Fluxer instance."
+        "description": "Status text while discovering a custom Horizont instance."
     },
     "instanceConnectFailed": "Gagal terhubung ke instance",
     "@instanceConnectFailed": {
@@ -11643,7 +11643,7 @@
     },
     "changeInstance": "Ubah",
     "@changeInstance": {
-        "description": "Link to change the connected Fluxer instance."
+        "description": "Link to change the connected Horizont instance."
     },
     "instanceConnectionRequired": "Hubungkan ke instance untuk masuk",
     "@instanceConnectionRequired": {
@@ -15245,7 +15245,7 @@
     "@homeQuickActionDms": {
         "description": "Home screen quick action that opens Direct Messages."
     },
-    "assistantNeedsLogin": "Buka Fluxer dan masuk terlebih dahulu.",
+    "assistantNeedsLogin": "Buka Horizont dan masuk terlebih dahulu.",
     "@assistantNeedsLogin": {
         "description": "Siri/Shortcuts result when the user is logged out."
     },
@@ -15253,7 +15253,7 @@
     "@assistantNotInVoice": {
         "description": "Siri/Shortcuts result when mute or leave runs with no live call."
     },
-    "assistantNotFound": "Fluxer tidak dapat menemukan itu.",
+    "assistantNotFound": "Horizont tidak dapat menemukan itu.",
     "@assistantNotFound": {
         "description": "Siri/Shortcuts result when a friend, channel, or community cannot be resolved."
     },
@@ -15261,7 +15261,7 @@
     "@assistantDmsDisabled": {
         "description": "Siri/Shortcuts result when DM actions are blocked by instance config."
     },
-    "assistantFailed": "Fluxer tidak dapat menyelesaikan itu.",
+    "assistantFailed": "Horizont tidak dapat menyelesaikan itu.",
     "@assistantFailed": {
         "description": "Siri/Shortcuts fallback when an assistant command fails."
     },
@@ -15278,7 +15278,7 @@
             }
         }
     },
-    "assistantOkOpened": "Membuka Fluxer.",
+    "assistantOkOpened": "Membuka Horizont.",
     "lookAndFeelChatWallpaperTitle": "Wallpaper Obrolan",
     "@lookAndFeelChatWallpaperTitle": {
         "description": "Look and Feel section title for chat wallpaper presets."
@@ -16192,7 +16192,7 @@
     },
     "notificationsPushDeliveryRelayOff": "Nonaktif",
     "@notificationsPushDeliveryRelayOff": {
-        "description": "Fluxer relay is required but not enabled for this device."
+        "description": "Horizont relay is required but not enabled for this device."
     },
     "appIconAndroidChangeConfirm": "Ubah ikon",
     "@appIconAndroidChangeConfirm": {
@@ -17648,7 +17648,7 @@
     },
     "storePlutoniumRestorePurchases": "Pulihkan pembelian",
     "@storePlutoniumRestorePurchases": {
-        "description": "Button on the iOS Plutonium store page that restores App Store subscriptions bought with the same Apple ID."
+        "description": "Button on the iOS Premium store page that restores App Store subscriptions bought with the same Apple ID."
     },
     "notificationsPushDeliveryProviderLabel": "Penyedia push",
     "@notificationsPushDeliveryProviderLabel": {
@@ -17674,17 +17674,17 @@
     "@notificationsPushDeliveryGatewayLabel": {
         "description": "Label for the UnifiedPush gateway host on notification settings."
     },
-    "notificationsPushDeliveryRelayLabel": "Relai Fluxer Push",
+    "notificationsPushDeliveryRelayLabel": "Relai Horizont Push",
     "@notificationsPushDeliveryRelayLabel": {
-        "description": "Label for Fluxer Push relay status on notification settings."
+        "description": "Label for Horizont Push relay status on notification settings."
     },
     "notificationsPushDeliveryRelayInUse": "Digunakan",
     "@notificationsPushDeliveryRelayInUse": {
-        "description": "Fluxer relay is active for this device."
+        "description": "Horizont relay is active for this device."
     },
     "notificationsPushDeliveryRelayNotUsed": "Tidak digunakan",
     "@notificationsPushDeliveryRelayNotUsed": {
-        "description": "This push provider does not use the Fluxer relay."
+        "description": "This push provider does not use the Horizont relay."
     },
     "appIconSectionDescriptionAndroid": "Pilih ikon yang muncul di layar utama Anda. Mengganti ikon akan memulai ulang aplikasi.",
     "@appIconSectionDescriptionAndroid": {
@@ -17694,7 +17694,7 @@
     "@appIconAndroidChangeTitle": {
         "description": "Title for the confirmation sheet before changing the app icon on Android."
     },
-    "appIconAndroidChangeDescription": "Fluxer akan dimulai ulang untuk menerapkan ikon layar utama yang baru.",
+    "appIconAndroidChangeDescription": "Horizont akan dimulai ulang untuk menerapkan ikon layar utama yang baru.",
     "@appIconAndroidChangeDescription": {
         "description": "Body for the confirmation sheet before changing the app icon on Android."
     },
@@ -17722,13 +17722,13 @@
     "@appIconOptionGreyscaleBrutalist": {
         "description": "App icon option for the greyscale brutalist alternate icon."
     },
-    "advancedCrashReportingSectionDescription": "Bantu Fluxer memperbaiki bug di aplikasi ini dengan membagikan data crash dan performa. Fitur ini nonaktif secara default.",
+    "advancedCrashReportingSectionDescription": "Bantu Horizont memperbaiki bug di aplikasi ini dengan membagikan data crash dan performa. Fitur ini nonaktif secara default.",
     "@advancedCrashReportingSectionDescription": {
-        "description": "Advanced settings section description for opt-in crash and performance reporting, which is off until the user turns it on. Keep the name Fluxer as is. Fluxer is the company that runs the error tracker."
+        "description": "Advanced settings section description for opt-in crash and performance reporting, which is off until the user turns it on. Keep the name Horizont as is. Horizont is the company that runs the error tracker."
     },
-    "advancedCrashReportingDescription": "Laporan dikirim ke pelacak error Fluxer, bahkan saat Anda masuk ke instance lain. Laporan ditautkan ke ID acak untuk instalasi ini dan tidak menyertakan ID akun Anda, nama instance, atau isi pesan.",
+    "advancedCrashReportingDescription": "Laporan dikirim ke pelacak error Horizont, bahkan saat Anda masuk ke instance lain. Laporan ditautkan ke ID acak untuk instalasi ini dan tidak menyertakan ID akun Anda, nama instance, atau isi pesan.",
     "@advancedCrashReportingDescription": {
-        "description": "Toggle description for crash and performance reporting. Reports always go to the error tracker run by Fluxer, the company, never to the instance the user is signed in to, and leave out instance names, IDs and message content. Keep the name Fluxer as is."
+        "description": "Toggle description for crash and performance reporting. Reports always go to the error tracker run by Horizont, the company, never to the instance the user is signed in to, and leave out instance names, IDs and message content. Keep the name Horizont as is."
     },
     "observabilityReportingConsentTitle": "Bantu perbaiki crash",
     "@observabilityReportingConsentTitle": {
@@ -17750,13 +17750,13 @@
     },
     "userSettingsGiveFeedback": "Beri masukan",
     "@userSettingsGiveFeedback": {
-        "description": "User settings navigation action to open the Fluxer feedback site."
+        "description": "User settings navigation action to open the Horizont feedback site."
     },
     "instanceInvalidDiscoveryResponse": "Tidak dapat membaca konfigurasi instance ini. Periksa alamatnya lalu coba lagi.",
     "@instanceInvalidDiscoveryResponse": {
         "description": "Error when the instance discovery document cannot be parsed."
     },
-    "instanceOutdatedForClient": "Versi instance ini sudah terlalu lama untuk aplikasi ini. Minta pengelola {domain} untuk memperbarui Fluxer.",
+    "instanceOutdatedForClient": "Versi instance ini sudah terlalu lama untuk aplikasi ini. Minta pengelola {domain} untuk memperbarui Horizont.",
     "@instanceOutdatedForClient": {
         "description": "Error when the instance api_code_version is below what this client requires.",
         "placeholders": {
@@ -17765,7 +17765,7 @@
             }
         }
     },
-    "instanceRequiresNewerClient": "{domain} menjalankan versi Fluxer yang lebih baru daripada aplikasi ini. Perbarui aplikasi, lalu coba lagi.",
+    "instanceRequiresNewerClient": "{domain} menjalankan versi Horizont yang lebih baru daripada aplikasi ini. Perbarui aplikasi, lalu coba lagi.",
     "@instanceRequiresNewerClient": {
         "description": "Error when the instance speaks a protocol generation this client does not support.",
         "placeholders": {
@@ -18438,7 +18438,7 @@
     "@animatedImageUseStatic": {
         "description": "Body of the dialog shown when an animated image can't be used on this account."
     },
-    "gatewayOfflineToast": "Kamu sedang offline. Fluxer akan terhubung kembali saat kamu online lagi.",
+    "gatewayOfflineToast": "Kamu sedang offline. Horizont akan terhubung kembali saat kamu online lagi.",
     "@gatewayOfflineToast": {
         "description": "Banner shown instead of the reconnecting message when the device has no network connection. The app keeps showing cached content and reconnects on its own."
     },
@@ -18660,9 +18660,9 @@
     "@stickerPickerNoResultsBody": {
         "description": "Body shown in the sticker picker when the search matches nothing."
     },
-    "stickerPlutoniumUpsellText": "Buka {stickerCount} dari {communityCount} dengan Plutonium.",
+    "stickerPlutoniumUpsellText": "Buka {stickerCount} dari {communityCount} dengan Premium.",
     "@stickerPlutoniumUpsellText": {
-        "description": "Upsell banner text in the sticker picker for users without Plutonium. {stickerCount} is a sticker count label and {communityCount} is a community count label.",
+        "description": "Upsell banner text in the sticker picker for users without Premium. {stickerCount} is a sticker count label and {communityCount} is a community count label.",
         "placeholders": {
             "stickerCount": {
                 "type": "String"
@@ -18762,9 +18762,9 @@
     "@operatorPassHideCount": {
         "description": "Switch to hide Operator Pass count on the badge."
     },
-    "plutoniumNotSoldHere": "Plutonium tidak dapat dibeli di versi aplikasi ini.",
+    "plutoniumNotSoldHere": "Premium tidak dapat dibeli di versi aplikasi ini.",
     "@plutoniumNotSoldHere": {
-        "description": "Body of the sheet shown when someone taps a Plutonium upsell in a build that does not sell Plutonium, and the message on the Plutonium page when purchases are off in this build."
+        "description": "Body of the sheet shown when someone taps a Premium upsell in a build that does not sell Premium, and the message on the Premium page when purchases are off in this build."
     },
     "sudoEmailCodeSend": "Kirim kode ke email saya",
     "@sudoEmailCodeSend": {
@@ -18862,13 +18862,13 @@
     "@dangerZoneDeleteNowConfirmBody": {
         "description": "Body of the confirmation sheet after tapping \"Delete now\"."
     },
-    "dangerZoneDeleteAppStoreBilling": "Langganan Plutonium-mu ditagih oleh Apple. Menghapus akun tidak membatalkannya, jadi batalkan dulu di App Store.",
+    "dangerZoneDeleteAppStoreBilling": "Langganan Premium-mu ditagih oleh Apple. Menghapus akun tidak membatalkannya, jadi batalkan dulu di App Store.",
     "@dangerZoneDeleteAppStoreBilling": {
-        "description": "Notice in the delete account sheet when the Plutonium subscription was bought in the App Store."
+        "description": "Notice in the delete account sheet when the Premium subscription was bought in the App Store."
     },
-    "dangerZoneDeleteGooglePlayBilling": "Langganan Plutonium-mu ditagih oleh Google Play. Menghapus akun tidak membatalkannya, jadi batalkan dulu di Google Play.",
+    "dangerZoneDeleteGooglePlayBilling": "Langganan Premium-mu ditagih oleh Google Play. Menghapus akun tidak membatalkannya, jadi batalkan dulu di Google Play.",
     "@dangerZoneDeleteGooglePlayBilling": {
-        "description": "Notice in the delete account sheet when the Plutonium subscription was bought in Google Play."
+        "description": "Notice in the delete account sheet when the Premium subscription was bought in Google Play."
     },
     "dangerZoneDeleteOwnsCommunitiesList": "Kamu memiliki komunitas-komunitas ini. Hapus masing-masing, atau serahkan ke anggota lain, sebelum kamu menghapus akunmu.",
     "@dangerZoneDeleteOwnsCommunitiesList": {
@@ -18890,7 +18890,7 @@
     "@matureMediaMinorLockedLabel": {
         "description": "Shown on blurred sensitive media when the account belongs to a minor, in place of the reveal button."
     },
-    "matureContentAppLockedBody": "Konten 18+ nonaktif di iPhone dan iPad. Untuk melihat komunitas dan saluran bertanda 18+ di sini, buka Fluxer di web atau desktop, buka \"Privasi\" di pengaturanmu, lalu aktifkan \"Izinkan konten 18+ di iPhone dan iPad\".",
+    "matureContentAppLockedBody": "Konten 18+ nonaktif di iPhone dan iPad. Untuk melihat komunitas dan saluran bertanda 18+ di sini, buka Horizont di web atau desktop, buka \"Privasi\" di pengaturanmu, lalu aktifkan \"Izinkan konten 18+ di iPhone dan iPad\".",
     "@matureContentAppLockedBody": {
         "description": "Body of the gate shown in place of an 18+ community or channel in the iOS app when the account has not allowed 18+ content on the web. The quoted labels must match the web app's Privacy tab and switch."
     },
@@ -18898,15 +18898,15 @@
     "@matureMessageHiddenPreview": {
         "description": "Shown instead of a message preview in the inbox, mentions, saved messages and the DM list when 18+ content is not available to the account or device."
     },
-    "ageRangeUnderMinimumTitle": "Fluxer tidak tersedia untuk akun ini",
+    "ageRangeUnderMinimumTitle": "Horizont tidak tersedia untuk akun ini",
     "@ageRangeUnderMinimumTitle": {
         "description": "Title of the full-screen page shown on iPhone and iPad when the age range shared by the Apple Account is under 13."
     },
-    "ageRangeUnderMinimumBody": "Rentang usia yang dibagikan oleh Apple Account-mu di bawah 13 tahun. Fluxer hanya untuk orang berusia 13 tahun ke atas.",
+    "ageRangeUnderMinimumBody": "Rentang usia yang dibagikan oleh Apple Account-mu di bawah 13 tahun. Horizont hanya untuk orang berusia 13 tahun ke atas.",
     "@ageRangeUnderMinimumBody": {
         "description": "Body of the full-screen page shown on iPhone and iPad when the age range shared by the Apple Account is under 13."
     },
-    "sensitiveContentAppLockedHint": "Untuk memilih \"Tampilkan\" di sini, buka Fluxer di web atau desktop, buka \"Privasi\" di pengaturanmu, lalu aktifkan \"Izinkan konten 18+ di iPhone dan iPad\".",
+    "sensitiveContentAppLockedHint": "Untuk memilih \"Tampilkan\" di sini, buka Horizont di web atau desktop, buka \"Privasi\" di pengaturanmu, lalu aktifkan \"Izinkan konten 18+ di iPhone dan iPad\".",
     "@sensitiveContentAppLockedHint": {
         "description": "Hint under the sensitive content settings in the iOS app when the account has not allowed 18+ content on the web. The quoted labels must match the web app's labels."
     },
@@ -19033,49 +19033,49 @@
     "storePlutoniumManageHeading": "Langgananmu",
     "storePlutoniumAppleEula": "Ketentuan Penggunaan standar Apple (EULA)",
     "@storePlutoniumAppleEula": {
-        "description": "Link under the iOS Plutonium buttons to Apple's standard end user licence agreement."
+        "description": "Link under the iOS Premium buttons to Apple's standard end user licence agreement."
     },
-    "storePlutoniumRestoreDone": "Langganan Plutonium-mu telah dipulihkan.",
+    "storePlutoniumRestoreDone": "Langganan Premium-mu telah dipulihkan.",
     "@storePlutoniumRestoreDone": {
-        "description": "Toast after \"Restore purchases\" on the iOS Plutonium page found and restored a subscription."
+        "description": "Toast after \"Restore purchases\" on the iOS Premium page found and restored a subscription."
     },
-    "storePlutoniumRestoreNothing": "Tidak ada langganan Plutonium yang bisa dipulihkan untuk Apple Account ini.",
+    "storePlutoniumRestoreNothing": "Tidak ada langganan Premium yang bisa dipulihkan untuk Apple Account ini.",
     "@storePlutoniumRestoreNothing": {
-        "description": "Toast after \"Restore purchases\" on the iOS Plutonium page found nothing to restore."
+        "description": "Toast after \"Restore purchases\" on the iOS Premium page found nothing to restore."
     },
     "storePlutoniumRestoreFailed": "Tidak dapat memulihkan pembelian. Coba lagi sebentar lagi.",
     "@storePlutoniumRestoreFailed": {
-        "description": "Toast when \"Restore purchases\" on the iOS Plutonium page failed."
+        "description": "Toast when \"Restore purchases\" on the iOS Premium page failed."
     },
-    "storePlutoniumOwnedByOtherAccount": "Apple Account di perangkat ini sudah membayar Plutonium untuk akun Fluxer lain.",
+    "storePlutoniumOwnedByOtherAccount": "Apple Account di perangkat ini sudah membayar Premium untuk akun Horizont lain.",
     "@storePlutoniumOwnedByOtherAccount": {
-        "description": "Shown on the iOS Plutonium page when the App Store subscription on this device belongs to another Fluxer account."
+        "description": "Shown on the iOS Premium page when the App Store subscription on this device belongs to another Horizont account."
     },
-    "storePlutoniumClaimFailedTitle": "Plutonium tidak ditambahkan",
+    "storePlutoniumClaimFailedTitle": "Premium tidak ditambahkan",
     "@storePlutoniumClaimFailedTitle": {
-        "description": "Title of the dialog shown when the App Store confirmed a purchase but the server refused to add Plutonium."
+        "description": "Title of the dialog shown when the App Store confirmed a purchase but the server refused to add Premium."
     },
-    "storePlutoniumClaimFailedBody": "App Store telah mengonfirmasi pembelianmu, tetapi Plutonium tidak dapat ditambahkan ke akun ini. Ketuk \"Pulihkan pembelian\" untuk mencoba lagi, atau hubungi dukungan jika masih tidak berhasil.",
+    "storePlutoniumClaimFailedBody": "App Store telah mengonfirmasi pembelianmu, tetapi Premium tidak dapat ditambahkan ke akun ini. Ketuk \"Pulihkan pembelian\" untuk mencoba lagi, atau hubungi dukungan jika masih tidak berhasil.",
     "@storePlutoniumClaimFailedBody": {
-        "description": "Body of the dialog shown when the App Store confirmed a purchase but the server refused to add Plutonium."
+        "description": "Body of the dialog shown when the App Store confirmed a purchase but the server refused to add Premium."
     },
-    "storePlutoniumApprovalPending": "Pembelianmu sedang menunggu persetujuan. Plutonium akan ditambahkan ke akunmu setelah disetujui.",
+    "storePlutoniumApprovalPending": "Pembelianmu sedang menunggu persetujuan. Premium akan ditambahkan ke akunmu setelah disetujui.",
     "@storePlutoniumApprovalPending": {
-        "description": "Status line on the Plutonium page while a purchase waits for approval, for example Ask to Buy."
+        "description": "Status line on the Premium page while a purchase waits for approval, for example Ask to Buy."
     },
-    "storePlutoniumLoadFailed": "Tidak dapat memuat paket Plutonium. Periksa koneksimu dan coba lagi.",
+    "storePlutoniumLoadFailed": "Tidak dapat memuat paket Premium. Periksa koneksimu dan coba lagi.",
     "@storePlutoniumLoadFailed": {
-        "description": "Message on the Plutonium page when the plans failed to load."
+        "description": "Message on the Premium page when the plans failed to load."
     },
     "storePlutoniumRetry": "Coba lagi",
     "@storePlutoniumRetry": {
-        "description": "Button on the Plutonium page that loads the plans again after a failure."
+        "description": "Button on the Premium page that loads the plans again after a failure."
     },
-    "observabilityReportingConsentSubtitle": "Fluxer tertutup secara tiba-tiba. Mengirim laporan crash membantu kami menemukan dan memperbaiki masalahnya lebih cepat.",
+    "observabilityReportingConsentSubtitle": "Horizont tertutup secara tiba-tiba. Mengirim laporan crash membantu kami menemukan dan memperbaiki masalahnya lebih cepat.",
     "@observabilityReportingConsentSubtitle": {
-        "description": "Subtitle on the post-crash crash reporting opt-in sheet. Keep the name Fluxer as is."
+        "description": "Subtitle on the post-crash crash reporting opt-in sheet. Keep the name Horizont as is."
     },
-    "observabilityReportingConsentBody": "Laporan mencakup log crash, error, data performa, waktu permintaan jaringan, serta layar dan ketukan yang menyebabkan masalah, yang ditautkan ke ID acak untuk instalasi ini. Laporan tidak pernah menyertakan isi pesan, dan hanya dikirim ke pelacak error milik Fluxer sendiri. Kamu bisa menonaktifkan ini kapan saja.",
+    "observabilityReportingConsentBody": "Laporan mencakup log crash, error, data performa, waktu permintaan jaringan, serta layar dan ketukan yang menyebabkan masalah, yang ditautkan ke ID acak untuk instalasi ini. Laporan tidak pernah menyertakan isi pesan, dan hanya dikirim ke pelacak error milik Horizont sendiri. Kamu bisa menonaktifkan ini kapan saja.",
     "@observabilityReportingConsentBody": {
         "description": "Body copy on the post-crash crash reporting opt-in sheet explaining what is collected."
     },
@@ -19126,7 +19126,7 @@
     "@userSettingsNavHelp": {
         "description": "User settings navigation item that opens the help center on the official instance."
     },
-    "instanceInsecureConnection": "{domain} tidak menggunakan koneksi aman (https). Fluxer hanya terhubung melalui http ke instance di jaringan lokalmu.",
+    "instanceInsecureConnection": "{domain} tidak menggunakan koneksi aman (https). Horizont hanya terhubung melalui http ke instance di jaringan lokalmu.",
     "@instanceInsecureConnection": {
         "description": "Error when adding an instance whose address uses http on the public internet. domain is the instance address.",
         "placeholders": {
@@ -19435,7 +19435,7 @@
     },
     "notificationChannelDescription": "Pesan dan peringatan",
     "@notificationChannelDescription": {
-        "description": "Description shown for Fluxer notification channels in Android settings."
+        "description": "Description shown for Horizont notification channels in Android settings."
     },
     "notificationNewMessageFallback": "Pesan baru",
     "@notificationNewMessageFallback": {

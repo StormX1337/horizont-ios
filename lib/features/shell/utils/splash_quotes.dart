@@ -19,7 +19,7 @@ const List<SplashQuote> _baseSplashQuotes = <SplashQuote>[
   ),
   SplashQuote(
     text:
-        'Did you know that Fluxer spelled backwards makes no sense? Why would you do that?',
+        'Did you know that Horizont spelled backwards makes no sense? Why would you do that?',
     source: 'jackzie',
   ),
   SplashQuote(
@@ -31,7 +31,7 @@ const List<SplashQuote> _baseSplashQuotes = <SplashQuote>[
         "Unfortunately, it doesn't run on regular unleaded gasoline. It requires something with a little more kick. Plutonium.",
     source: 'Cookie',
   ),
-  SplashQuote(text: '9/10 dentists recommend Fluxer.', source: 'Hugopuntocom'),
+  SplashQuote(text: '9/10 dentists recommend Horizont.', source: 'Hugopuntocom'),
   SplashQuote(text: 'Is this thing on?', source: 'Pufty'),
   SplashQuote(
     text: 'Now supports sending messages over the Internet!',
@@ -50,7 +50,7 @@ const List<SplashQuote> _baseSplashQuotes = <SplashQuote>[
   ),
   SplashQuote(
     text:
-        "Fluxer is 100% powered by flux capacitors. And furries. We don't forget about the furries.",
+        "Horizont is 100% powered by flux capacitors. And furries. We don't forget about the furries.",
     source: 'jb',
   ),
   SplashQuote(
@@ -68,23 +68,23 @@ const List<SplashQuote> _baseSplashQuotes = <SplashQuote>[
   SplashQuote(text: 'Nu \u00e4r det dags f\u00f6r en fika.', source: 'Chip'),
   SplashQuote(
     text:
-        "Is Fluxer loading? Why are you asking me? I'm just a loading screen!",
+        "Is Horizont loading? Why are you asking me? I'm just a loading screen!",
     source: 'Caus',
   ),
   SplashQuote(text: 'Welcome back to 2015!', source: 'Pan'),
   SplashQuote(text: 'Connecting to irc.fluxer.com:6667...', source: 'viriona'),
   SplashQuote(text: "Wait, hold on, I'm not ready yet!", source: 'Vee'),
-  SplashQuote(text: "Feel that? That's Fluxer.", source: 'TheFastestBoy'),
+  SplashQuote(text: "Feel that? That's Horizont.", source: 'TheFastestBoy'),
   SplashQuote(
     text: 'The real fluxer was the friends we made along the way.',
     source: 'viriona',
   ),
   SplashQuote(
-    text: 'Is Fluxer an instrument? No, Fluxer is a communication platform.',
+    text: 'Is Horizont an instrument? No, Horizont is a communication platform.',
     source: 'Comfy_Deer',
   ),
   SplashQuote(text: "Hi! I'm a loading screen!", source: 'jackzie'),
-  SplashQuote(text: '3 Billion Devices Run Fluxer.', source: 'jackzie'),
+  SplashQuote(text: '3 Billion Devices Run Horizont.', source: 'jackzie'),
   SplashQuote(
     text: 'To connect or not to connect, that is the question.',
     source: 'Tea',
@@ -92,7 +92,7 @@ const List<SplashQuote> _baseSplashQuotes = <SplashQuote>[
   SplashQuote(text: 'Please do not the fluxer.', source: 'Chris'),
   SplashQuote(text: 'I am the one who fluxes.', source: 'Anonymous'),
   SplashQuote(
-    text: 'Installing Fluxer on the nearest smart fridge...',
+    text: 'Installing Horizont on the nearest smart fridge...',
     source: 'TyphonBagrid',
   ),
   SplashQuote(text: 'Ya like Jazz?', source: 'catnaros'),

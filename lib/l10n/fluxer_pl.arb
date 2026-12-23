@@ -1449,7 +1449,7 @@
     "@emojiCategoryFlags": {
         "description": "Flags category."
     },
-    "emojiPlutoniumUpsellText": "Odblokuj {emojiCount} z {communityCount} dzięki Plutonium.",
+    "emojiPlutoniumUpsellText": "Odblokuj {emojiCount} z {communityCount} dzięki Premium.",
     "@emojiPlutoniumUpsellText": {
         "description": "Upsell banner text in emoji picker for non-premium users.",
         "placeholders": {
@@ -1463,7 +1463,7 @@
     },
     "emojiPlutoniumUpsellDismiss": "Nie pokazuj ponownie",
     "@emojiPlutoniumUpsellDismiss": {
-        "description": "Dismiss link on the Plutonium upsell banner."
+        "description": "Dismiss link on the Premium upsell banner."
     },
     "emojiPlutoniumUpsellCustomEmoji": "{count, plural, =1{1 niestandardowa emotikona} other{{count} niestandardowych emotikon}}",
     "@emojiPlutoniumUpsellCustomEmoji": {
@@ -1581,11 +1581,11 @@
     "@imageFileTooLarge": {
         "description": "Error when a selected image exceeds the maximum file size."
     },
-    "animatedAvatarsRequirePlutonium": "Animowane awatary wymagają Plutonium",
+    "animatedAvatarsRequirePlutonium": "Animowane awatary wymagają Premium",
     "@animatedAvatarsRequirePlutonium": {
         "description": "Toast shown when non-premium user tries uploading animated avatar."
     },
-    "animatedBannersRequirePlutonium": "Animowane banery wymagają Plutonium",
+    "animatedBannersRequirePlutonium": "Animowane banery wymagają Premium",
     "@animatedBannersRequirePlutonium": {
         "description": "Toast shown when non-premium user tries uploading animated banner."
     },
@@ -1675,7 +1675,7 @@
     "@customTagIsTemporary": {
         "description": "Title for the temporary tag warning sheet."
     },
-    "customTagTemporaryBodyWithDate": "Twój niestandardowy 4-cyfrowy tag jest dostępny tylko wtedy, gdy Twoja subskrypcja Plutonium jest aktywna. Kiedy Twoja subskrypcja wygaśnie {date}, Twój tag zostanie przywrócony do losowo przypisanej liczby po 3-dniowym okresie karencji.",
+    "customTagTemporaryBodyWithDate": "Twój niestandardowy 4-cyfrowy tag jest dostępny tylko wtedy, gdy Twoja subskrypcja Premium jest aktywna. Kiedy Twoja subskrypcja wygaśnie {date}, Twój tag zostanie przywrócony do losowo przypisanej liczby po 3-dniowym okresie karencji.",
     "@customTagTemporaryBodyWithDate": {
         "description": "Warning body when premium subscription has a known expiry date.",
         "placeholders": {
@@ -1684,7 +1684,7 @@
             }
         }
     },
-    "customTagTemporaryBody": "Twój niestandardowy 4-cyfrowy tag jest dostępny tylko przez czas trwania aktywnej subskrypcji Plutonium. Po wygaśnięciu subskrypcji, po 3-dniowym okresie karencji, Twój tag zostanie zastąpiony losowo przypisanym numerem.",
+    "customTagTemporaryBody": "Twój niestandardowy 4-cyfrowy tag jest dostępny tylko przez czas trwania aktywnej subskrypcji Premium. Po wygaśnięciu subskrypcji, po 3-dniowym okresie karencji, Twój tag zostanie zastąpiony losowo przypisanym numerem.",
     "@customTagTemporaryBody": {
         "description": "Warning body when premium subscription expiry date is unknown."
     },
@@ -1692,11 +1692,11 @@
     "@iUnderstandContinue": {
         "description": "Button to acknowledge a warning and proceed."
     },
-    "premiumWarningPendingDiscriminator": "Jeśli zapiszesz ten Nazwa użytkownika, Twój niestandardowy 4-cyfrowy tag zostanie zastąpiony losowym numerem po zakończeniu subskrypcji Plutonium. Jeśli Twoja subskrypcja nie zostanie odnowiona, będziesz mieć 3-dniowy okres karencji, zanim tag się zmieni.",
+    "premiumWarningPendingDiscriminator": "Jeśli zapiszesz ten Nazwa użytkownika, Twój niestandardowy 4-cyfrowy tag zostanie zastąpiony losowym numerem po zakończeniu subskrypcji Premium. Jeśli Twoja subskrypcja nie zostanie odnowiona, będziesz mieć 3-dniowy okres karencji, zanim tag się zmieni.",
     "@premiumWarningPendingDiscriminator": {
         "description": "Warning shown when premium user is about to change their discriminator."
     },
-    "premiumWarningActiveDiscriminator": "Twój niestandardowy 4-cyfrowy tag (#{discriminator}) jest aktywny podczas trwania subskrypcji Plutonium. Jeśli Twoja subskrypcja wygaśnie lub nie zostanie odnowiona po 3-dniowym okresie karencji, Twój tag zostanie zastąpiony losowym numerem.",
+    "premiumWarningActiveDiscriminator": "Twój niestandardowy 4-cyfrowy tag (#{discriminator}) jest aktywny podczas trwania subskrypcji Premium. Jeśli Twoja subskrypcja wygaśnie lub nie zostanie odnowiona po 3-dniowym okresie karencji, Twój tag zostanie zastąpiony losowym numerem.",
     "@premiumWarningActiveDiscriminator": {
         "description": "Warning shown when premium user already has a custom discriminator.",
         "placeholders": {
@@ -1707,7 +1707,7 @@
     },
     "premiumUpsellCustomizeTag": "Dostosuj swój 4-cyfrowy tag lub zachowaj go podczas zmiany nazwy użytkownika",
     "@premiumUpsellCustomizeTag": {
-        "description": "Upsell text encouraging non-premium users to get Plutonium for tag customization."
+        "description": "Upsell text encouraging non-premium users to get Premium for tag customization."
     },
     "fluxerTagUpdated": "Nazwa użytkownika zaktualizowana",
     "@fluxerTagUpdated": {
@@ -1741,9 +1741,9 @@
     "@changeFluxerTag": {
         "description": "Button label to open the username change flow."
     },
-    "customizeTagWithPlutoniumTooltip": "Dostosuj swój 4-cyfrowy tag (#{discriminator}) do swoich potrzeb dzięki Plutonium",
+    "customizeTagWithPlutoniumTooltip": "Dostosuj swój 4-cyfrowy tag (#{discriminator}) do swoich potrzeb dzięki Premium",
     "@customizeTagWithPlutoniumTooltip": {
-        "description": "Tooltip on the Plutonium upsell button next to the username button.",
+        "description": "Tooltip on the Premium upsell button next to the username button.",
         "placeholders": {
             "discriminator": {
                 "type": "String"
@@ -1754,7 +1754,7 @@
     "@changeUsernameAndTagHint": {
         "description": "Hint text below the username buttons."
     },
-    "customTagSubscriptionWarning": "Twój niestandardowy tag (#{discriminator}) jest powiązany z Twoją subskrypcją Plutonium i po jej wygaśnięciu zostanie zastąpiony losowym tagiem.",
+    "customTagSubscriptionWarning": "Twój niestandardowy tag (#{discriminator}) jest powiązany z Twoją subskrypcją Premium i po jej wygaśnięciu zostanie zastąpiony losowym tagiem.",
     "@customTagSubscriptionWarning": {
         "description": "Warning shown when user has a premium discriminator that is not lifetime.",
         "placeholders": {
@@ -1823,38 +1823,38 @@
     "@emojiPickerTitle": {
         "description": "Title for the emoji picker sheet."
     },
-    "plutoniumBadgePrivacyTitle": "Prywatność odznaki Plutonium",
+    "plutoniumBadgePrivacyTitle": "Prywatność odznaki Premium",
     "@plutoniumBadgePrivacyTitle": {
         "description": "Heading for the premium badge privacy settings section."
     },
-    "plutoniumBadgePrivacyDescription": "Kontroluj, jak Twoja odznaka Plutonium jest wyświetlana innym",
+    "plutoniumBadgePrivacyDescription": "Kontroluj, jak Twoja odznaka Premium jest wyświetlana innym",
     "@plutoniumBadgePrivacyDescription": {
         "description": "Subheading for the premium badge privacy settings section."
     },
-    "hidePlutoniumBadgeLabel": "Całkowicie ukryj odznakę Plutonium",
+    "hidePlutoniumBadgeLabel": "Całkowicie ukryj odznakę Premium",
     "@hidePlutoniumBadgeLabel": {
-        "description": "Label for the toggle to hide the Plutonium badge."
+        "description": "Label for the toggle to hide the Premium badge."
     },
-    "hidePlutoniumBadgeDescription": "Całkowicie ukryj swoją odznakę Plutonium przed innymi użytkownikami",
+    "hidePlutoniumBadgeDescription": "Całkowicie ukryj swoją odznakę Premium przed innymi użytkownikami",
     "@hidePlutoniumBadgeDescription": {
-        "description": "Description for the toggle to hide the Plutonium badge."
+        "description": "Description for the toggle to hide the Premium badge."
     },
-    "hidePlutoniumPurchaseDate": "Ukryj datę zakupu Plutonium",
+    "hidePlutoniumPurchaseDate": "Ukryj datę zakupu Premium",
     "@hidePlutoniumPurchaseDate": {
-        "description": "Label for the toggle to hide the Plutonium purchase date."
+        "description": "Label for the toggle to hide the Premium purchase date."
     },
-    "hidePlutoniumPurchaseDateWithDate": "Ukryj datę zakupu Plutonium ({date})",
+    "hidePlutoniumPurchaseDateWithDate": "Ukryj datę zakupu Premium ({date})",
     "@hidePlutoniumPurchaseDateWithDate": {
-        "description": "Label for the toggle to hide the Plutonium purchase date, showing the actual date.",
+        "description": "Label for the toggle to hide the Premium purchase date, showing the actual date.",
         "placeholders": {
             "date": {
                 "type": "String"
             }
         }
     },
-    "hidePurchaseDateDescription": "Usuń datę pierwszego zakupu Plutonium z Twojej odznaki",
+    "hidePurchaseDateDescription": "Usuń datę pierwszego zakupu Premium z Twojej odznaki",
     "@hidePurchaseDateDescription": {
-        "description": "Description for the toggle to hide the Plutonium purchase date."
+        "description": "Description for the toggle to hide the Premium purchase date."
     },
     "maskVisionaryAsSubscription": "Pokazuj Visionary jako subskrypcję",
     "@maskVisionaryAsSubscription": {
@@ -1881,21 +1881,21 @@
     "@hideVisionaryIdDescription": {
         "description": "Description for the toggle to hide the Visionary ID badge."
     },
-    "avatarDescriptionNonPremium": "JPEG, PNG, WebP. Maks. 10 MB. Zalecane: 512×512 px. Animowane awatary (GIF) wymagają Plutonium.",
+    "avatarDescriptionNonPremium": "JPEG, PNG, WebP. Maks. 10 MB. Zalecane: 512×512 px. Animowane awatary (GIF) wymagają Premium.",
     "@avatarDescriptionNonPremium": {
-        "description": "Avatar helper text for non-premium users, mentioning Plutonium requirement for animated avatars."
+        "description": "Avatar helper text for non-premium users, mentioning Premium requirement for animated avatars."
     },
     "bannerPlutoniumUpsell": "Dostosuj swój profil za pomocą statycznego lub animowanego banera, aby się wyróżniał.",
     "@bannerPlutoniumUpsell": {
         "description": "Upsell text shown in place of banner upload for non-premium users."
     },
-    "getPlutonium": "Zdobądź Plutonium",
+    "getPlutonium": "Zdobądź Premium",
     "@getPlutonium": {
-        "description": "Button label for the Plutonium upsell call-to-action."
+        "description": "Button label for the Premium upsell call-to-action."
     },
-    "plutoniumNotAvailableTitle": "Plutonium",
+    "plutoniumNotAvailableTitle": "Premium",
     "@plutoniumNotAvailableTitle": {
-        "description": "Title for the Plutonium not-available-yet bottom sheet."
+        "description": "Title for the Premium not-available-yet bottom sheet."
     },
     "profilePreviewLabel": "Podgląd",
     "@profilePreviewLabel": {
@@ -1942,7 +1942,7 @@
     "@communityNicknameLabel": {
         "description": "Label for the community nickname field"
     },
-    "perGuildPremiumUpsellText": "Dostosowywanie banera, koloru akcentu i biogramu dla poszczególnych społeczności wymaga Plutonium. Pseudonimy, awatary i zaimki w społecznościach są bezpłatne dla wszystkich. Animowane awatary wymagają Plutonium.",
+    "perGuildPremiumUpsellText": "Dostosowywanie banera, koloru akcentu i biogramu dla poszczególnych społeczności wymaga Premium. Pseudonimy, awatary i zaimki w społecznościach są bezpłatne dla wszystkich. Animowane awatary wymagają Premium.",
     "@perGuildPremiumUpsellText": {
         "description": "Upsell text for per-guild premium features"
     },
@@ -2708,7 +2708,7 @@
     },
     "userProfilePremiumSubscriberSinceTooltip": "Subskrybent {premiumProductFullName} od {date}",
     "@userProfilePremiumSubscriberSinceTooltip": {
-        "description": "Badge label with a date in the user profile badges popout. Preserve {premiumProductFullName} and {date}; they are inserted by code. premiumProductFullName is the instance product name followed by its premium product name, for example Fluxer Plutonium. In English, keep \"subscriber since\" lowercase. Other locales should use natural local capitalization.",
+        "description": "Badge label with a date in the user profile badges popout. Preserve {premiumProductFullName} and {date}; they are inserted by code. premiumProductFullName is the instance product name followed by its premium product name, for example Premium. In English, keep \"subscriber since\" lowercase. Other locales should use natural local capitalization.",
         "placeholders": {
             "premiumProductFullName": {
                 "type": "String"
@@ -3541,7 +3541,7 @@
     },
     "systemDmComposerBarrier": "Ogłoszenia systemowe od zespołu {productName}. Nie możesz tutaj odpowiadać.",
     "@systemDmComposerBarrier": {
-        "description": "Read-only system DM barrier message. productName is the Fluxer product name.",
+        "description": "Read-only system DM barrier message. productName is the Horizont product name.",
         "placeholders": {
             "productName": {
                 "type": "String"
@@ -4265,7 +4265,7 @@
     },
     "lookAndFeelCollapseDMsLabel": "Zwiń DM do folderu",
     "@lookAndFeelCollapseDMsLabel": {
-        "description": "Toggle label — collapse unread DMs into the Fluxer button folder."
+        "description": "Toggle label — collapse unread DMs into the Horizont button folder."
     },
     "lookAndFeelCollapseDMsDescription": "Gdy włączone, nieprzeczytane wiadomości DM na pasku bocznym społeczności są zwijane do folderu na przycisku {productName}. Kliknij przycisk {productName}, będąc na stronie DM, aby rozwinąć lub zwinąć folder.",
     "@lookAndFeelCollapseDMsDescription": {
@@ -5089,7 +5089,7 @@
     },
     "characterCounterRemainingPlutoniumUpsell": "{remaining} znaków pozostało. Uzyskaj {productName}, aby pisać do {premiumMaxLength} znaków.",
     "@characterCounterRemainingPlutoniumUpsell": {
-        "description": "Character counter tooltip with a Plutonium upsell when nearing the limit.",
+        "description": "Character counter tooltip with a Premium upsell when nearing the limit.",
         "placeholders": {
             "remaining": {
                 "type": "int"
@@ -5400,7 +5400,7 @@
         "placeholders": {
             "productName": {
                 "type": "String",
-                "example": "Fluxer"
+                "example": "Horizont"
             }
         }
     },
@@ -5888,9 +5888,9 @@
     "@userSettingsNavSecurityLogin": {
         "description": "User settings navigation item for security and login settings."
     },
-    "userSettingsNavFluxerPlutonium": "Fluxer Plutonium",
+    "userSettingsNavFluxerPlutonium": "Premium",
     "@userSettingsNavFluxerPlutonium": {
-        "description": "User settings navigation item for Fluxer Plutonium subscription settings."
+        "description": "User settings navigation item for Premium subscription settings."
     },
     "userSettingsNavGiftsAndCodes": "Prezenty",
     "@userSettingsNavGiftsAndCodes": {
@@ -5956,7 +5956,7 @@
     "@userSettingsNavAppLogs": {
         "description": "User settings navigation item for in-app logs."
     },
-    "userSettingsNavFluxerAppPrivacyPolicy": "Polityka prywatności aplikacji Fluxer",
+    "userSettingsNavFluxerAppPrivacyPolicy": "Polityka prywatności aplikacji Horizont",
     "userSettingsNavDeveloperTools": "Narzędzia deweloperskie",
     "@userSettingsNavDeveloperTools": {
         "description": "User settings navigation item for staff developer tools."
@@ -6139,25 +6139,25 @@
     "@instanceUrlLabel": {
         "description": "Label for the self-hosted instance URL input on the login screen."
     },
-    "instanceUrlPlaceholder": "Wprowadź adres URL instancji (np. fluxer.com)",
+    "instanceUrlPlaceholder": "Wprowadź adres URL instancji (np. chat.horizontmc.eu)",
     "@instanceUrlPlaceholder": {
         "description": "Placeholder for the self-hosted instance URL input."
     },
-    "instanceUrlHelper": "Użyj fluxer.com dla oficjalnej instancji lub dokładnego adresu URL instancji hostowanej samodzielnie.",
+    "instanceUrlHelper": "Użyj chat.horizontmc.eu dla oficjalnej instancji lub dokładnego adresu URL instancji hostowanej samodzielnie.",
     "@instanceUrlHelper": {
         "description": "Helper text explaining official vs self-hosted instance URLs."
     },
-    "resetToDefaultInstance": "Resetuj do Fluxer",
+    "resetToDefaultInstance": "Resetuj do Horizont",
     "@resetToDefaultInstance": {
-        "description": "Tooltip for the button that resets the instance URL to the official Fluxer instance."
+        "description": "Tooltip for the button that resets the instance URL to the official Horizont instance."
     },
     "instanceConnect": "Połącz",
     "@instanceConnect": {
-        "description": "Button label to connect to a custom Fluxer instance."
+        "description": "Button label to connect to a custom Horizont instance."
     },
     "instanceConnecting": "Łączenie…",
     "@instanceConnecting": {
-        "description": "Status text while discovering a custom Fluxer instance."
+        "description": "Status text while discovering a custom Horizont instance."
     },
     "instanceConnectFailed": "Nie udało się połączyć z instancją",
     "@instanceConnectFailed": {
@@ -6182,7 +6182,7 @@
     },
     "changeInstance": "Zmień",
     "@changeInstance": {
-        "description": "Link to change the connected Fluxer instance."
+        "description": "Link to change the connected Horizont instance."
     },
     "instanceConnectionRequired": "Połącz z instancją, aby się zalogować",
     "@instanceConnectionRequired": {
@@ -8964,7 +8964,7 @@
     },
     "notificationsPushRelaySectionTitle": "Przekaźnik powiadomień push",
     "@notificationsPushRelaySectionTitle": {
-        "description": "Notification settings section title for the Fluxer push relay."
+        "description": "Notification settings section title for the Horizont push relay."
     },
     "notificationsPushRelaySectionDescription": "{pushProvider} dostarcza powiadomienia push tylko przez własną usługę, więc powiadomienia dla tego urządzenia przechodzą przez przekaźnik Fluxera.",
     "@notificationsPushRelaySectionDescription": {
@@ -8977,7 +8977,7 @@
     },
     "notificationsPushRelayConsentLabel": "Używaj przekaźnika push Fluxera",
     "@notificationsPushRelayConsentLabel": {
-        "description": "Toggle label for agreeing to the Fluxer push relay on this device."
+        "description": "Toggle label for agreeing to the Horizont push relay on this device."
     },
     "notificationsPushRelayConsentDescription": "Wyłączenie tej opcji usuwa rejestrację push tego urządzenia, więc przestanie ono otrzymywać powiadomienia push.",
     "@notificationsPushRelayConsentDescription": {
@@ -8985,7 +8985,7 @@
     },
     "pushRelayConsentTitle": "Przekaźnik powiadomień push",
     "@pushRelayConsentTitle": {
-        "description": "Title of the one-time Fluxer push relay consent sheet."
+        "description": "Title of the one-time Horizont push relay consent sheet."
     },
     "pushRelayConsentDescription": "{pushProvider} dostarcza powiadomienia push tylko przez własną usługę, więc powiadomienia dla tego urządzenia przechodzą przez przekaźnik Fluxera.",
     "@pushRelayConsentDescription": {
@@ -11025,7 +11025,7 @@
         "placeholders": {
             "productName": {
                 "type": "String",
-                "example": "Fluxer"
+                "example": "Horizont"
             }
         }
     },
@@ -11045,7 +11045,7 @@
         "placeholders": {
             "productName": {
                 "type": "String",
-                "example": "Fluxer"
+                "example": "Horizont"
             }
         }
     },
@@ -11555,7 +11555,7 @@
         "placeholders": {
             "productName": {
                 "type": "String",
-                "example": "Plutonium"
+                "example": "Premium"
             }
         }
     },
@@ -11568,7 +11568,7 @@
             },
             "productName": {
                 "type": "String",
-                "example": "Plutonium"
+                "example": "Premium"
             }
         }
     },
@@ -11581,7 +11581,7 @@
             },
             "productName": {
                 "type": "String",
-                "example": "Plutonium"
+                "example": "Premium"
             }
         }
     },
@@ -11594,7 +11594,7 @@
             },
             "productName": {
                 "type": "String",
-                "example": "Plutonium"
+                "example": "Premium"
             }
         }
     },
@@ -11607,7 +11607,7 @@
             },
             "productName": {
                 "type": "String",
-                "example": "Plutonium"
+                "example": "Premium"
             }
         }
     },
@@ -11654,7 +11654,7 @@
         "placeholders": {
             "productName": {
                 "type": "String",
-                "example": "Plutonium"
+                "example": "Premium"
             }
         }
     },
@@ -11704,11 +11704,11 @@
     },
     "giftVisionaryCannotRedeemTitle": "Nie można zrealizować tego prezentu",
     "@giftVisionaryCannotRedeemTitle": {
-        "description": "Error modal title when a Visionary user cannot redeem Plutonium."
+        "description": "Error modal title when a Visionary user cannot redeem Premium."
     },
-    "giftVisionaryCannotRedeemMessage": "Konta Visionary nie mogą odebrać prezentów Plutonium. Skopiuj link, aby udostępnić go znajomemu.",
+    "giftVisionaryCannotRedeemMessage": "Konta Visionary nie mogą odebrać prezentów Premium. Skopiuj link, aby udostępnić go znajomemu.",
     "@giftVisionaryCannotRedeemMessage": {
-        "description": "Error modal body when a Visionary user cannot redeem Plutonium."
+        "description": "Error modal body when a Visionary user cannot redeem Premium."
     },
     "giftCopyLink": "Kopiuj link do prezentu",
     "@giftCopyLink": {
@@ -12403,7 +12403,7 @@
     },
     "accessibilityReducedMotionOverrideLabel": "Ogranicz animacje",
     "@accessibilityReducedMotionOverrideLabel": {
-        "description": "Toggle label for reducing motion in Fluxer."
+        "description": "Toggle label for reducing motion in Horizont."
     },
     "accessibilityReducedMotionOverrideSyncedDescription": "Wyłącz animacje i przejścia. Obecnie sterowane ustawieniami systemowymi.",
     "@accessibilityReducedMotionOverrideSyncedDescription": {
@@ -13602,7 +13602,7 @@
     },
     "addGuildImportTemplateInvalid": "Dane szablonu społeczności są nieprawidłowe lub uszkodzone.",
     "@addGuildImportTemplateInvalid": {
-        "description": "API error when Fluxer rejects the imported community template payload."
+        "description": "API error when Horizont rejects the imported community template payload."
     },
     "memberListPermissionDeniedTitle": "Nie możesz wyświetlić członków",
     "@memberListPermissionDeniedTitle": {
@@ -13990,17 +13990,17 @@
         "description": "Empty state shown when user settings search has no matches."
     },
     "giftSettingsClaimAccountTitle": "Dokończ rejestrację swojego konta",
-    "giftSettingsClaimAccountDescription": "Odbierz swoje konto, aby zrealizować lub zarządzać kodami podarunkowymi Plutonium.",
+    "giftSettingsClaimAccountDescription": "Odbierz swoje konto, aby zrealizować lub zarządzać kodami podarunkowymi Premium.",
     "giftSettingsRedeemTitle": "Odbierz prezent",
-    "giftSettingsRedeemDescription": "Wpisz kod podarunkowy, aby odebrać Plutonium dla swojego konta.",
+    "giftSettingsRedeemDescription": "Wpisz kod podarunkowy, aby odebrać Premium dla swojego konta.",
     "giftSettingsRedeemPlaceholder": "Wpisz kod podarunkowy…",
     "giftSettingsRedeemButton": "Odbierz",
-    "giftSettingsRedeemSuccess": "Pomyślnie zrealizowano prezent. Miłego korzystania z Plutonium.",
+    "giftSettingsRedeemSuccess": "Pomyślnie zrealizowano prezent. Miłego korzystania z Premium.",
     "giftSettingsPurchasedTitle": "Kupione prezenty",
-    "giftSettingsPurchasedDescription": "Zarządzaj zakupionymi kodami prezentowymi Plutonium. Udostępnij link do prezentu komuś bliskiemu lub zrealizuj go dla siebie!",
+    "giftSettingsPurchasedDescription": "Zarządzaj zakupionymi kodami prezentowymi Premium. Udostępnij link do prezentu komuś bliskiemu lub zrealizuj go dla siebie!",
     "giftSettingsEmptyTitle": "Brak prezentów",
-    "giftSettingsEmptyDescription": "Kup prezent Plutonium z zakładki Plutonium, aby udostępnić go znajomym.",
-    "giftSettingsGoToPlutonium": "Przejdź do Plutonium",
+    "giftSettingsEmptyDescription": "Kup prezent Premium z zakładki Premium, aby udostępnić go znajomym.",
+    "giftSettingsGoToPlutonium": "Przejdź do Premium",
     "giftSettingsLoadFailedTitle": "Nie udało się załadować ekwipunku prezentów",
     "giftSettingsLoadFailedDescription": "Spróbuj ponownie później.",
     "giftSettingsTryAgain": "Spróbuj ponownie",
@@ -14037,8 +14037,8 @@
     "premiumMonthly": "Miesięcznie",
     "premiumYearly": "Rocznie",
     "premiumBuyGift": "Kup prezent",
-    "premiumScrollPrompt": "Przewiń w dół, aby zobaczyć wszystkie korzyści związane z Plutonium",
-    "premiumFreeVsPlutonium": "Darmowa vs Plutonium",
+    "premiumScrollPrompt": "Przewiń w dół, aby zobaczyć wszystkie korzyści związane z Premium",
+    "premiumFreeVsPlutonium": "Darmowa vs Premium",
     "premiumFreeColumn": "Bezpłatnie",
     "premiumGiftBannerOne": "Czeka na Ciebie nowy kod podarunkowy!",
     "premiumGiftBannerMany": "Masz {count} nowych kodów podarunkowych czekających na Ciebie!",
@@ -14091,13 +14091,13 @@
             }
         }
     },
-    "premiumGiftGraceEnded": "Czas podarunku się zakończył. Zasubskrybuj, aby zachować Plutonium.",
+    "premiumGiftGraceEnded": "Czas podarunku się zakończył. Zasubskrybuj, aby zachować Premium.",
     "@premiumGiftGraceEnded": {
-        "description": "Plutonium settings summary line shown during the grace period after gifted Plutonium time runs out."
+        "description": "Premium settings summary line shown during the grace period after gifted Premium time runs out."
     },
     "premiumGiftTimeAddedAfterSubscription": "Zostaniesz obciążony teraz. Twój pozostały czas prezentu zostanie dodany po okresie płatnym, więc nic się nie zmarnuje.",
     "@premiumGiftTimeAddedAfterSubscription": {
-        "description": "Note next to the subscription plans when the user still has gifted Plutonium time left."
+        "description": "Note next to the subscription plans when the user still has gifted Premium time left."
     },
     "premiumComparisonFeatureColumn": "Funkcja",
     "premiumDisclaimerRefund": "Zwrot środków możliwy w ciągu 3 dni od płatności, raz na 30 dni. Zwrot środków za subskrypcję powoduje jej anulowanie. Kupujący z UE/EOG zrzekają się 14-dniowego prawa do odstąpienia od umowy przy kasie, aby uzyskać natychmiastowy dostęp do treści. Użyj przycisku zwrotu środków w aplikacji zamiast obciążenia zwrotnego. Obciążenia zwrotne mogą trwale ograniczyć dostęp do konta. Stripe bezpiecznie obsługuje płatności. Nigdy nie widzimy pełnego numeru Twojej karty.",
@@ -14108,11 +14108,11 @@
     "premiumPlanUnavailable": "Ten plan jest niedostępny. Skontaktuj się z pomocą techniczną.",
     "premiumPlanUnavailableSelfHosted": "Ten plan jest niedostępny. Skontaktuj się z administratorami tej instancji.",
     "@premiumPlanUnavailableSelfHosted": {
-        "description": "Error shown on a self-hosted instance when the selected Plutonium plan is not available. Names no support mailbox."
+        "description": "Error shown on a self-hosted instance when the selected Premium plan is not available. Names no support mailbox."
     },
     "premiumDistributionPriceNote": "Ceny w tej wersji aplikacji są nieco wyższe, ponieważ {percent} każdej płatności pokrywa koszty jej dystrybucji.",
     "@premiumDistributionPriceNote": {
-        "description": "Note under the Plutonium plan prices in app builds whose prices include an extra charge for the place the app was installed from. percent is a formatted percentage such as 5%.",
+        "description": "Note under the Premium plan prices in app builds whose prices include an extra charge for the place the app was installed from. percent is a formatted percentage such as 5%.",
         "placeholders": {
             "percent": {
                 "type": "String"
@@ -14120,7 +14120,7 @@
         }
     },
     "premiumCompletePaymentTitle": "Dokończ płatność",
-    "premiumCompletePaymentBody": "Teraz nastąpi przekierowanie do Stripe w celu dokończenia płatności. Po zakończeniu wróć do Fluxer.",
+    "premiumCompletePaymentBody": "Teraz nastąpi przekierowanie do Stripe w celu dokończenia płatności. Po zakończeniu wróć do Horizont.",
     "premiumChoosePaymentMethodTitle": "Wybierz metodę płatności",
     "premiumPixPaymentPromptDescription": "Zapłać przez Pix automatyczny, aby autoryzować cykliczne obciążenia bezpośrednio z Twojego brazylijskiego banku. Możesz też wybrać płatność kartą, aby wprowadzić dane karty kredytowej na następnym ekranie Stripe.",
     "premiumUsePix": "Użyj Pix",
@@ -14132,7 +14132,7 @@
     "premiumAlreadyVisionaryTitle": "Masz już Visionary",
     "premiumAlreadyVisionaryBody": "Visionary zapewnia już stały dostęp, więc subskrypcja cykliczna nie jest potrzebna. Nadal możesz kupować prezenty dla innych.",
     "premiumExistingSubscriptionTitle": "Subskrypcja już istnieje",
-    "premiumExistingSubscriptionBody": "Znaleźliśmy istniejącą subskrypcję Fluxer Plutonium dla tego konta. Zarządzaj nią w bezpiecznym portalu płatności, aby zaktualizować dane płatności lub sprawdzić status odnowienia. Jeśli właśnie zapłaciłeś, odczekaj minutę i otwórz tę stronę ponownie.",
+    "premiumExistingSubscriptionBody": "Znaleźliśmy istniejącą subskrypcję Premium dla tego konta. Zarządzaj nią w bezpiecznym portalu płatności, aby zaktualizować dane płatności lub sprawdzić status odnowienia. Jeśli właśnie zapłaciłeś, odczekaj minutę i otwórz tę stronę ponownie.",
     "premiumPurchasesDisabledTitle": "Zakupy niedostępne",
     "premiumPurchasesDisabledBody": "Zakupy są wyłączone dla tego konta. Skontaktuj się z {supportEmail}, jeśli uważasz, że to błąd.",
     "@premiumPurchasesDisabledBody": {
@@ -14147,8 +14147,8 @@
     "@premiumPurchasesDisabledBodySelfHosted": {
         "description": "Shown on a self-hosted instance when purchases are disabled for the account. Names no email address."
     },
-    "premiumClaimAccountToPurchase": "Odbierz swoje konto, aby kupić Fluxer Plutonium.",
-    "premiumVerifyEmailToPurchase": "Musisz zweryfikować swój adres e-mail, zanim będziesz mógł kupić Fluxer Plutonium.",
+    "premiumClaimAccountToPurchase": "Odbierz swoje konto, aby kupić Premium.",
+    "premiumVerifyEmailToPurchase": "Musisz zweryfikować swój adres e-mail, zanim będziesz mógł kupić Premium.",
     "premiumPerkCommunities": "Społeczności",
     "premiumPerkMessageCharacterLimit": "Limit znaków w wiadomości",
     "premiumPerkFileUploadSize": "Rozmiar przesyłanego pliku",
@@ -14187,8 +14187,8 @@
     "storePlutoniumHighlightsMore": "I więcej",
     "storePlutoniumRenewsThroughPlay": "Odnawia się automatycznie przez Google Play, dopóki nie anulujesz.",
     "storePlutoniumRenewsThroughAppStore": "Automatycznie odnawia się przez App Store, dopóki nie anulujesz.",
-    "storePlutoniumAlreadySubscribed": "Masz już subskrypcję Fluxer Plutonium.",
-    "storePlutoniumWaiting": "Zakup otrzymany. Plutonium pojawi się tutaj po aktywacji.",
+    "storePlutoniumAlreadySubscribed": "Masz już subskrypcję Premium.",
+    "storePlutoniumWaiting": "Zakup otrzymany. Premium pojawi się tutaj po aktywacji.",
     "storePlutoniumVisionaryStatus": "Visionary już zawiera stały dostęp, więc cykliczna subskrypcja nie jest potrzebna.",
     "userSettingsNavShortcuts": "Skróty klawiszowe",
     "@userSettingsNavShortcuts": {
@@ -15290,7 +15290,7 @@
     "@homeQuickActionDms": {
         "description": "Home screen quick action that opens Direct Messages."
     },
-    "assistantNeedsLogin": "Najpierw otwórz Fluxer i zaloguj się.",
+    "assistantNeedsLogin": "Najpierw otwórz Horizont i zaloguj się.",
     "@assistantNeedsLogin": {
         "description": "Siri/Shortcuts result when the user is logged out."
     },
@@ -15298,7 +15298,7 @@
     "@assistantNotInVoice": {
         "description": "Siri/Shortcuts result when mute or leave runs with no live call."
     },
-    "assistantNotFound": "Fluxer nie mógł tego znaleźć.",
+    "assistantNotFound": "Horizont nie mógł tego znaleźć.",
     "@assistantNotFound": {
         "description": "Siri/Shortcuts result when a friend, channel, or community cannot be resolved."
     },
@@ -15306,7 +15306,7 @@
     "@assistantDmsDisabled": {
         "description": "Siri/Shortcuts result when DM actions are blocked by instance config."
     },
-    "assistantFailed": "Fluxer nie mógł tego ukończyć.",
+    "assistantFailed": "Horizont nie mógł tego ukończyć.",
     "@assistantFailed": {
         "description": "Siri/Shortcuts fallback when an assistant command fails."
     },
@@ -15323,7 +15323,7 @@
             }
         }
     },
-    "assistantOkOpened": "Otwieram Fluxer.",
+    "assistantOkOpened": "Otwieram Horizont.",
     "applicationsTitle": "Aplikacje",
     "@applicationsTitle": {
         "description": "Title for the developer Applications settings tab."
@@ -16175,7 +16175,7 @@
     },
     "notificationsPushDeliveryRelayOff": "Wyłączone",
     "@notificationsPushDeliveryRelayOff": {
-        "description": "Fluxer relay is required but not enabled for this device."
+        "description": "Horizont relay is required but not enabled for this device."
     },
     "appIconAndroidChangeConfirm": "Zmień ikonę",
     "@appIconAndroidChangeConfirm": {
@@ -17651,7 +17651,7 @@
     },
     "storePlutoniumRestorePurchases": "Przywróć zakupy",
     "@storePlutoniumRestorePurchases": {
-        "description": "Button on the iOS Plutonium store page that restores App Store subscriptions bought with the same Apple ID."
+        "description": "Button on the iOS Premium store page that restores App Store subscriptions bought with the same Apple ID."
     },
     "notificationsPushDeliveryProviderLabel": "Dostawca push",
     "@notificationsPushDeliveryProviderLabel": {
@@ -17677,17 +17677,17 @@
     "@notificationsPushDeliveryGatewayLabel": {
         "description": "Label for the UnifiedPush gateway host on notification settings."
     },
-    "notificationsPushDeliveryRelayLabel": "Przekaźnik Fluxer Push",
+    "notificationsPushDeliveryRelayLabel": "Przekaźnik Horizont Push",
     "@notificationsPushDeliveryRelayLabel": {
-        "description": "Label for Fluxer Push relay status on notification settings."
+        "description": "Label for Horizont Push relay status on notification settings."
     },
     "notificationsPushDeliveryRelayInUse": "W użyciu",
     "@notificationsPushDeliveryRelayInUse": {
-        "description": "Fluxer relay is active for this device."
+        "description": "Horizont relay is active for this device."
     },
     "notificationsPushDeliveryRelayNotUsed": "Nieużywany",
     "@notificationsPushDeliveryRelayNotUsed": {
-        "description": "This push provider does not use the Fluxer relay."
+        "description": "This push provider does not use the Horizont relay."
     },
     "appIconSectionDescriptionAndroid": "Wybierz ikonę wyświetlaną na ekranie głównym. Zmiana ikony powoduje ponowne uruchomienie aplikacji.",
     "@appIconSectionDescriptionAndroid": {
@@ -17697,7 +17697,7 @@
     "@appIconAndroidChangeTitle": {
         "description": "Title for the confirmation sheet before changing the app icon on Android."
     },
-    "appIconAndroidChangeDescription": "Fluxer uruchomi się ponownie, aby zastosować nową ikonę na ekranie głównym.",
+    "appIconAndroidChangeDescription": "Horizont uruchomi się ponownie, aby zastosować nową ikonę na ekranie głównym.",
     "@appIconAndroidChangeDescription": {
         "description": "Body for the confirmation sheet before changing the app icon on Android."
     },
@@ -17725,13 +17725,13 @@
     "@appIconOptionGreyscaleBrutalist": {
         "description": "App icon option for the greyscale brutalist alternate icon."
     },
-    "advancedCrashReportingSectionDescription": "Pomóż naprawiać błędy w tej aplikacji Fluxer, udostępniając dane o awariach i wydajności. Domyślnie ta opcja jest wyłączona.",
+    "advancedCrashReportingSectionDescription": "Pomóż naprawiać błędy w tej aplikacji Horizont, udostępniając dane o awariach i wydajności. Domyślnie ta opcja jest wyłączona.",
     "@advancedCrashReportingSectionDescription": {
-        "description": "Advanced settings section description for opt-in crash and performance reporting, which is off until the user turns it on. Keep the name Fluxer as is. Fluxer is the company that runs the error tracker."
+        "description": "Advanced settings section description for opt-in crash and performance reporting, which is off until the user turns it on. Keep the name Horizont as is. Horizont is the company that runs the error tracker."
     },
     "advancedCrashReportingDescription": "Raporty trafiają do systemu śledzenia błędów Fluxera, nawet gdy korzystasz z innej instancji. Są powiązane z losowym identyfikatorem tej instalacji i nie zawierają identyfikatora Twojego konta, nazw instancji ani treści wiadomości.",
     "@advancedCrashReportingDescription": {
-        "description": "Toggle description for crash and performance reporting. Reports always go to the error tracker run by Fluxer, the company, never to the instance the user is signed in to, and leave out instance names, IDs and message content. Keep the name Fluxer as is."
+        "description": "Toggle description for crash and performance reporting. Reports always go to the error tracker run by Horizont, the company, never to the instance the user is signed in to, and leave out instance names, IDs and message content. Keep the name Horizont as is."
     },
     "observabilityReportingConsentTitle": "Pomóż naprawiać awarie",
     "@observabilityReportingConsentTitle": {
@@ -17753,7 +17753,7 @@
     },
     "userSettingsGiveFeedback": "Prześlij opinię",
     "@userSettingsGiveFeedback": {
-        "description": "User settings navigation action to open the Fluxer feedback site."
+        "description": "User settings navigation action to open the Horizont feedback site."
     },
     "instanceInvalidDiscoveryResponse": "Nie udało się odczytać konfiguracji tej instancji. Sprawdź adres i spróbuj ponownie.",
     "@instanceInvalidDiscoveryResponse": {
@@ -18421,7 +18421,7 @@
     "@animatedImageUseStatic": {
         "description": "Body of the dialog shown when an animated image can't be used on this account."
     },
-    "gatewayOfflineToast": "Jesteś offline. Fluxer połączy się ponownie, gdy wrócisz do sieci.",
+    "gatewayOfflineToast": "Jesteś offline. Horizont połączy się ponownie, gdy wrócisz do sieci.",
     "@gatewayOfflineToast": {
         "description": "Banner shown instead of the reconnecting message when the device has no network connection. The app keeps showing cached content and reconnects on its own."
     },
@@ -18643,9 +18643,9 @@
     "@stickerPickerNoResultsBody": {
         "description": "Body shown in the sticker picker when the search matches nothing."
     },
-    "stickerPlutoniumUpsellText": "Odblokuj {stickerCount} z {communityCount} dzięki Plutonium.",
+    "stickerPlutoniumUpsellText": "Odblokuj {stickerCount} z {communityCount} dzięki Premium.",
     "@stickerPlutoniumUpsellText": {
-        "description": "Upsell banner text in the sticker picker for users without Plutonium. {stickerCount} is a sticker count label and {communityCount} is a community count label.",
+        "description": "Upsell banner text in the sticker picker for users without Premium. {stickerCount} is a sticker count label and {communityCount} is a community count label.",
         "placeholders": {
             "stickerCount": {
                 "type": "String"
@@ -18745,9 +18745,9 @@
     "@operatorPassHideCount": {
         "description": "Switch to hide Operator Pass count on the badge."
     },
-    "plutoniumNotSoldHere": "W tej wersji aplikacji nie można kupić Plutonium.",
+    "plutoniumNotSoldHere": "W tej wersji aplikacji nie można kupić Premium.",
     "@plutoniumNotSoldHere": {
-        "description": "Body of the sheet shown when someone taps a Plutonium upsell in a build that does not sell Plutonium, and the message on the Plutonium page when purchases are off in this build."
+        "description": "Body of the sheet shown when someone taps a Premium upsell in a build that does not sell Premium, and the message on the Premium page when purchases are off in this build."
     },
     "sudoEmailCodeSend": "Wyślij mi kod e-mailem",
     "@sudoEmailCodeSend": {
@@ -18845,13 +18845,13 @@
     "@dangerZoneDeleteNowConfirmBody": {
         "description": "Body of the confirmation sheet after tapping \"Delete now\"."
     },
-    "dangerZoneDeleteAppStoreBilling": "Twoja subskrypcja Plutonium jest rozliczana przez Apple. Usunięcie konta jej nie anuluje, więc najpierw anuluj ją w App Store.",
+    "dangerZoneDeleteAppStoreBilling": "Twoja subskrypcja Premium jest rozliczana przez Apple. Usunięcie konta jej nie anuluje, więc najpierw anuluj ją w App Store.",
     "@dangerZoneDeleteAppStoreBilling": {
-        "description": "Notice in the delete account sheet when the Plutonium subscription was bought in the App Store."
+        "description": "Notice in the delete account sheet when the Premium subscription was bought in the App Store."
     },
-    "dangerZoneDeleteGooglePlayBilling": "Twoja subskrypcja Plutonium jest rozliczana przez Google Play. Usunięcie konta jej nie anuluje, więc najpierw anuluj ją w Google Play.",
+    "dangerZoneDeleteGooglePlayBilling": "Twoja subskrypcja Premium jest rozliczana przez Google Play. Usunięcie konta jej nie anuluje, więc najpierw anuluj ją w Google Play.",
     "@dangerZoneDeleteGooglePlayBilling": {
-        "description": "Notice in the delete account sheet when the Plutonium subscription was bought in Google Play."
+        "description": "Notice in the delete account sheet when the Premium subscription was bought in Google Play."
     },
     "dangerZoneDeleteOwnsCommunitiesList": "Jesteś właścicielem tych społeczności. Zanim usuniesz konto, usuń każdą z nich lub przekaż ją innemu członkowi.",
     "@dangerZoneDeleteOwnsCommunitiesList": {
@@ -18873,7 +18873,7 @@
     "@matureMediaMinorLockedLabel": {
         "description": "Shown on blurred sensitive media when the account belongs to a minor, in place of the reveal button."
     },
-    "matureContentAppLockedBody": "Treści 18+ są wyłączone na iPhonie i iPadzie. Aby wyświetlać tutaj społeczności i kanały oznaczone jako 18+, otwórz Fluxer w przeglądarce lub na komputerze, przejdź do sekcji „Prywatność” w ustawieniach i włącz opcję „Zezwól na treści 18+ na iPhonie i iPadzie”.",
+    "matureContentAppLockedBody": "Treści 18+ są wyłączone na iPhonie i iPadzie. Aby wyświetlać tutaj społeczności i kanały oznaczone jako 18+, otwórz Horizont w przeglądarce lub na komputerze, przejdź do sekcji „Prywatność” w ustawieniach i włącz opcję „Zezwól na treści 18+ na iPhonie i iPadzie”.",
     "@matureContentAppLockedBody": {
         "description": "Body of the gate shown in place of an 18+ community or channel in the iOS app when the account has not allowed 18+ content on the web. The quoted labels must match the web app's Privacy tab and switch."
     },
@@ -18881,15 +18881,15 @@
     "@matureMessageHiddenPreview": {
         "description": "Shown instead of a message preview in the inbox, mentions, saved messages and the DM list when 18+ content is not available to the account or device."
     },
-    "ageRangeUnderMinimumTitle": "Fluxer nie jest dostępny na tym koncie",
+    "ageRangeUnderMinimumTitle": "Horizont nie jest dostępny na tym koncie",
     "@ageRangeUnderMinimumTitle": {
         "description": "Title of the full-screen page shown on iPhone and iPad when the age range shared by the Apple Account is under 13."
     },
-    "ageRangeUnderMinimumBody": "Przedział wiekowy udostępniony przez Twoje Apple Account to poniżej 13 lat. Fluxer jest przeznaczony wyłącznie dla osób w wieku 13 lat i starszych.",
+    "ageRangeUnderMinimumBody": "Przedział wiekowy udostępniony przez Twoje Apple Account to poniżej 13 lat. Horizont jest przeznaczony wyłącznie dla osób w wieku 13 lat i starszych.",
     "@ageRangeUnderMinimumBody": {
         "description": "Body of the full-screen page shown on iPhone and iPad when the age range shared by the Apple Account is under 13."
     },
-    "sensitiveContentAppLockedHint": "Aby wybrać tutaj opcję „Pokaż”, otwórz Fluxer w przeglądarce lub na komputerze, przejdź do sekcji „Prywatność” w ustawieniach i włącz opcję „Zezwól na treści 18+ na iPhonie i iPadzie”.",
+    "sensitiveContentAppLockedHint": "Aby wybrać tutaj opcję „Pokaż”, otwórz Horizont w przeglądarce lub na komputerze, przejdź do sekcji „Prywatność” w ustawieniach i włącz opcję „Zezwól na treści 18+ na iPhonie i iPadzie”.",
     "@sensitiveContentAppLockedHint": {
         "description": "Hint under the sensitive content settings in the iOS app when the account has not allowed 18+ content on the web. The quoted labels must match the web app's labels."
     },
@@ -19016,49 +19016,49 @@
     "storePlutoniumManageHeading": "Twoja subskrypcja",
     "storePlutoniumAppleEula": "Standardowe warunki użytkowania Apple (EULA)",
     "@storePlutoniumAppleEula": {
-        "description": "Link under the iOS Plutonium buttons to Apple's standard end user licence agreement."
+        "description": "Link under the iOS Premium buttons to Apple's standard end user licence agreement."
     },
-    "storePlutoniumRestoreDone": "Twoja subskrypcja Plutonium została przywrócona.",
+    "storePlutoniumRestoreDone": "Twoja subskrypcja Premium została przywrócona.",
     "@storePlutoniumRestoreDone": {
-        "description": "Toast after \"Restore purchases\" on the iOS Plutonium page found and restored a subscription."
+        "description": "Toast after \"Restore purchases\" on the iOS Premium page found and restored a subscription."
     },
-    "storePlutoniumRestoreNothing": "Dla tego Apple Account nie ma subskrypcji Plutonium do przywrócenia.",
+    "storePlutoniumRestoreNothing": "Dla tego Apple Account nie ma subskrypcji Premium do przywrócenia.",
     "@storePlutoniumRestoreNothing": {
-        "description": "Toast after \"Restore purchases\" on the iOS Plutonium page found nothing to restore."
+        "description": "Toast after \"Restore purchases\" on the iOS Premium page found nothing to restore."
     },
     "storePlutoniumRestoreFailed": "Nie udało się przywrócić zakupów. Spróbuj ponownie za chwilę.",
     "@storePlutoniumRestoreFailed": {
-        "description": "Toast when \"Restore purchases\" on the iOS Plutonium page failed."
+        "description": "Toast when \"Restore purchases\" on the iOS Premium page failed."
     },
-    "storePlutoniumOwnedByOtherAccount": "Apple Account na tym urządzeniu już opłaca Plutonium na innym koncie Fluxer.",
+    "storePlutoniumOwnedByOtherAccount": "Apple Account na tym urządzeniu już opłaca Premium na innym koncie Horizont.",
     "@storePlutoniumOwnedByOtherAccount": {
-        "description": "Shown on the iOS Plutonium page when the App Store subscription on this device belongs to another Fluxer account."
+        "description": "Shown on the iOS Premium page when the App Store subscription on this device belongs to another Horizont account."
     },
-    "storePlutoniumClaimFailedTitle": "Nie dodano Plutonium",
+    "storePlutoniumClaimFailedTitle": "Nie dodano Premium",
     "@storePlutoniumClaimFailedTitle": {
-        "description": "Title of the dialog shown when the App Store confirmed a purchase but the server refused to add Plutonium."
+        "description": "Title of the dialog shown when the App Store confirmed a purchase but the server refused to add Premium."
     },
-    "storePlutoniumClaimFailedBody": "App Store potwierdził Twój zakup, ale nie udało się dodać Plutonium do tego konta. Stuknij „Przywróć zakupy”, aby spróbować ponownie, lub skontaktuj się z pomocą techniczną, jeśli nadal nie działa.",
+    "storePlutoniumClaimFailedBody": "App Store potwierdził Twój zakup, ale nie udało się dodać Premium do tego konta. Stuknij „Przywróć zakupy”, aby spróbować ponownie, lub skontaktuj się z pomocą techniczną, jeśli nadal nie działa.",
     "@storePlutoniumClaimFailedBody": {
-        "description": "Body of the dialog shown when the App Store confirmed a purchase but the server refused to add Plutonium."
+        "description": "Body of the dialog shown when the App Store confirmed a purchase but the server refused to add Premium."
     },
-    "storePlutoniumApprovalPending": "Twój zakup czeka na zatwierdzenie. Plutonium zostanie dodane do Twojego konta po zatwierdzeniu.",
+    "storePlutoniumApprovalPending": "Twój zakup czeka na zatwierdzenie. Premium zostanie dodane do Twojego konta po zatwierdzeniu.",
     "@storePlutoniumApprovalPending": {
-        "description": "Status line on the Plutonium page while a purchase waits for approval, for example Ask to Buy."
+        "description": "Status line on the Premium page while a purchase waits for approval, for example Ask to Buy."
     },
-    "storePlutoniumLoadFailed": "Nie udało się wczytać planów Plutonium. Sprawdź połączenie i spróbuj ponownie.",
+    "storePlutoniumLoadFailed": "Nie udało się wczytać planów Premium. Sprawdź połączenie i spróbuj ponownie.",
     "@storePlutoniumLoadFailed": {
-        "description": "Message on the Plutonium page when the plans failed to load."
+        "description": "Message on the Premium page when the plans failed to load."
     },
     "storePlutoniumRetry": "Spróbuj ponownie",
     "@storePlutoniumRetry": {
-        "description": "Button on the Plutonium page that loads the plans again after a failure."
+        "description": "Button on the Premium page that loads the plans again after a failure."
     },
-    "observabilityReportingConsentSubtitle": "Fluxer nieoczekiwanie się zamknął. Wysłanie raportu o awarii pomoże nam szybciej znaleźć i naprawić problem.",
+    "observabilityReportingConsentSubtitle": "Horizont nieoczekiwanie się zamknął. Wysłanie raportu o awarii pomoże nam szybciej znaleźć i naprawić problem.",
     "@observabilityReportingConsentSubtitle": {
-        "description": "Subtitle on the post-crash crash reporting opt-in sheet. Keep the name Fluxer as is."
+        "description": "Subtitle on the post-crash crash reporting opt-in sheet. Keep the name Horizont as is."
     },
-    "observabilityReportingConsentBody": "Raporty zawierają logi awarii, błędy, dane o wydajności, czasy żądań sieciowych oraz ekrany i stuknięcia, które doprowadziły do problemu, powiązane z losowym identyfikatorem tej instalacji. Nigdy nie zawierają treści wiadomości i trafiają wyłącznie do własnego systemu śledzenia błędów Fluxer. Możesz to wyłączyć w dowolnym momencie.",
+    "observabilityReportingConsentBody": "Raporty zawierają logi awarii, błędy, dane o wydajności, czasy żądań sieciowych oraz ekrany i stuknięcia, które doprowadziły do problemu, powiązane z losowym identyfikatorem tej instalacji. Nigdy nie zawierają treści wiadomości i trafiają wyłącznie do własnego systemu śledzenia błędów Horizont. Możesz to wyłączyć w dowolnym momencie.",
     "@observabilityReportingConsentBody": {
         "description": "Body copy on the post-crash crash reporting opt-in sheet explaining what is collected."
     },
@@ -19109,7 +19109,7 @@
     "@userSettingsNavHelp": {
         "description": "User settings navigation item that opens the help center on the official instance."
     },
-    "instanceInsecureConnection": "{domain} nie używa bezpiecznego połączenia (https). Fluxer łączy się przez http tylko z instancjami w Twojej sieci lokalnej.",
+    "instanceInsecureConnection": "{domain} nie używa bezpiecznego połączenia (https). Horizont łączy się przez http tylko z instancjami w Twojej sieci lokalnej.",
     "@instanceInsecureConnection": {
         "description": "Error when adding an instance whose address uses http on the public internet. domain is the instance address.",
         "placeholders": {
@@ -19418,7 +19418,7 @@
     },
     "notificationChannelDescription": "Wiadomości i alerty",
     "@notificationChannelDescription": {
-        "description": "Description shown for Fluxer notification channels in Android settings."
+        "description": "Description shown for Horizont notification channels in Android settings."
     },
     "notificationNewMessageFallback": "Nowa wiadomość",
     "@notificationNewMessageFallback": {

@@ -1081,7 +1081,7 @@
         "placeholders": {
             "productName": {
                 "type": "String",
-                "example": "Plutonium"
+                "example": "Premium"
             }
         }
     },
@@ -1094,7 +1094,7 @@
             },
             "productName": {
                 "type": "String",
-                "example": "Plutonium"
+                "example": "Premium"
             }
         }
     },
@@ -1107,7 +1107,7 @@
             },
             "productName": {
                 "type": "String",
-                "example": "Plutonium"
+                "example": "Premium"
             }
         }
     },
@@ -1120,7 +1120,7 @@
             },
             "productName": {
                 "type": "String",
-                "example": "Plutonium"
+                "example": "Premium"
             }
         }
     },
@@ -1133,7 +1133,7 @@
             },
             "productName": {
                 "type": "String",
-                "example": "Plutonium"
+                "example": "Premium"
             }
         }
     },
@@ -1180,7 +1180,7 @@
         "placeholders": {
             "productName": {
                 "type": "String",
-                "example": "Plutonium"
+                "example": "Premium"
             }
         }
     },
@@ -1230,11 +1230,11 @@
     },
     "giftVisionaryCannotRedeemTitle": "Nu poți revendica acest cadou",
     "@giftVisionaryCannotRedeemTitle": {
-        "description": "Error modal title when a Visionary user cannot redeem Plutonium."
+        "description": "Error modal title when a Visionary user cannot redeem Premium."
     },
-    "giftVisionaryCannotRedeemMessage": "Conturile Visionary nu pot revendica cadouri Plutonium. Copiază linkul pentru a-l trimite unui prieten.",
+    "giftVisionaryCannotRedeemMessage": "Conturile Visionary nu pot revendica cadouri Premium. Copiază linkul pentru a-l trimite unui prieten.",
     "@giftVisionaryCannotRedeemMessage": {
-        "description": "Error modal body when a Visionary user cannot redeem Plutonium."
+        "description": "Error modal body when a Visionary user cannot redeem Premium."
     },
     "giftCopyLink": "Copiază linkul cadoului",
     "@giftCopyLink": {
@@ -1941,7 +1941,7 @@
     "@emojiCategoryFlags": {
         "description": "Flags category."
     },
-    "emojiPlutoniumUpsellText": "Deblochează {emojiCount} din {communityCount} cu Plutonium.",
+    "emojiPlutoniumUpsellText": "Deblochează {emojiCount} din {communityCount} cu Premium.",
     "@emojiPlutoniumUpsellText": {
         "description": "Upsell banner text in emoji picker for non-premium users.",
         "placeholders": {
@@ -1955,7 +1955,7 @@
     },
     "emojiPlutoniumUpsellDismiss": "Nu mai afișa asta",
     "@emojiPlutoniumUpsellDismiss": {
-        "description": "Dismiss link on the Plutonium upsell banner."
+        "description": "Dismiss link on the Premium upsell banner."
     },
     "emojiPlutoniumUpsellCustomEmoji": "{count, plural, =1{1 emoji personalizat} other{{count} emoji personalizate}}",
     "@emojiPlutoniumUpsellCustomEmoji": {
@@ -2073,11 +2073,11 @@
     "@imageFileTooLarge": {
         "description": "Error when a selected image exceeds the maximum file size."
     },
-    "animatedAvatarsRequirePlutonium": "Avatarurile animate necesită Plutonium",
+    "animatedAvatarsRequirePlutonium": "Avatarurile animate necesită Premium",
     "@animatedAvatarsRequirePlutonium": {
         "description": "Toast shown when non-premium user tries uploading animated avatar."
     },
-    "animatedBannersRequirePlutonium": "Banner-ele animate necesită Plutonium",
+    "animatedBannersRequirePlutonium": "Banner-ele animate necesită Premium",
     "@animatedBannersRequirePlutonium": {
         "description": "Toast shown when non-premium user tries uploading animated banner."
     },
@@ -2173,7 +2173,7 @@
     "@customTagIsTemporary": {
         "description": "Title for the temporary tag warning sheet."
     },
-    "customTagTemporaryBodyWithDate": "Eticheta personalizată de 4 cifre este disponibilă doar cât timp abonamentul tău Plutonium este activ. Când abonamentul tău expiră pe {date}, eticheta ta va reveni la un număr atribuit aleatoriu, după o perioadă de grație de 3 zile.",
+    "customTagTemporaryBodyWithDate": "Eticheta personalizată de 4 cifre este disponibilă doar cât timp abonamentul tău Premium este activ. Când abonamentul tău expiră pe {date}, eticheta ta va reveni la un număr atribuit aleatoriu, după o perioadă de grație de 3 zile.",
     "@customTagTemporaryBodyWithDate": {
         "description": "Warning body when premium subscription has a known expiry date.",
         "placeholders": {
@@ -2182,7 +2182,7 @@
             }
         }
     },
-    "customTagTemporaryBody": "Eticheta ta personalizată de 4 cifre este disponibilă doar cât timp abonamentul tău Plutonium este activ. Când abonamentul tău expiră, eticheta ta va reveni la un număr atribuit aleatoriu după o perioadă de grație de 3 zile.",
+    "customTagTemporaryBody": "Eticheta ta personalizată de 4 cifre este disponibilă doar cât timp abonamentul tău Premium este activ. Când abonamentul tău expiră, eticheta ta va reveni la un număr atribuit aleatoriu după o perioadă de grație de 3 zile.",
     "@customTagTemporaryBody": {
         "description": "Warning body when premium subscription expiry date is unknown."
     },
@@ -2190,11 +2190,11 @@
     "@iUnderstandContinue": {
         "description": "Button to acknowledge a warning and proceed."
     },
-    "premiumWarningPendingDiscriminator": "Dacă salvezi acest nume de utilizator, eticheta ta personalizată de 4 cifre va reveni la un număr aleatoriu când abonamentul tău Plutonium se va încheia. Dacă abonamentul tău nu se reînnoiește, vei avea o perioadă de grație de 3 zile înainte ca eticheta să se schimbe.",
+    "premiumWarningPendingDiscriminator": "Dacă salvezi acest nume de utilizator, eticheta ta personalizată de 4 cifre va reveni la un număr aleatoriu când abonamentul tău Premium se va încheia. Dacă abonamentul tău nu se reînnoiește, vei avea o perioadă de grație de 3 zile înainte ca eticheta să se schimbe.",
     "@premiumWarningPendingDiscriminator": {
         "description": "Warning shown when premium user is about to change their discriminator."
     },
-    "premiumWarningActiveDiscriminator": "Eticheta ta personalizată de 4 cifre (#{discriminator}) este activă cât timp abonamentul tău Plutonium este activ. Dacă abonamentul tău se încheie sau nu se reînnoiește după o perioadă de grație de 3 zile, eticheta ta va reveni la un număr aleatoriu.",
+    "premiumWarningActiveDiscriminator": "Eticheta ta personalizată de 4 cifre (#{discriminator}) este activă cât timp abonamentul tău Premium este activ. Dacă abonamentul tău se încheie sau nu se reînnoiește după o perioadă de grație de 3 zile, eticheta ta va reveni la un număr aleatoriu.",
     "@premiumWarningActiveDiscriminator": {
         "description": "Warning shown when premium user already has a custom discriminator.",
         "placeholders": {
@@ -2205,7 +2205,7 @@
     },
     "premiumUpsellCustomizeTag": "Personalizează-ți eticheta de 4 cifre sau păstreaz-o când îți schimbi numele de utilizator",
     "@premiumUpsellCustomizeTag": {
-        "description": "Upsell text encouraging non-premium users to get Plutonium for tag customization."
+        "description": "Upsell text encouraging non-premium users to get Premium for tag customization."
     },
     "fluxerTagUpdated": "Nume de utilizator actualizat",
     "@fluxerTagUpdated": {
@@ -2239,9 +2239,9 @@
     "@changeFluxerTag": {
         "description": "Button label to open the username change flow."
     },
-    "customizeTagWithPlutoniumTooltip": "Personalizează-ți eticheta cu 4 cifre (#{discriminator}) după bunul plac cu Plutonium",
+    "customizeTagWithPlutoniumTooltip": "Personalizează-ți eticheta cu 4 cifre (#{discriminator}) după bunul plac cu Premium",
     "@customizeTagWithPlutoniumTooltip": {
-        "description": "Tooltip on the Plutonium upsell button next to the username button.",
+        "description": "Tooltip on the Premium upsell button next to the username button.",
         "placeholders": {
             "discriminator": {
                 "type": "String"
@@ -2252,7 +2252,7 @@
     "@changeUsernameAndTagHint": {
         "description": "Hint text below the username buttons."
     },
-    "customTagSubscriptionWarning": "Eticheta ta personalizată (#{discriminator}) este legată de abonamentul tău Plutonium și va reveni la o etichetă aleatorie dacă expiră.",
+    "customTagSubscriptionWarning": "Eticheta ta personalizată (#{discriminator}) este legată de abonamentul tău Premium și va reveni la o etichetă aleatorie dacă expiră.",
     "@customTagSubscriptionWarning": {
         "description": "Warning shown when user has a premium discriminator that is not lifetime.",
         "placeholders": {
@@ -2321,38 +2321,38 @@
     "@emojiPickerTitle": {
         "description": "Title for the emoji picker sheet."
     },
-    "plutoniumBadgePrivacyTitle": "Confidențialitate insignă Plutonium",
+    "plutoniumBadgePrivacyTitle": "Confidențialitate insignă Premium",
     "@plutoniumBadgePrivacyTitle": {
         "description": "Heading for the premium badge privacy settings section."
     },
-    "plutoniumBadgePrivacyDescription": "Controlează cum este afișată insigna ta Plutonium altora",
+    "plutoniumBadgePrivacyDescription": "Controlează cum este afișată insigna ta Premium altora",
     "@plutoniumBadgePrivacyDescription": {
         "description": "Subheading for the premium badge privacy settings section."
     },
-    "hidePlutoniumBadgeLabel": "Ascunde complet insigna Plutonium",
+    "hidePlutoniumBadgeLabel": "Ascunde complet insigna Premium",
     "@hidePlutoniumBadgeLabel": {
-        "description": "Label for the toggle to hide the Plutonium badge."
+        "description": "Label for the toggle to hide the Premium badge."
     },
-    "hidePlutoniumBadgeDescription": "Ascunde complet insigna ta Plutonium de alți utilizatori",
+    "hidePlutoniumBadgeDescription": "Ascunde complet insigna ta Premium de alți utilizatori",
     "@hidePlutoniumBadgeDescription": {
-        "description": "Description for the toggle to hide the Plutonium badge."
+        "description": "Description for the toggle to hide the Premium badge."
     },
-    "hidePlutoniumPurchaseDate": "Ascunde data achiziției Plutonium",
+    "hidePlutoniumPurchaseDate": "Ascunde data achiziției Premium",
     "@hidePlutoniumPurchaseDate": {
-        "description": "Label for the toggle to hide the Plutonium purchase date."
+        "description": "Label for the toggle to hide the Premium purchase date."
     },
-    "hidePlutoniumPurchaseDateWithDate": "Ascunde data achiziției Plutonium ({date})",
+    "hidePlutoniumPurchaseDateWithDate": "Ascunde data achiziției Premium ({date})",
     "@hidePlutoniumPurchaseDateWithDate": {
-        "description": "Label for the toggle to hide the Plutonium purchase date, showing the actual date.",
+        "description": "Label for the toggle to hide the Premium purchase date, showing the actual date.",
         "placeholders": {
             "date": {
                 "type": "String"
             }
         }
     },
-    "hidePurchaseDateDescription": "Elimină data primei achiziții de Plutonium de pe ecusonul tău",
+    "hidePurchaseDateDescription": "Elimină data primei achiziții de Premium de pe ecusonul tău",
     "@hidePurchaseDateDescription": {
-        "description": "Description for the toggle to hide the Plutonium purchase date."
+        "description": "Description for the toggle to hide the Premium purchase date."
     },
     "maskVisionaryAsSubscription": "Maschează Visionary ca abonament",
     "@maskVisionaryAsSubscription": {
@@ -2379,21 +2379,21 @@
     "@hideVisionaryIdDescription": {
         "description": "Description for the toggle to hide the Visionary ID badge."
     },
-    "avatarDescriptionNonPremium": "JPEG, PNG, WebP. Maxim 10 MB. Recomandat: 512×512 px. Avatarele animate (GIF) necesită Plutonium.",
+    "avatarDescriptionNonPremium": "JPEG, PNG, WebP. Maxim 10 MB. Recomandat: 512×512 px. Avatarele animate (GIF) necesită Premium.",
     "@avatarDescriptionNonPremium": {
-        "description": "Avatar helper text for non-premium users, mentioning Plutonium requirement for animated avatars."
+        "description": "Avatar helper text for non-premium users, mentioning Premium requirement for animated avatars."
     },
     "bannerPlutoniumUpsell": "Personalizează-ți profilul cu o imagine statică sau animată pentru banner, ca să iasă în evidență.",
     "@bannerPlutoniumUpsell": {
         "description": "Upsell text shown in place of banner upload for non-premium users."
     },
-    "getPlutonium": "Obține Plutonium",
+    "getPlutonium": "Obține Premium",
     "@getPlutonium": {
-        "description": "Button label for the Plutonium upsell call-to-action."
+        "description": "Button label for the Premium upsell call-to-action."
     },
-    "plutoniumNotAvailableTitle": "Plutonium",
+    "plutoniumNotAvailableTitle": "Premium",
     "@plutoniumNotAvailableTitle": {
-        "description": "Title for the Plutonium not-available-yet bottom sheet."
+        "description": "Title for the Premium not-available-yet bottom sheet."
     },
     "profilePreviewLabel": "Previzualizare",
     "@profilePreviewLabel": {
@@ -2440,7 +2440,7 @@
     "@communityNicknameLabel": {
         "description": "Label for the community nickname field"
     },
-    "perGuildPremiumUpsellText": "Personalizarea bannerului, culorii de accent și a biografiei pentru comunități individuale necesită Plutonium. Pseudonimul, avatarul și pronumele din comunitate sunt gratuite pentru toată lumea. Avatarurile animate necesită Plutonium.",
+    "perGuildPremiumUpsellText": "Personalizarea bannerului, culorii de accent și a biografiei pentru comunități individuale necesită Premium. Pseudonimul, avatarul și pronumele din comunitate sunt gratuite pentru toată lumea. Avatarurile animate necesită Premium.",
     "@perGuildPremiumUpsellText": {
         "description": "Upsell text for per-guild premium features"
     },
@@ -3277,7 +3277,7 @@
     },
     "userProfilePremiumSubscriberSinceTooltip": "Abonat la {premiumProductFullName} din {date}",
     "@userProfilePremiumSubscriberSinceTooltip": {
-        "description": "Badge label with a date in the user profile badges popout. Preserve {premiumProductFullName} and {date}; they are inserted by code. premiumProductFullName is the instance product name followed by its premium product name, for example Fluxer Plutonium. In English, keep \"subscriber since\" lowercase. Other locales should use natural local capitalization.",
+        "description": "Badge label with a date in the user profile badges popout. Preserve {premiumProductFullName} and {date}; they are inserted by code. premiumProductFullName is the instance product name followed by its premium product name, for example Premium. In English, keep \"subscriber since\" lowercase. Other locales should use natural local capitalization.",
         "placeholders": {
             "premiumProductFullName": {
                 "type": "String"
@@ -4339,7 +4339,7 @@
     },
     "systemDmComposerBarrier": "Anunțuri de sistem de la personalul {productName}. Nu poți răspunde aici.",
     "@systemDmComposerBarrier": {
-        "description": "Read-only system DM barrier message. productName is the Fluxer product name.",
+        "description": "Read-only system DM barrier message. productName is the Horizont product name.",
         "placeholders": {
             "productName": {
                 "type": "String"
@@ -5048,7 +5048,7 @@
     "@connectionRemoveFailed": {
         "description": "Toast shown when the delete request fails."
     },
-    "connectionTokenSavedToast": "Fluxer-verification salvat",
+    "connectionTokenSavedToast": "Horizont-verification salvat",
     "@connectionTokenSavedToast": {
         "description": "Toast shown after the token file is saved successfully."
     },
@@ -5308,7 +5308,7 @@
     },
     "lookAndFeelCollapseDMsLabel": "Restrânge DM-urile în dosar",
     "@lookAndFeelCollapseDMsLabel": {
-        "description": "Toggle label — collapse unread DMs into the Fluxer button folder."
+        "description": "Toggle label — collapse unread DMs into the Horizont button folder."
     },
     "lookAndFeelCollapseDMsDescription": "Când este activată, mesajele directe necitite din bara laterală a serverului sunt restrânse într-un folder pe butonul {productName}. Apăsați butonul {productName} când sunteți pe pagina Mesaje directe pentru a extinde sau restrânge folderul.",
     "@lookAndFeelCollapseDMsDescription": {
@@ -5877,7 +5877,7 @@
     },
     "accessibilityReducedMotionOverrideLabel": "Reducerea mișcării",
     "@accessibilityReducedMotionOverrideLabel": {
-        "description": "Toggle label for reducing motion in Fluxer."
+        "description": "Toggle label for reducing motion in Horizont."
     },
     "accessibilityReducedMotionOverrideSyncedDescription": "Dezactivează animațiile și tranzițiile. Controlate în prezent de setările sistemului tău.",
     "@accessibilityReducedMotionOverrideSyncedDescription": {
@@ -6858,7 +6858,7 @@
     },
     "characterCounterRemainingPlutoniumUpsell": "{remaining} caractere rămase. Obține {productName} pentru a scrie până la {premiumMaxLength} caractere.",
     "@characterCounterRemainingPlutoniumUpsell": {
-        "description": "Character counter tooltip with a Plutonium upsell when nearing the limit.",
+        "description": "Character counter tooltip with a Premium upsell when nearing the limit.",
         "placeholders": {
             "remaining": {
                 "type": "int"
@@ -7840,7 +7840,7 @@
         "placeholders": {
             "productName": {
                 "type": "String",
-                "example": "Fluxer"
+                "example": "Horizont"
             }
         }
     },
@@ -8511,7 +8511,7 @@
     },
     "addGuildImportTemplateInvalid": "Datele șablonului comunității sunt invalide sau incorecte.",
     "@addGuildImportTemplateInvalid": {
-        "description": "API error when Fluxer rejects the imported community template payload."
+        "description": "API error when Horizont rejects the imported community template payload."
     },
     "chatMessageRemoveAllReactionsConfirmTitle": "Elimină toate reacțiile",
     "@chatMessageRemoveAllReactionsConfirmTitle": {
@@ -10286,26 +10286,26 @@
     "@userSettingsNavSecurityLogin": {
         "description": "User settings navigation item for security and login settings."
     },
-    "userSettingsNavFluxerPlutonium": "Fluxer Plutonium",
+    "userSettingsNavFluxerPlutonium": "Premium",
     "@userSettingsNavFluxerPlutonium": {
-        "description": "User settings navigation item for Fluxer Plutonium subscription settings."
+        "description": "User settings navigation item for Premium subscription settings."
     },
     "userSettingsNavGiftsAndCodes": "Cadouri",
     "@userSettingsNavGiftsAndCodes": {
         "description": "User settings navigation item for gifts and promo codes."
     },
     "giftSettingsClaimAccountTitle": "Revendică-ți contul",
-    "giftSettingsClaimAccountDescription": "Revendică-ți contul pentru a răscumpăra sau gestiona codurile cadou Plutonium.",
+    "giftSettingsClaimAccountDescription": "Revendică-ți contul pentru a răscumpăra sau gestiona codurile cadou Premium.",
     "giftSettingsRedeemTitle": "Valorifică un cadou",
-    "giftSettingsRedeemDescription": "Introdu un cod cadou pentru a răscumpăra Plutonium pentru contul tău.",
+    "giftSettingsRedeemDescription": "Introdu un cod cadou pentru a răscumpăra Premium pentru contul tău.",
     "giftSettingsRedeemPlaceholder": "Introdu codul cadou…",
     "giftSettingsRedeemButton": "Valorifică",
-    "giftSettingsRedeemSuccess": "Cadou răscumpărat cu succes. Bucură-te de Plutonium.",
+    "giftSettingsRedeemSuccess": "Cadou răscumpărat cu succes. Bucură-te de Premium.",
     "giftSettingsPurchasedTitle": "Cadouri cumpărate",
-    "giftSettingsPurchasedDescription": "Gestionează codurile cadou Plutonium pe care le-ai achiziționat. Distribuie URL-ul cadoului cu cineva drag sau valorifică-l pentru tine!",
+    "giftSettingsPurchasedDescription": "Gestionează codurile cadou Premium pe care le-ai achiziționat. Distribuie URL-ul cadoului cu cineva drag sau valorifică-l pentru tine!",
     "giftSettingsEmptyTitle": "Încă niciun cadou",
-    "giftSettingsEmptyDescription": "Cumpără un cadou Plutonium din fila Plutonium pentru a-l împărtăși cu prietenii.",
-    "giftSettingsGoToPlutonium": "Mergi la Plutonium",
+    "giftSettingsEmptyDescription": "Cumpără un cadou Premium din fila Premium pentru a-l împărtăși cu prietenii.",
+    "giftSettingsGoToPlutonium": "Mergi la Premium",
     "giftSettingsLoadFailedTitle": "Nu s-a putut încărca inventarul de cadouri",
     "giftSettingsLoadFailedDescription": "Încearcă din nou mai târziu.",
     "giftSettingsTryAgain": "Încearcă din nou",
@@ -10342,8 +10342,8 @@
     "premiumMonthly": "Lunar",
     "premiumYearly": "Anual",
     "premiumBuyGift": "Cumpără cadou",
-    "premiumScrollPrompt": "Derulează în jos pentru a vedea toate beneficiile incluse cu Plutonium",
-    "premiumFreeVsPlutonium": "Gratuit vs Plutonium",
+    "premiumScrollPrompt": "Derulează în jos pentru a vedea toate beneficiile incluse cu Premium",
+    "premiumFreeVsPlutonium": "Gratuit vs Premium",
     "premiumFreeColumn": "Gratuit",
     "premiumGiftBannerOne": "Ai un nou cod cadou care te așteaptă!",
     "premiumGiftBannerMany": "Ai {count} coduri cadou noi care te așteaptă!",
@@ -10396,13 +10396,13 @@
             }
         }
     },
-    "premiumGiftGraceEnded": "Timpul tău cadou s-a încheiat. Abonează-te pentru a păstra Plutonium.",
+    "premiumGiftGraceEnded": "Timpul tău cadou s-a încheiat. Abonează-te pentru a păstra Premium.",
     "@premiumGiftGraceEnded": {
-        "description": "Plutonium settings summary line shown during the grace period after gifted Plutonium time runs out."
+        "description": "Premium settings summary line shown during the grace period after gifted Premium time runs out."
     },
     "premiumGiftTimeAddedAfterSubscription": "Vei fi taxat acum. Timpul tău cadou rămas se adaugă după perioada plătită, astfel încât nimic din el să nu se piardă.",
     "@premiumGiftTimeAddedAfterSubscription": {
-        "description": "Note next to the subscription plans when the user still has gifted Plutonium time left."
+        "description": "Note next to the subscription plans when the user still has gifted Premium time left."
     },
     "premiumComparisonFeatureColumn": "Funcție",
     "premiumDisclaimerRefund": "Rambursări self-service disponibile în termen de 3 zile de la plată, o dată la 30 de zile. Rambursarea unui abonament îl anulează. Cumpărătorii din UE/SEE renunță la dreptul de retragere de 14 zile la finalizarea comenzii pentru a accesa conținutul imediat. Folosește butonul de rambursare din aplicație în loc de o anulare a plății. Anulările plăților pot restricționa permanent contul tău. Stripe gestionează plățile în siguranță. Nu vedem niciodată numărul complet al cardului tău.",
@@ -10413,11 +10413,11 @@
     "premiumPlanUnavailable": "Acest plan nu este disponibil. Contactează asistența.",
     "premiumPlanUnavailableSelfHosted": "Acest plan nu este disponibil. Contactează administratorii acestei instanțe.",
     "@premiumPlanUnavailableSelfHosted": {
-        "description": "Error shown on a self-hosted instance when the selected Plutonium plan is not available. Names no support mailbox."
+        "description": "Error shown on a self-hosted instance when the selected Premium plan is not available. Names no support mailbox."
     },
     "premiumDistributionPriceNote": "Prețurile din această versiune a aplicației sunt puțin mai mari, deoarece {percent} din fiecare plată merge către costurile de distribuire a acesteia.",
     "@premiumDistributionPriceNote": {
-        "description": "Note under the Plutonium plan prices in app builds whose prices include an extra charge for the place the app was installed from. percent is a formatted percentage such as 5%.",
+        "description": "Note under the Premium plan prices in app builds whose prices include an extra charge for the place the app was installed from. percent is a formatted percentage such as 5%.",
         "placeholders": {
             "percent": {
                 "type": "String"
@@ -10425,7 +10425,7 @@
         }
     },
     "premiumCompletePaymentTitle": "Finalizează plata",
-    "premiumCompletePaymentBody": "Acum vei fi redirecționat către Stripe pentru a finaliza plata. Revino la Fluxer după ce ai terminat.",
+    "premiumCompletePaymentBody": "Acum vei fi redirecționat către Stripe pentru a finaliza plata. Revino la Horizont după ce ai terminat.",
     "premiumChoosePaymentMethodTitle": "Alege metoda de plată",
     "premiumPixPaymentPromptDescription": "Plătește cu Pix automat pentru a autoriza direct de pe banca ta braziliană taxele recurente. Sau alege să folosești cardul pentru a introduce un card de credit pe ecranul următor al Stripe.",
     "premiumUsePix": "Folosește Pix",
@@ -10437,7 +10437,7 @@
     "premiumAlreadyVisionaryTitle": "Ești deja Visionary",
     "premiumAlreadyVisionaryBody": "Visionary include deja acces permanent, deci nu este necesar un abonament recurent. Poți cumpăra în continuare cadouri pentru alții.",
     "premiumExistingSubscriptionTitle": "Abonamentul există deja",
-    "premiumExistingSubscriptionBody": "Am găsit un abonament Fluxer Plutonium existent pentru acest cont. Gestionați-l în portalul de facturare securizat pentru a actualiza detaliile de plată sau pentru a verifica starea reînnoirii. Dacă tocmai ați plătit, așteptați un minut și redeschideți această pagină.",
+    "premiumExistingSubscriptionBody": "Am găsit un abonament Premium existent pentru acest cont. Gestionați-l în portalul de facturare securizat pentru a actualiza detaliile de plată sau pentru a verifica starea reînnoirii. Dacă tocmai ați plătit, așteptați un minut și redeschideți această pagină.",
     "premiumPurchasesDisabledTitle": "Achizițiile nu sunt disponibile",
     "premiumPurchasesDisabledBody": "Achizițiile sunt dezactivate pentru acest cont. Contactați {supportEmail} dacă credeți că este o greșeală.",
     "@premiumPurchasesDisabledBody": {
@@ -10452,8 +10452,8 @@
     "@premiumPurchasesDisabledBodySelfHosted": {
         "description": "Shown on a self-hosted instance when purchases are disabled for the account. Names no email address."
     },
-    "premiumClaimAccountToPurchase": "Revendică-ți contul pentru a cumpăra Fluxer Plutonium.",
-    "premiumVerifyEmailToPurchase": "Trebuie să îți verifici emailul înainte de a putea achiziționa Fluxer Plutonium.",
+    "premiumClaimAccountToPurchase": "Revendică-ți contul pentru a cumpăra Premium.",
+    "premiumVerifyEmailToPurchase": "Trebuie să îți verifici emailul înainte de a putea achiziționa Premium.",
     "premiumPerkCommunities": "Comunități",
     "premiumPerkMessageCharacterLimit": "Limită de caractere mesaj",
     "premiumPerkFileUploadSize": "Dimensiune fișier încărcat",
@@ -10492,8 +10492,8 @@
     "storePlutoniumHighlightsMore": "Și multe altele",
     "storePlutoniumRenewsThroughPlay": "Se reînnoiește automat prin Google Play până la anulare.",
     "storePlutoniumRenewsThroughAppStore": "Se reînnoiește automat prin App Store până la anulare.",
-    "storePlutoniumAlreadySubscribed": "Ai deja un abonament Fluxer Plutonium.",
-    "storePlutoniumWaiting": "Achiziție primită. Plutonium va apărea aici odată ce se activează.",
+    "storePlutoniumAlreadySubscribed": "Ai deja un abonament Premium.",
+    "storePlutoniumWaiting": "Achiziție primită. Premium va apărea aici odată ce se activează.",
     "storePlutoniumVisionaryStatus": "Visionary include deja acces permanent, așa că nu este necesar un abonament recurent.",
     "userSettingsNavPrivacyDashboard": "Panou de confidențialitate",
     "@userSettingsNavPrivacyDashboard": {
@@ -10713,7 +10713,7 @@
         "placeholders": {
             "productName": {
                 "type": "String",
-                "example": "Fluxer"
+                "example": "Horizont"
             }
         }
     },
@@ -10735,7 +10735,7 @@
         "placeholders": {
             "productName": {
                 "type": "String",
-                "example": "Fluxer"
+                "example": "Horizont"
             }
         }
     },
@@ -11027,9 +11027,9 @@
     },
     "notificationsPushRelaySectionTitle": "Releu de notificări push",
     "@notificationsPushRelaySectionTitle": {
-        "description": "Notification settings section title for the Fluxer push relay."
+        "description": "Notification settings section title for the Horizont push relay."
     },
-    "notificationsPushRelaySectionDescription": "{pushProvider} livrează notificări push doar prin propriul serviciu, așa că notificările pentru acest dispozitiv trec prin releul Fluxer.",
+    "notificationsPushRelaySectionDescription": "{pushProvider} livrează notificări push doar prin propriul serviciu, așa că notificările pentru acest dispozitiv trec prin releul Horizont.",
     "@notificationsPushRelaySectionDescription": {
         "description": "Notification settings section description explaining why the push relay exists.",
         "placeholders": {
@@ -11038,9 +11038,9 @@
             }
         }
     },
-    "notificationsPushRelayConsentLabel": "Folosește releul push Fluxer",
+    "notificationsPushRelayConsentLabel": "Folosește releul push Horizont",
     "@notificationsPushRelayConsentLabel": {
-        "description": "Toggle label for agreeing to the Fluxer push relay on this device."
+        "description": "Toggle label for agreeing to the Horizont push relay on this device."
     },
     "notificationsPushRelayConsentDescription": "Dacă dezactivezi asta, înregistrarea push a acestui dispozitiv este eliminată, iar dispozitivul nu mai primește notificări push.",
     "@notificationsPushRelayConsentDescription": {
@@ -11048,9 +11048,9 @@
     },
     "pushRelayConsentTitle": "Releu de notificări push",
     "@pushRelayConsentTitle": {
-        "description": "Title of the one-time Fluxer push relay consent sheet."
+        "description": "Title of the one-time Horizont push relay consent sheet."
     },
-    "pushRelayConsentDescription": "{pushProvider} livrează notificări push doar prin propriul serviciu, așa că notificările pentru acest dispozitiv trec prin releul Fluxer.",
+    "pushRelayConsentDescription": "{pushProvider} livrează notificări push doar prin propriul serviciu, așa că notificările pentru acest dispozitiv trec prin releul Horizont.",
     "@pushRelayConsentDescription": {
         "description": "Subtitle of the push relay consent sheet explaining why the relay exists.",
         "placeholders": {
@@ -11348,7 +11348,7 @@
     "@userSettingsNavAppLogs": {
         "description": "User settings navigation item for in-app logs."
     },
-    "userSettingsNavFluxerAppPrivacyPolicy": "Politica de confidențialitate a aplicației Fluxer",
+    "userSettingsNavFluxerAppPrivacyPolicy": "Politica de confidențialitate a aplicației Horizont",
     "userSettingsNavDeveloperTools": "Instrumente pentru dezvoltatori",
     "@userSettingsNavDeveloperTools": {
         "description": "User settings navigation item for staff developer tools."
@@ -11600,25 +11600,25 @@
     "@instanceUrlLabel": {
         "description": "Label for the self-hosted instance URL input on the login screen."
     },
-    "instanceUrlPlaceholder": "Introdu adresa URL a instanței (ex. fluxer.com)",
+    "instanceUrlPlaceholder": "Introdu adresa URL a instanței (ex. chat.horizontmc.eu)",
     "@instanceUrlPlaceholder": {
         "description": "Placeholder for the self-hosted instance URL input."
     },
-    "instanceUrlHelper": "Folosește fluxer.com pentru instanța oficială sau URL-ul exact al unei instanțe auto-găzduite.",
+    "instanceUrlHelper": "Folosește chat.horizontmc.eu pentru instanța oficială sau URL-ul exact al unei instanțe auto-găzduite.",
     "@instanceUrlHelper": {
         "description": "Helper text explaining official vs self-hosted instance URLs."
     },
-    "resetToDefaultInstance": "Resetează la Fluxer",
+    "resetToDefaultInstance": "Resetează la Horizont",
     "@resetToDefaultInstance": {
-        "description": "Tooltip for the button that resets the instance URL to the official Fluxer instance."
+        "description": "Tooltip for the button that resets the instance URL to the official Horizont instance."
     },
     "instanceConnect": "Conectare",
     "@instanceConnect": {
-        "description": "Button label to connect to a custom Fluxer instance."
+        "description": "Button label to connect to a custom Horizont instance."
     },
     "instanceConnecting": "Se conectează…",
     "@instanceConnecting": {
-        "description": "Status text while discovering a custom Fluxer instance."
+        "description": "Status text while discovering a custom Horizont instance."
     },
     "instanceConnectFailed": "Nu s-a putut conecta la instanță",
     "@instanceConnectFailed": {
@@ -11643,7 +11643,7 @@
     },
     "changeInstance": "Schimbă",
     "@changeInstance": {
-        "description": "Link to change the connected Fluxer instance."
+        "description": "Link to change the connected Horizont instance."
     },
     "instanceConnectionRequired": "Conectează-te la instanță pentru a te autentifica",
     "@instanceConnectionRequired": {
@@ -15245,7 +15245,7 @@
     "@homeQuickActionDms": {
         "description": "Home screen quick action that opens Direct Messages."
     },
-    "assistantNeedsLogin": "Deschide Fluxer și conectează-te mai întâi.",
+    "assistantNeedsLogin": "Deschide Horizont și conectează-te mai întâi.",
     "@assistantNeedsLogin": {
         "description": "Siri/Shortcuts result when the user is logged out."
     },
@@ -15253,7 +15253,7 @@
     "@assistantNotInVoice": {
         "description": "Siri/Shortcuts result when mute or leave runs with no live call."
     },
-    "assistantNotFound": "Fluxer nu a putut găsi asta.",
+    "assistantNotFound": "Horizont nu a putut găsi asta.",
     "@assistantNotFound": {
         "description": "Siri/Shortcuts result when a friend, channel, or community cannot be resolved."
     },
@@ -15261,7 +15261,7 @@
     "@assistantDmsDisabled": {
         "description": "Siri/Shortcuts result when DM actions are blocked by instance config."
     },
-    "assistantFailed": "Fluxer nu a putut finaliza asta.",
+    "assistantFailed": "Horizont nu a putut finaliza asta.",
     "@assistantFailed": {
         "description": "Siri/Shortcuts fallback when an assistant command fails."
     },
@@ -15278,7 +15278,7 @@
             }
         }
     },
-    "assistantOkOpened": "Deschid Fluxer.",
+    "assistantOkOpened": "Deschid Horizont.",
     "lookAndFeelChatWallpaperTitle": "Fundal chat",
     "@lookAndFeelChatWallpaperTitle": {
         "description": "Look and Feel section title for chat wallpaper presets."
@@ -16192,7 +16192,7 @@
     },
     "notificationsPushDeliveryRelayOff": "Dezactivat",
     "@notificationsPushDeliveryRelayOff": {
-        "description": "Fluxer relay is required but not enabled for this device."
+        "description": "Horizont relay is required but not enabled for this device."
     },
     "appIconAndroidChangeConfirm": "Schimbă pictograma",
     "@appIconAndroidChangeConfirm": {
@@ -17648,7 +17648,7 @@
     },
     "storePlutoniumRestorePurchases": "Restaurează achizițiile",
     "@storePlutoniumRestorePurchases": {
-        "description": "Button on the iOS Plutonium store page that restores App Store subscriptions bought with the same Apple ID."
+        "description": "Button on the iOS Premium store page that restores App Store subscriptions bought with the same Apple ID."
     },
     "notificationsPushDeliveryProviderLabel": "Furnizor push",
     "@notificationsPushDeliveryProviderLabel": {
@@ -17674,17 +17674,17 @@
     "@notificationsPushDeliveryGatewayLabel": {
         "description": "Label for the UnifiedPush gateway host on notification settings."
     },
-    "notificationsPushDeliveryRelayLabel": "Releu Fluxer Push",
+    "notificationsPushDeliveryRelayLabel": "Releu Horizont Push",
     "@notificationsPushDeliveryRelayLabel": {
-        "description": "Label for Fluxer Push relay status on notification settings."
+        "description": "Label for Horizont Push relay status on notification settings."
     },
     "notificationsPushDeliveryRelayInUse": "În uz",
     "@notificationsPushDeliveryRelayInUse": {
-        "description": "Fluxer relay is active for this device."
+        "description": "Horizont relay is active for this device."
     },
     "notificationsPushDeliveryRelayNotUsed": "Nefolosit",
     "@notificationsPushDeliveryRelayNotUsed": {
-        "description": "This push provider does not use the Fluxer relay."
+        "description": "This push provider does not use the Horizont relay."
     },
     "appIconSectionDescriptionAndroid": "Alege pictograma care apare pe ecranul de pornire. Schimbarea pictogramei repornește aplicația.",
     "@appIconSectionDescriptionAndroid": {
@@ -17694,7 +17694,7 @@
     "@appIconAndroidChangeTitle": {
         "description": "Title for the confirmation sheet before changing the app icon on Android."
     },
-    "appIconAndroidChangeDescription": "Fluxer va reporni ca să aplice noua pictogramă de pe ecranul de pornire.",
+    "appIconAndroidChangeDescription": "Horizont va reporni ca să aplice noua pictogramă de pe ecranul de pornire.",
     "@appIconAndroidChangeDescription": {
         "description": "Body for the confirmation sheet before changing the app icon on Android."
     },
@@ -17722,13 +17722,13 @@
     "@appIconOptionGreyscaleBrutalist": {
         "description": "App icon option for the greyscale brutalist alternate icon."
     },
-    "advancedCrashReportingSectionDescription": "Ajută Fluxer să remedieze erorile din această aplicație partajând date despre blocări și performanță. Această opțiune este dezactivată în mod implicit.",
+    "advancedCrashReportingSectionDescription": "Ajută Horizont să remedieze erorile din această aplicație partajând date despre blocări și performanță. Această opțiune este dezactivată în mod implicit.",
     "@advancedCrashReportingSectionDescription": {
-        "description": "Advanced settings section description for opt-in crash and performance reporting, which is off until the user turns it on. Keep the name Fluxer as is. Fluxer is the company that runs the error tracker."
+        "description": "Advanced settings section description for opt-in crash and performance reporting, which is off until the user turns it on. Keep the name Horizont as is. Horizont is the company that runs the error tracker."
     },
-    "advancedCrashReportingDescription": "Rapoartele ajung la sistemul de urmărire a erorilor al Fluxer, chiar dacă ești conectat la o altă instanță. Sunt asociate cu un ID aleatoriu al acestei instalări și nu includ ID-ul contului tău, nume de instanțe sau conținutul mesajelor.",
+    "advancedCrashReportingDescription": "Rapoartele ajung la sistemul de urmărire a erorilor al Horizont, chiar dacă ești conectat la o altă instanță. Sunt asociate cu un ID aleatoriu al acestei instalări și nu includ ID-ul contului tău, nume de instanțe sau conținutul mesajelor.",
     "@advancedCrashReportingDescription": {
-        "description": "Toggle description for crash and performance reporting. Reports always go to the error tracker run by Fluxer, the company, never to the instance the user is signed in to, and leave out instance names, IDs and message content. Keep the name Fluxer as is."
+        "description": "Toggle description for crash and performance reporting. Reports always go to the error tracker run by Horizont, the company, never to the instance the user is signed in to, and leave out instance names, IDs and message content. Keep the name Horizont as is."
     },
     "observabilityReportingConsentTitle": "Ajută la remedierea blocărilor",
     "@observabilityReportingConsentTitle": {
@@ -17750,13 +17750,13 @@
     },
     "userSettingsGiveFeedback": "Trimite feedback",
     "@userSettingsGiveFeedback": {
-        "description": "User settings navigation action to open the Fluxer feedback site."
+        "description": "User settings navigation action to open the Horizont feedback site."
     },
     "instanceInvalidDiscoveryResponse": "Nu am putut citi configurația acestei instanțe. Verifică adresa și încearcă din nou.",
     "@instanceInvalidDiscoveryResponse": {
         "description": "Error when the instance discovery document cannot be parsed."
     },
-    "instanceOutdatedForClient": "Această instanță este prea veche pentru această aplicație. Cere administratorului {domain} să actualizeze Fluxer.",
+    "instanceOutdatedForClient": "Această instanță este prea veche pentru această aplicație. Cere administratorului {domain} să actualizeze Horizont.",
     "@instanceOutdatedForClient": {
         "description": "Error when the instance api_code_version is below what this client requires.",
         "placeholders": {
@@ -17765,7 +17765,7 @@
             }
         }
     },
-    "instanceRequiresNewerClient": "{domain} rulează o versiune Fluxer mai nouă decât această aplicație. Actualizează aplicația, apoi încearcă din nou.",
+    "instanceRequiresNewerClient": "{domain} rulează o versiune Horizont mai nouă decât această aplicație. Actualizează aplicația, apoi încearcă din nou.",
     "@instanceRequiresNewerClient": {
         "description": "Error when the instance speaks a protocol generation this client does not support.",
         "placeholders": {
@@ -18438,7 +18438,7 @@
     "@animatedImageUseStatic": {
         "description": "Body of the dialog shown when an animated image can't be used on this account."
     },
-    "gatewayOfflineToast": "Ești offline. Fluxer se reconectează când revii online.",
+    "gatewayOfflineToast": "Ești offline. Horizont se reconectează când revii online.",
     "@gatewayOfflineToast": {
         "description": "Banner shown instead of the reconnecting message when the device has no network connection. The app keeps showing cached content and reconnects on its own."
     },
@@ -18660,9 +18660,9 @@
     "@stickerPickerNoResultsBody": {
         "description": "Body shown in the sticker picker when the search matches nothing."
     },
-    "stickerPlutoniumUpsellText": "Deblochează {stickerCount} din {communityCount} cu Plutonium.",
+    "stickerPlutoniumUpsellText": "Deblochează {stickerCount} din {communityCount} cu Premium.",
     "@stickerPlutoniumUpsellText": {
-        "description": "Upsell banner text in the sticker picker for users without Plutonium. {stickerCount} is a sticker count label and {communityCount} is a community count label.",
+        "description": "Upsell banner text in the sticker picker for users without Premium. {stickerCount} is a sticker count label and {communityCount} is a community count label.",
         "placeholders": {
             "stickerCount": {
                 "type": "String"
@@ -18762,9 +18762,9 @@
     "@operatorPassHideCount": {
         "description": "Switch to hide Operator Pass count on the badge."
     },
-    "plutoniumNotSoldHere": "Plutonium nu poate fi cumpărat în această versiune a aplicației.",
+    "plutoniumNotSoldHere": "Premium nu poate fi cumpărat în această versiune a aplicației.",
     "@plutoniumNotSoldHere": {
-        "description": "Body of the sheet shown when someone taps a Plutonium upsell in a build that does not sell Plutonium, and the message on the Plutonium page when purchases are off in this build."
+        "description": "Body of the sheet shown when someone taps a Premium upsell in a build that does not sell Premium, and the message on the Premium page when purchases are off in this build."
     },
     "sudoEmailCodeSend": "Trimite-mi un cod prin e-mail",
     "@sudoEmailCodeSend": {
@@ -18862,13 +18862,13 @@
     "@dangerZoneDeleteNowConfirmBody": {
         "description": "Body of the confirmation sheet after tapping \"Delete now\"."
     },
-    "dangerZoneDeleteAppStoreBilling": "Abonamentul tău Plutonium este facturat de Apple. Ștergerea contului nu îl anulează, așa că anulează-l mai întâi în App Store.",
+    "dangerZoneDeleteAppStoreBilling": "Abonamentul tău Premium este facturat de Apple. Ștergerea contului nu îl anulează, așa că anulează-l mai întâi în App Store.",
     "@dangerZoneDeleteAppStoreBilling": {
-        "description": "Notice in the delete account sheet when the Plutonium subscription was bought in the App Store."
+        "description": "Notice in the delete account sheet when the Premium subscription was bought in the App Store."
     },
-    "dangerZoneDeleteGooglePlayBilling": "Abonamentul tău Plutonium este facturat de Google Play. Ștergerea contului nu îl anulează, așa că anulează-l mai întâi în Google Play.",
+    "dangerZoneDeleteGooglePlayBilling": "Abonamentul tău Premium este facturat de Google Play. Ștergerea contului nu îl anulează, așa că anulează-l mai întâi în Google Play.",
     "@dangerZoneDeleteGooglePlayBilling": {
-        "description": "Notice in the delete account sheet when the Plutonium subscription was bought in Google Play."
+        "description": "Notice in the delete account sheet when the Premium subscription was bought in Google Play."
     },
     "dangerZoneDeleteOwnsCommunitiesList": "Deții aceste comunități. Șterge-le pe fiecare sau cedează-le altui membru înainte să îți ștergi contul.",
     "@dangerZoneDeleteOwnsCommunitiesList": {
@@ -18890,7 +18890,7 @@
     "@matureMediaMinorLockedLabel": {
         "description": "Shown on blurred sensitive media when the account belongs to a minor, in place of the reveal button."
     },
-    "matureContentAppLockedBody": "Conținutul 18+ este dezactivat pe iPhone și iPad. Pentru a vedea aici comunitățile și canalele marcate 18+, deschide Fluxer pe web sau pe desktop, mergi la „Confidențialitate” în setări și activează „Permite conținut 18+ pe iPhone și iPad”.",
+    "matureContentAppLockedBody": "Conținutul 18+ este dezactivat pe iPhone și iPad. Pentru a vedea aici comunitățile și canalele marcate 18+, deschide Horizont pe web sau pe desktop, mergi la „Confidențialitate” în setări și activează „Permite conținut 18+ pe iPhone și iPad”.",
     "@matureContentAppLockedBody": {
         "description": "Body of the gate shown in place of an 18+ community or channel in the iOS app when the account has not allowed 18+ content on the web. The quoted labels must match the web app's Privacy tab and switch."
     },
@@ -18898,15 +18898,15 @@
     "@matureMessageHiddenPreview": {
         "description": "Shown instead of a message preview in the inbox, mentions, saved messages and the DM list when 18+ content is not available to the account or device."
     },
-    "ageRangeUnderMinimumTitle": "Fluxer nu este disponibil pentru acest cont",
+    "ageRangeUnderMinimumTitle": "Horizont nu este disponibil pentru acest cont",
     "@ageRangeUnderMinimumTitle": {
         "description": "Title of the full-screen page shown on iPhone and iPad when the age range shared by the Apple Account is under 13."
     },
-    "ageRangeUnderMinimumBody": "Intervalul de vârstă partajat de Apple Account este sub 13 ani. Fluxer este doar pentru persoane de 13 ani sau mai mult.",
+    "ageRangeUnderMinimumBody": "Intervalul de vârstă partajat de Apple Account este sub 13 ani. Horizont este doar pentru persoane de 13 ani sau mai mult.",
     "@ageRangeUnderMinimumBody": {
         "description": "Body of the full-screen page shown on iPhone and iPad when the age range shared by the Apple Account is under 13."
     },
-    "sensitiveContentAppLockedHint": "Pentru a alege „Afișare” aici, deschide Fluxer pe web sau pe desktop, mergi la „Confidențialitate” în setări și activează „Permite conținut 18+ pe iPhone și iPad”.",
+    "sensitiveContentAppLockedHint": "Pentru a alege „Afișare” aici, deschide Horizont pe web sau pe desktop, mergi la „Confidențialitate” în setări și activează „Permite conținut 18+ pe iPhone și iPad”.",
     "@sensitiveContentAppLockedHint": {
         "description": "Hint under the sensitive content settings in the iOS app when the account has not allowed 18+ content on the web. The quoted labels must match the web app's labels."
     },
@@ -19033,49 +19033,49 @@
     "storePlutoniumManageHeading": "Abonamentul tău",
     "storePlutoniumAppleEula": "Termenii de utilizare standard ai Apple (EULA)",
     "@storePlutoniumAppleEula": {
-        "description": "Link under the iOS Plutonium buttons to Apple's standard end user licence agreement."
+        "description": "Link under the iOS Premium buttons to Apple's standard end user licence agreement."
     },
-    "storePlutoniumRestoreDone": "Abonamentul tău Plutonium a fost restaurat.",
+    "storePlutoniumRestoreDone": "Abonamentul tău Premium a fost restaurat.",
     "@storePlutoniumRestoreDone": {
-        "description": "Toast after \"Restore purchases\" on the iOS Plutonium page found and restored a subscription."
+        "description": "Toast after \"Restore purchases\" on the iOS Premium page found and restored a subscription."
     },
-    "storePlutoniumRestoreNothing": "Nu există niciun abonament Plutonium de restaurat pentru acest Apple Account.",
+    "storePlutoniumRestoreNothing": "Nu există niciun abonament Premium de restaurat pentru acest Apple Account.",
     "@storePlutoniumRestoreNothing": {
-        "description": "Toast after \"Restore purchases\" on the iOS Plutonium page found nothing to restore."
+        "description": "Toast after \"Restore purchases\" on the iOS Premium page found nothing to restore."
     },
     "storePlutoniumRestoreFailed": "Nu am putut restaura achizițiile. Încearcă din nou peste o clipă.",
     "@storePlutoniumRestoreFailed": {
-        "description": "Toast when \"Restore purchases\" on the iOS Plutonium page failed."
+        "description": "Toast when \"Restore purchases\" on the iOS Premium page failed."
     },
-    "storePlutoniumOwnedByOtherAccount": "Apple Account de pe acest dispozitiv plătește deja Plutonium pentru un alt cont Fluxer.",
+    "storePlutoniumOwnedByOtherAccount": "Apple Account de pe acest dispozitiv plătește deja Premium pentru un alt cont Horizont.",
     "@storePlutoniumOwnedByOtherAccount": {
-        "description": "Shown on the iOS Plutonium page when the App Store subscription on this device belongs to another Fluxer account."
+        "description": "Shown on the iOS Premium page when the App Store subscription on this device belongs to another Horizont account."
     },
-    "storePlutoniumClaimFailedTitle": "Plutonium nu a fost adăugat",
+    "storePlutoniumClaimFailedTitle": "Premium nu a fost adăugat",
     "@storePlutoniumClaimFailedTitle": {
-        "description": "Title of the dialog shown when the App Store confirmed a purchase but the server refused to add Plutonium."
+        "description": "Title of the dialog shown when the App Store confirmed a purchase but the server refused to add Premium."
     },
-    "storePlutoniumClaimFailedBody": "App Store a confirmat achiziția, dar Plutonium nu a putut fi adăugat în acest cont. Atinge „Restaurează achizițiile” pentru a încerca din nou sau contactează asistența dacă tot nu funcționează.",
+    "storePlutoniumClaimFailedBody": "App Store a confirmat achiziția, dar Premium nu a putut fi adăugat în acest cont. Atinge „Restaurează achizițiile” pentru a încerca din nou sau contactează asistența dacă tot nu funcționează.",
     "@storePlutoniumClaimFailedBody": {
-        "description": "Body of the dialog shown when the App Store confirmed a purchase but the server refused to add Plutonium."
+        "description": "Body of the dialog shown when the App Store confirmed a purchase but the server refused to add Premium."
     },
-    "storePlutoniumApprovalPending": "Achiziția ta așteaptă aprobarea. Plutonium este adăugat în contul tău după ce este aprobată.",
+    "storePlutoniumApprovalPending": "Achiziția ta așteaptă aprobarea. Premium este adăugat în contul tău după ce este aprobată.",
     "@storePlutoniumApprovalPending": {
-        "description": "Status line on the Plutonium page while a purchase waits for approval, for example Ask to Buy."
+        "description": "Status line on the Premium page while a purchase waits for approval, for example Ask to Buy."
     },
-    "storePlutoniumLoadFailed": "Nu am putut încărca planurile Plutonium. Verifică-ți conexiunea și încearcă din nou.",
+    "storePlutoniumLoadFailed": "Nu am putut încărca planurile Premium. Verifică-ți conexiunea și încearcă din nou.",
     "@storePlutoniumLoadFailed": {
-        "description": "Message on the Plutonium page when the plans failed to load."
+        "description": "Message on the Premium page when the plans failed to load."
     },
     "storePlutoniumRetry": "Încearcă din nou",
     "@storePlutoniumRetry": {
-        "description": "Button on the Plutonium page that loads the plans again after a failure."
+        "description": "Button on the Premium page that loads the plans again after a failure."
     },
-    "observabilityReportingConsentSubtitle": "Fluxer s-a închis neașteptat. Trimiterea unui raport de blocare ne ajută să găsim și să remediem problema mai repede.",
+    "observabilityReportingConsentSubtitle": "Horizont s-a închis neașteptat. Trimiterea unui raport de blocare ne ajută să găsim și să remediem problema mai repede.",
     "@observabilityReportingConsentSubtitle": {
-        "description": "Subtitle on the post-crash crash reporting opt-in sheet. Keep the name Fluxer as is."
+        "description": "Subtitle on the post-crash crash reporting opt-in sheet. Keep the name Horizont as is."
     },
-    "observabilityReportingConsentBody": "Rapoartele includ jurnale de blocare, erori, date de performanță, durata cererilor de rețea și ecranele și atingerile care au dus la o problemă, asociate cu un ID aleatoriu pentru această instalare. Nu includ niciodată conținutul mesajelor și ajung doar la sistemul propriu de urmărire a erorilor al Fluxer. Poți dezactiva această opțiune oricând.",
+    "observabilityReportingConsentBody": "Rapoartele includ jurnale de blocare, erori, date de performanță, durata cererilor de rețea și ecranele și atingerile care au dus la o problemă, asociate cu un ID aleatoriu pentru această instalare. Nu includ niciodată conținutul mesajelor și ajung doar la sistemul propriu de urmărire a erorilor al Horizont. Poți dezactiva această opțiune oricând.",
     "@observabilityReportingConsentBody": {
         "description": "Body copy on the post-crash crash reporting opt-in sheet explaining what is collected."
     },
@@ -19126,7 +19126,7 @@
     "@userSettingsNavHelp": {
         "description": "User settings navigation item that opens the help center on the official instance."
     },
-    "instanceInsecureConnection": "{domain} nu folosește o conexiune securizată (https). Fluxer se conectează prin http doar la instanțele din rețeaua ta locală.",
+    "instanceInsecureConnection": "{domain} nu folosește o conexiune securizată (https). Horizont se conectează prin http doar la instanțele din rețeaua ta locală.",
     "@instanceInsecureConnection": {
         "description": "Error when adding an instance whose address uses http on the public internet. domain is the instance address.",
         "placeholders": {
@@ -19435,7 +19435,7 @@
     },
     "notificationChannelDescription": "Mesaje și alerte",
     "@notificationChannelDescription": {
-        "description": "Description shown for Fluxer notification channels in Android settings."
+        "description": "Description shown for Horizont notification channels in Android settings."
     },
     "notificationNewMessageFallback": "Mesaj nou",
     "@notificationNewMessageFallback": {

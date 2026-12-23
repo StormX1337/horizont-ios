@@ -6,11 +6,11 @@ import 'package:fluxer_dart/export.dart';
 // Preserves the global endpoint holder API used across provider and link code.
 // ignore: avoid_classes_with_only_static_members
 abstract final class InstanceEndpoints {
-  static const String defaultMedia = 'https://fluxerusercontent.com';
-  static const String defaultStaticCdn = 'https://fluxerstatic.com';
-  static const String defaultInvite = 'https://fluxer.app';
-  static const String defaultGift = 'https://fluxer.app/gift';
-  static const String defaultWebApp = 'https://web.fluxer.app';
+  static const String defaultMedia = 'https://chat.horizontmc.eu/media';
+  static const String defaultStaticCdn = 'https://chat.horizontmc.eu';
+  static const String defaultInvite = 'https://chat.horizontmc.eu/invite';
+  static const String defaultGift = 'https://chat.horizontmc.eu/gift';
+  static const String defaultWebApp = 'https://chat.horizontmc.eu';
 
   static String staticCdn = defaultStaticCdn;
   static String media = defaultMedia;
@@ -19,7 +19,7 @@ abstract final class InstanceEndpoints {
   static String webApp = defaultWebApp;
   static String api = '';
   static String gateway = '';
-  static bool selfHosted = false;
+  static bool selfHosted = true;
   static bool proxyAttachmentsThroughApi = false;
 
   static final ValueNotifier<(String, String)> _imageHosts =
@@ -70,7 +70,7 @@ abstract final class InstanceEndpoints {
     webApp = defaultWebApp;
     api = '';
     gateway = '';
-    selfHosted = false;
+    selfHosted = true;
     proxyAttachmentsThroughApi = false;
     _imageHosts.value = (media, staticCdn);
   }

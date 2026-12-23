@@ -1081,7 +1081,7 @@
         "placeholders": {
             "productName": {
                 "type": "String",
-                "example": "Plutonium"
+                "example": "Premium"
             }
         }
     },
@@ -1094,7 +1094,7 @@
             },
             "productName": {
                 "type": "String",
-                "example": "Plutonium"
+                "example": "Premium"
             }
         }
     },
@@ -1107,7 +1107,7 @@
             },
             "productName": {
                 "type": "String",
-                "example": "Plutonium"
+                "example": "Premium"
             }
         }
     },
@@ -1120,7 +1120,7 @@
             },
             "productName": {
                 "type": "String",
-                "example": "Plutonium"
+                "example": "Premium"
             }
         }
     },
@@ -1133,7 +1133,7 @@
             },
             "productName": {
                 "type": "String",
-                "example": "Plutonium"
+                "example": "Premium"
             }
         }
     },
@@ -1180,7 +1180,7 @@
         "placeholders": {
             "productName": {
                 "type": "String",
-                "example": "Plutonium"
+                "example": "Premium"
             }
         }
     },
@@ -1230,11 +1230,11 @@
     },
     "giftVisionaryCannotRedeemTitle": "לא ניתן לממש את המתנה הזו",
     "@giftVisionaryCannotRedeemTitle": {
-        "description": "Error modal title when a Visionary user cannot redeem Plutonium."
+        "description": "Error modal title when a Visionary user cannot redeem Premium."
     },
-    "giftVisionaryCannotRedeemMessage": "חשבונות Visionary אינם יכולים לממש מתנות Plutonium. העתק את הקישור כדי לשתף אותו עם חבר במקום זאת.",
+    "giftVisionaryCannotRedeemMessage": "חשבונות Visionary אינם יכולים לממש מתנות Premium. העתק את הקישור כדי לשתף אותו עם חבר במקום זאת.",
     "@giftVisionaryCannotRedeemMessage": {
-        "description": "Error modal body when a Visionary user cannot redeem Plutonium."
+        "description": "Error modal body when a Visionary user cannot redeem Premium."
     },
     "giftCopyLink": "העתקת קישור למתנה",
     "@giftCopyLink": {
@@ -1941,7 +1941,7 @@
     "@emojiCategoryFlags": {
         "description": "Flags category."
     },
-    "emojiPlutoniumUpsellText": "פתח {emojiCount} מתוך {communityCount} עם Plutonium.",
+    "emojiPlutoniumUpsellText": "פתח {emojiCount} מתוך {communityCount} עם Premium.",
     "@emojiPlutoniumUpsellText": {
         "description": "Upsell banner text in emoji picker for non-premium users.",
         "placeholders": {
@@ -1955,7 +1955,7 @@
     },
     "emojiPlutoniumUpsellDismiss": "אל תציג זאת שוב",
     "@emojiPlutoniumUpsellDismiss": {
-        "description": "Dismiss link on the Plutonium upsell banner."
+        "description": "Dismiss link on the Premium upsell banner."
     },
     "emojiPlutoniumUpsellCustomEmoji": "{count, plural, =1{אימוג'י מותאם אישית אחד} other{{count} אימוג'ים מותאמים אישית}}",
     "@emojiPlutoniumUpsellCustomEmoji": {
@@ -2073,11 +2073,11 @@
     "@imageFileTooLarge": {
         "description": "Error when a selected image exceeds the maximum file size."
     },
-    "animatedAvatarsRequirePlutonium": "אווטארים מונפשים דורשים Plutonium",
+    "animatedAvatarsRequirePlutonium": "אווטארים מונפשים דורשים Premium",
     "@animatedAvatarsRequirePlutonium": {
         "description": "Toast shown when non-premium user tries uploading animated avatar."
     },
-    "animatedBannersRequirePlutonium": "באנרים מונפשים דורשים Plutonium",
+    "animatedBannersRequirePlutonium": "באנרים מונפשים דורשים Premium",
     "@animatedBannersRequirePlutonium": {
         "description": "Toast shown when non-premium user tries uploading animated banner."
     },
@@ -2173,7 +2173,7 @@
     "@customTagIsTemporary": {
         "description": "Title for the temporary tag warning sheet."
     },
-    "customTagTemporaryBodyWithDate": "התג המותאם אישית בן 4 ספרות שלך זמין רק כל עוד המנוי שלך ל-Plutonium פעיל. כאשר המנוי שלך יפוג בתאריך {date}, התג שלך יוחזר למספר אקראי לאחר תקופת חסד של 3 ימים.",
+    "customTagTemporaryBodyWithDate": "התג המותאם אישית בן 4 ספרות שלך זמין רק כל עוד המנוי שלך ל-Premium פעיל. כאשר המנוי שלך יפוג בתאריך {date}, התג שלך יוחזר למספר אקראי לאחר תקופת חסד של 3 ימים.",
     "@customTagTemporaryBodyWithDate": {
         "description": "Warning body when premium subscription has a known expiry date.",
         "placeholders": {
@@ -2182,7 +2182,7 @@
             }
         }
     },
-    "customTagTemporaryBody": "התג המותאם אישית שלך בן 4 ספרות זמין רק כל עוד המנוי שלך ל-Plutonium פעיל. כאשר המנוי שלך יפוג, התג שלך יוחזר למספר שמוקצה באופן אקראי לאחר תקופת חסד של 3 ימים.",
+    "customTagTemporaryBody": "התג המותאם אישית שלך בן 4 ספרות זמין רק כל עוד המנוי שלך ל-Premium פעיל. כאשר המנוי שלך יפוג, התג שלך יוחזר למספר שמוקצה באופן אקראי לאחר תקופת חסד של 3 ימים.",
     "@customTagTemporaryBody": {
         "description": "Warning body when premium subscription expiry date is unknown."
     },
@@ -2190,11 +2190,11 @@
     "@iUnderstandContinue": {
         "description": "Button to acknowledge a warning and proceed."
     },
-    "premiumWarningPendingDiscriminator": "אם תשמור שם משתמש זה, התגית המותאמת אישית שלך בת 4 ספרות תחזור למספר אקראי כשיסתיים המנוי שלך ל־Plutonium. אם המנוי שלך לא יתחדש, יהיו לך 3 ימי חסד לפני שהתגית תשתנה.",
+    "premiumWarningPendingDiscriminator": "אם תשמור שם משתמש זה, התגית המותאמת אישית שלך בת 4 ספרות תחזור למספר אקראי כשיסתיים המנוי שלך ל־Premium. אם המנוי שלך לא יתחדש, יהיו לך 3 ימי חסד לפני שהתגית תשתנה.",
     "@premiumWarningPendingDiscriminator": {
         "description": "Warning shown when premium user is about to change their discriminator."
     },
-    "premiumWarningActiveDiscriminator": "התג המותאם אישית שלך בן 4 ספרות (#{discriminator}) פעיל כל עוד המנוי שלך ל-Plutonium פעיל. אם המנוי שלך יסתיים או לא יחודש לאחר תקופת חסד של 3 ימים, התג שלך יוחזר למספר אקראי.",
+    "premiumWarningActiveDiscriminator": "התג המותאם אישית שלך בן 4 ספרות (#{discriminator}) פעיל כל עוד המנוי שלך ל-Premium פעיל. אם המנוי שלך יסתיים או לא יחודש לאחר תקופת חסד של 3 ימים, התג שלך יוחזר למספר אקראי.",
     "@premiumWarningActiveDiscriminator": {
         "description": "Warning shown when premium user already has a custom discriminator.",
         "placeholders": {
@@ -2205,7 +2205,7 @@
     },
     "premiumUpsellCustomizeTag": "התאם אישית את התג שלך בן 4 ספרות או שמור אותו בעת שינוי שם המשתמש שלך",
     "@premiumUpsellCustomizeTag": {
-        "description": "Upsell text encouraging non-premium users to get Plutonium for tag customization."
+        "description": "Upsell text encouraging non-premium users to get Premium for tag customization."
     },
     "fluxerTagUpdated": "שם המשתמש עודכן",
     "@fluxerTagUpdated": {
@@ -2239,9 +2239,9 @@
     "@changeFluxerTag": {
         "description": "Button label to open the username change flow."
     },
-    "customizeTagWithPlutoniumTooltip": "התאם אישית את תג ה-4 ספרות שלך (#{discriminator}) כרצונך עם Plutonium",
+    "customizeTagWithPlutoniumTooltip": "התאם אישית את תג ה-4 ספרות שלך (#{discriminator}) כרצונך עם Premium",
     "@customizeTagWithPlutoniumTooltip": {
-        "description": "Tooltip on the Plutonium upsell button next to the username button.",
+        "description": "Tooltip on the Premium upsell button next to the username button.",
         "placeholders": {
             "discriminator": {
                 "type": "String"
@@ -2252,7 +2252,7 @@
     "@changeUsernameAndTagHint": {
         "description": "Hint text below the username buttons."
     },
-    "customTagSubscriptionWarning": "התג המותאם אישית שלך (#{discriminator}) קשור למנוי ה-Plutonium שלך ויוחזר לתג אקראי אם יפוג.",
+    "customTagSubscriptionWarning": "התג המותאם אישית שלך (#{discriminator}) קשור למנוי ה-Premium שלך ויוחזר לתג אקראי אם יפוג.",
     "@customTagSubscriptionWarning": {
         "description": "Warning shown when user has a premium discriminator that is not lifetime.",
         "placeholders": {
@@ -2321,38 +2321,38 @@
     "@emojiPickerTitle": {
         "description": "Title for the emoji picker sheet."
     },
-    "plutoniumBadgePrivacyTitle": "פרטיות תג ה-Plutonium",
+    "plutoniumBadgePrivacyTitle": "פרטיות תג ה-Premium",
     "@plutoniumBadgePrivacyTitle": {
         "description": "Heading for the premium badge privacy settings section."
     },
-    "plutoniumBadgePrivacyDescription": "קבע כיצד תג ה-Plutonium שלך יוצג לאחרים",
+    "plutoniumBadgePrivacyDescription": "קבע כיצד תג ה-Premium שלך יוצג לאחרים",
     "@plutoniumBadgePrivacyDescription": {
         "description": "Subheading for the premium badge privacy settings section."
     },
-    "hidePlutoniumBadgeLabel": "הסתר את תגית Plutonium לחלוטין",
+    "hidePlutoniumBadgeLabel": "הסתר את תגית Premium לחלוטין",
     "@hidePlutoniumBadgeLabel": {
-        "description": "Label for the toggle to hide the Plutonium badge."
+        "description": "Label for the toggle to hide the Premium badge."
     },
-    "hidePlutoniumBadgeDescription": "הסתר את תג ה-Plutonium שלך לחלוטין ממשתמשים אחרים",
+    "hidePlutoniumBadgeDescription": "הסתר את תג ה-Premium שלך לחלוטין ממשתמשים אחרים",
     "@hidePlutoniumBadgeDescription": {
-        "description": "Description for the toggle to hide the Plutonium badge."
+        "description": "Description for the toggle to hide the Premium badge."
     },
-    "hidePlutoniumPurchaseDate": "הסתר תאריך רכישת Plutonium",
+    "hidePlutoniumPurchaseDate": "הסתר תאריך רכישת Premium",
     "@hidePlutoniumPurchaseDate": {
-        "description": "Label for the toggle to hide the Plutonium purchase date."
+        "description": "Label for the toggle to hide the Premium purchase date."
     },
-    "hidePlutoniumPurchaseDateWithDate": "הסתר תאריך רכישת Plutonium ({date})",
+    "hidePlutoniumPurchaseDateWithDate": "הסתר תאריך רכישת Premium ({date})",
     "@hidePlutoniumPurchaseDateWithDate": {
-        "description": "Label for the toggle to hide the Plutonium purchase date, showing the actual date.",
+        "description": "Label for the toggle to hide the Premium purchase date, showing the actual date.",
         "placeholders": {
             "date": {
                 "type": "String"
             }
         }
     },
-    "hidePurchaseDateDescription": "הסר מתי קנית לראשונה Plutonium מהתג שלך",
+    "hidePurchaseDateDescription": "הסר מתי קנית לראשונה Premium מהתג שלך",
     "@hidePurchaseDateDescription": {
-        "description": "Description for the toggle to hide the Plutonium purchase date."
+        "description": "Description for the toggle to hide the Premium purchase date."
     },
     "maskVisionaryAsSubscription": "הצגת Visionary כמנוי",
     "@maskVisionaryAsSubscription": {
@@ -2379,21 +2379,21 @@
     "@hideVisionaryIdDescription": {
         "description": "Description for the toggle to hide the Visionary ID badge."
     },
-    "avatarDescriptionNonPremium": "JPEG, PNG, WebP. מקסימום 10MB. מומלץ: 512×512px. אווטארים מונפשים (GIF) דורשים Plutonium.",
+    "avatarDescriptionNonPremium": "JPEG, PNG, WebP. מקסימום 10MB. מומלץ: 512×512px. אווטארים מונפשים (GIF) דורשים Premium.",
     "@avatarDescriptionNonPremium": {
-        "description": "Avatar helper text for non-premium users, mentioning Plutonium requirement for animated avatars."
+        "description": "Avatar helper text for non-premium users, mentioning Premium requirement for animated avatars."
     },
     "bannerPlutoniumUpsell": "התאם אישית את הפרופיל שלך עם תמונת באנר סטטית או מונפשת כדי לגרום לו לבלוט.",
     "@bannerPlutoniumUpsell": {
         "description": "Upsell text shown in place of banner upload for non-premium users."
     },
-    "getPlutonium": "קבל Plutonium",
+    "getPlutonium": "קבל Premium",
     "@getPlutonium": {
-        "description": "Button label for the Plutonium upsell call-to-action."
+        "description": "Button label for the Premium upsell call-to-action."
     },
-    "plutoniumNotAvailableTitle": "Plutonium",
+    "plutoniumNotAvailableTitle": "Premium",
     "@plutoniumNotAvailableTitle": {
-        "description": "Title for the Plutonium not-available-yet bottom sheet."
+        "description": "Title for the Premium not-available-yet bottom sheet."
     },
     "profilePreviewLabel": "תצוגה מקדימה",
     "@profilePreviewLabel": {
@@ -2440,7 +2440,7 @@
     "@communityNicknameLabel": {
         "description": "Label for the community nickname field"
     },
-    "perGuildPremiumUpsellText": "התאמה אישית של הבאנר, צבע ההדגשה והביוגרפיה לכל קהילה בנפרד דורשת Plutonium. כינוי, תמונת פרופיל וכינויי גוף בקהילה זמינים בחינם לכולם. תמונות פרופיל מונפשות דורשות Plutonium.",
+    "perGuildPremiumUpsellText": "התאמה אישית של הבאנר, צבע ההדגשה והביוגרפיה לכל קהילה בנפרד דורשת Premium. כינוי, תמונת פרופיל וכינויי גוף בקהילה זמינים בחינם לכולם. תמונות פרופיל מונפשות דורשות Premium.",
     "@perGuildPremiumUpsellText": {
         "description": "Upsell text for per-guild premium features"
     },
@@ -3277,7 +3277,7 @@
     },
     "userProfilePremiumSubscriberSinceTooltip": "מנוי ל-{premiumProductFullName} מאז {date}",
     "@userProfilePremiumSubscriberSinceTooltip": {
-        "description": "Badge label with a date in the user profile badges popout. Preserve {premiumProductFullName} and {date}; they are inserted by code. premiumProductFullName is the instance product name followed by its premium product name, for example Fluxer Plutonium. In English, keep \"subscriber since\" lowercase. Other locales should use natural local capitalization.",
+        "description": "Badge label with a date in the user profile badges popout. Preserve {premiumProductFullName} and {date}; they are inserted by code. premiumProductFullName is the instance product name followed by its premium product name, for example Premium. In English, keep \"subscriber since\" lowercase. Other locales should use natural local capitalization.",
         "placeholders": {
             "premiumProductFullName": {
                 "type": "String"
@@ -4339,7 +4339,7 @@
     },
     "systemDmComposerBarrier": "הודעות מערכת מצוות {productName}. לא ניתן להשיב כאן.",
     "@systemDmComposerBarrier": {
-        "description": "Read-only system DM barrier message. productName is the Fluxer product name.",
+        "description": "Read-only system DM barrier message. productName is the Horizont product name.",
         "placeholders": {
             "productName": {
                 "type": "String"
@@ -4964,7 +4964,7 @@
             }
         }
     },
-    "connectionSaveTokenDialogTitle": "שמור אימות Fluxer",
+    "connectionSaveTokenDialogTitle": "שמור אימות Horizont",
     "@connectionSaveTokenDialogTitle": {
         "description": "Title of the save-file dialog opened by the download button."
     },
@@ -5048,7 +5048,7 @@
     "@connectionRemoveFailed": {
         "description": "Toast shown when the delete request fails."
     },
-    "connectionTokenSavedToast": "אימות Fluxer נשמר",
+    "connectionTokenSavedToast": "אימות Horizont נשמר",
     "@connectionTokenSavedToast": {
         "description": "Toast shown after the token file is saved successfully."
     },
@@ -5308,7 +5308,7 @@
     },
     "lookAndFeelCollapseDMsLabel": "כווץ הודעות ישירות לתיקיה",
     "@lookAndFeelCollapseDMsLabel": {
-        "description": "Toggle label — collapse unread DMs into the Fluxer button folder."
+        "description": "Toggle label — collapse unread DMs into the Horizont button folder."
     },
     "lookAndFeelCollapseDMsDescription": "כאשר מופעל, הודעות ישירות שלא נקראו בסרגל הצד של השרת מתקפלות לתיקייה בכפתור ה-{productName}. לחץ על כפתור ה-{productName} כשאתה בדף ההודעות הישירות כדי לפתוח או לקפל את התיקייה.",
     "@lookAndFeelCollapseDMsDescription": {
@@ -5877,7 +5877,7 @@
     },
     "accessibilityReducedMotionOverrideLabel": "הפחתת תנועה",
     "@accessibilityReducedMotionOverrideLabel": {
-        "description": "Toggle label for reducing motion in Fluxer."
+        "description": "Toggle label for reducing motion in Horizont."
     },
     "accessibilityReducedMotionOverrideSyncedDescription": "השבתת אנימציות ומעברים. נשלט כרגע על ידי הגדרות המערכת שלך.",
     "@accessibilityReducedMotionOverrideSyncedDescription": {
@@ -6858,7 +6858,7 @@
     },
     "characterCounterRemainingPlutoniumUpsell": "{remaining} תווים נותרו. קבלו את {productName} כדי לכתוב עד {premiumMaxLength} תווים.",
     "@characterCounterRemainingPlutoniumUpsell": {
-        "description": "Character counter tooltip with a Plutonium upsell when nearing the limit.",
+        "description": "Character counter tooltip with a Premium upsell when nearing the limit.",
         "placeholders": {
             "remaining": {
                 "type": "int"
@@ -7840,7 +7840,7 @@
         "placeholders": {
             "productName": {
                 "type": "String",
-                "example": "Fluxer"
+                "example": "Horizont"
             }
         }
     },
@@ -8511,7 +8511,7 @@
     },
     "addGuildImportTemplateInvalid": "נתוני תבנית הקהילה אינם חוקיים או פגומים.",
     "@addGuildImportTemplateInvalid": {
-        "description": "API error when Fluxer rejects the imported community template payload."
+        "description": "API error when Horizont rejects the imported community template payload."
     },
     "chatMessageRemoveAllReactionsConfirmTitle": "הסר את כל הריאקציות",
     "@chatMessageRemoveAllReactionsConfirmTitle": {
@@ -10286,26 +10286,26 @@
     "@userSettingsNavSecurityLogin": {
         "description": "User settings navigation item for security and login settings."
     },
-    "userSettingsNavFluxerPlutonium": "Fluxer Plutonium",
+    "userSettingsNavFluxerPlutonium": "Premium",
     "@userSettingsNavFluxerPlutonium": {
-        "description": "User settings navigation item for Fluxer Plutonium subscription settings."
+        "description": "User settings navigation item for Premium subscription settings."
     },
     "userSettingsNavGiftsAndCodes": "מתנות",
     "@userSettingsNavGiftsAndCodes": {
         "description": "User settings navigation item for gifts and promo codes."
     },
     "giftSettingsClaimAccountTitle": "תבע את החשבון שלך",
-    "giftSettingsClaimAccountDescription": "אמת את חשבונך כדי לממש או לנהל קודי מתנה של Plutonium.",
+    "giftSettingsClaimAccountDescription": "אמת את חשבונך כדי לממש או לנהל קודי מתנה של Premium.",
     "giftSettingsRedeemTitle": "מימוש מתנה",
-    "giftSettingsRedeemDescription": "הזן קוד מתנה כדי לממש Plutonium לחשבונך.",
+    "giftSettingsRedeemDescription": "הזן קוד מתנה כדי לממש Premium לחשבונך.",
     "giftSettingsRedeemPlaceholder": "הזן קוד מתנה…",
     "giftSettingsRedeemButton": "מימוש",
-    "giftSettingsRedeemSuccess": "המתנה מומשה בהצלחה. תהנה מה-Plutonium שלך.",
+    "giftSettingsRedeemSuccess": "המתנה מומשה בהצלחה. תהנה מה-Premium שלך.",
     "giftSettingsPurchasedTitle": "מתנות שנרכשו",
-    "giftSettingsPurchasedDescription": "נהל את קודי המתנה של Plutonium שרכשת. שתף את כתובת ה-URL של המתנה עם מישהו מיוחד או פדה אותה לעצמך!",
+    "giftSettingsPurchasedDescription": "נהל את קודי המתנה של Premium שרכשת. שתף את כתובת ה-URL של המתנה עם מישהו מיוחד או פדה אותה לעצמך!",
     "giftSettingsEmptyTitle": "אין עדיין מתנות",
-    "giftSettingsEmptyDescription": "קנו מתנת Plutonium מטאב Plutonium כדי לשתף עם חברים.",
-    "giftSettingsGoToPlutonium": "עבור אל Plutonium",
+    "giftSettingsEmptyDescription": "קנו מתנת Premium מטאב Premium כדי לשתף עם חברים.",
+    "giftSettingsGoToPlutonium": "עבור אל Premium",
     "giftSettingsLoadFailedTitle": "טעינת מלאי המתנות נכשלה",
     "giftSettingsLoadFailedDescription": "נסה שוב מאוחר יותר.",
     "giftSettingsTryAgain": "נסה שוב",
@@ -10342,8 +10342,8 @@
     "premiumMonthly": "חודשי",
     "premiumYearly": "שנתי",
     "premiumBuyGift": "קניית מתנה",
-    "premiumScrollPrompt": "גלול למטה כדי לראות את כל ההטבות הכלולות ב-Plutonium",
-    "premiumFreeVsPlutonium": "חינם לעומת Plutonium",
+    "premiumScrollPrompt": "גלול למטה כדי לראות את כל ההטבות הכלולות ב-Premium",
+    "premiumFreeVsPlutonium": "חינם לעומת Premium",
     "premiumFreeColumn": "חינם",
     "premiumGiftBannerOne": "יש לך קוד מתנה חדש שמחכה לך!",
     "premiumGiftBannerMany": "יש לך {count} קודי מתנה חדשים שמחכים לך!",
@@ -10396,13 +10396,13 @@
             }
         }
     },
-    "premiumGiftGraceEnded": "זמן המתנה שלך הסתיים. הירשם כדי להמשיך לקבל את Plutonium.",
+    "premiumGiftGraceEnded": "זמן המתנה שלך הסתיים. הירשם כדי להמשיך לקבל את Premium.",
     "@premiumGiftGraceEnded": {
-        "description": "Plutonium settings summary line shown during the grace period after gifted Plutonium time runs out."
+        "description": "Premium settings summary line shown during the grace period after gifted Premium time runs out."
     },
     "premiumGiftTimeAddedAfterSubscription": "החיוב יתבצע כעת. יתרת זמן המתנה שלך תתווסף לאחר תקופת התשלום, כך שלא תאבד דבר.",
     "@premiumGiftTimeAddedAfterSubscription": {
-        "description": "Note next to the subscription plans when the user still has gifted Plutonium time left."
+        "description": "Note next to the subscription plans when the user still has gifted Premium time left."
     },
     "premiumComparisonFeatureColumn": "תכונה",
     "premiumDisclaimerRefund": "החזרים בשירות עצמי זמינים תוך 3 ימים מהתשלום, פעם ב-30 יום. החזר כספי על מנוי מבטל אותו. רוכשים באיחוד האירופי/באזור הכלכלי האירופי מוותרים בקופה על זכות הביטול בתוך 14 יום כדי לקבל גישה מיידית לתוכן. השתמש בלחצן ההחזר הכספי בתוך האפליקציה במקום בביטול עסקה. ביטולי עסקה עלולים להגביל לצמיתות את החשבון שלך. Stripe מטפלת בתשלום באופן מאובטח. אנחנו לעולם לא רואים את מספר הכרטיס המלא שלך.",
@@ -10413,11 +10413,11 @@
     "premiumPlanUnavailable": "התוכנית הזו אינה זמינה. יש ליצור קשר עם התמיכה.",
     "premiumPlanUnavailableSelfHosted": "התוכנית הזו אינה זמינה. יש ליצור קשר עם מנהלי המערכת של המופע הזה.",
     "@premiumPlanUnavailableSelfHosted": {
-        "description": "Error shown on a self-hosted instance when the selected Plutonium plan is not available. Names no support mailbox."
+        "description": "Error shown on a self-hosted instance when the selected Premium plan is not available. Names no support mailbox."
     },
     "premiumDistributionPriceNote": "המחירים בגרסה זו של האפליקציה מעט גבוהים יותר, כי {percent} מכל תשלום מיועדים לעלות ההפצה שלה.",
     "@premiumDistributionPriceNote": {
-        "description": "Note under the Plutonium plan prices in app builds whose prices include an extra charge for the place the app was installed from. percent is a formatted percentage such as 5%.",
+        "description": "Note under the Premium plan prices in app builds whose prices include an extra charge for the place the app was installed from. percent is a formatted percentage such as 5%.",
         "placeholders": {
             "percent": {
                 "type": "String"
@@ -10425,7 +10425,7 @@
         }
     },
     "premiumCompletePaymentTitle": "השלם תשלום",
-    "premiumCompletePaymentBody": "אתה מועבר כעת ל-Stripe להשלמת התשלום. חזור ל-Fluxer לאחר שתסיים.",
+    "premiumCompletePaymentBody": "אתה מועבר כעת ל-Stripe להשלמת התשלום. חזור ל-Horizont לאחר שתסיים.",
     "premiumChoosePaymentMethodTitle": "בחירת אמצעי תשלום",
     "premiumPixPaymentPromptDescription": "שלם באמצעות Pix אוטומטי כדי לאשר חיובים חוזרים ישירות מהבנק הברזילאי שלך. לחלופין, בחר להשתמש בכרטיס כדי להזין פרטי כרטיס אשראי במסך הבא של Stripe.",
     "premiumUsePix": "השתמש בפיקס",
@@ -10437,7 +10437,7 @@
     "premiumAlreadyVisionaryTitle": "אתה כבר Visionary",
     "premiumAlreadyVisionaryBody": "Visionary כבר כולל גישה קבועה, ולכן אין צורך במנוי מתחדש. עדיין אפשר לקנות מתנות לאחרים.",
     "premiumExistingSubscriptionTitle": "המנוי כבר קיים",
-    "premiumExistingSubscriptionBody": "מצאנו מנוי קיים של Fluxer Plutonium עבור חשבון זה. נהלו אותו בפורטל החיוב המאובטח כדי לעדכן פרטי תשלום או לבדוק את סטטוס החידוש. אם שילמתם זה עתה, המתינו דקה ופתחו מחדש את הדף הזה.",
+    "premiumExistingSubscriptionBody": "מצאנו מנוי קיים של Premium עבור חשבון זה. נהלו אותו בפורטל החיוב המאובטח כדי לעדכן פרטי תשלום או לבדוק את סטטוס החידוש. אם שילמתם זה עתה, המתינו דקה ופתחו מחדש את הדף הזה.",
     "premiumPurchasesDisabledTitle": "רכישות אינן זמינות",
     "premiumPurchasesDisabledBody": "הרכישות מושבתות עבור חשבון זה. צור קשר עם {supportEmail} אם זה נראה שגוי.",
     "@premiumPurchasesDisabledBody": {
@@ -10452,8 +10452,8 @@
     "@premiumPurchasesDisabledBodySelfHosted": {
         "description": "Shown on a self-hosted instance when purchases are disabled for the account. Names no email address."
     },
-    "premiumClaimAccountToPurchase": "אמת את חשבונך כדי לרכוש Fluxer Plutonium.",
-    "premiumVerifyEmailToPurchase": "עליך לאמת את כתובת הדוא\"ל שלך לפני שתוכל לרכוש Fluxer Plutonium.",
+    "premiumClaimAccountToPurchase": "אמת את חשבונך כדי לרכוש Premium.",
+    "premiumVerifyEmailToPurchase": "עליך לאמת את כתובת הדוא\"ל שלך לפני שתוכל לרכוש Premium.",
     "premiumPerkCommunities": "קהילות",
     "premiumPerkMessageCharacterLimit": "מגבלת תווים בהודעה",
     "premiumPerkFileUploadSize": "גודל קובץ להעלאה",
@@ -10492,8 +10492,8 @@
     "storePlutoniumHighlightsMore": "ועוד",
     "storePlutoniumRenewsThroughPlay": "מתחדש אוטומטית דרך Google Play עד שתבטל.",
     "storePlutoniumRenewsThroughAppStore": "מתחדש אוטומטית דרך App Store עד לביטול.",
-    "storePlutoniumAlreadySubscribed": "כבר יש לך מנוי ל-Fluxer Plutonium.",
-    "storePlutoniumWaiting": "הרכישה התקבלה. Plutonium יופיע כאן לאחר הפעלתו.",
+    "storePlutoniumAlreadySubscribed": "כבר יש לך מנוי ל-Premium.",
+    "storePlutoniumWaiting": "הרכישה התקבלה. Premium יופיע כאן לאחר הפעלתו.",
     "storePlutoniumVisionaryStatus": "Visionary כבר כולל גישה קבועה, כך שאין צורך במנוי חוזר.",
     "userSettingsNavPrivacyDashboard": "לוח הבקרה של פרטיות",
     "@userSettingsNavPrivacyDashboard": {
@@ -10713,7 +10713,7 @@
         "placeholders": {
             "productName": {
                 "type": "String",
-                "example": "Fluxer"
+                "example": "Horizont"
             }
         }
     },
@@ -10735,7 +10735,7 @@
         "placeholders": {
             "productName": {
                 "type": "String",
-                "example": "Fluxer"
+                "example": "Horizont"
             }
         }
     },
@@ -11027,9 +11027,9 @@
     },
     "notificationsPushRelaySectionTitle": "ממסר התראות דחיפה",
     "@notificationsPushRelaySectionTitle": {
-        "description": "Notification settings section title for the Fluxer push relay."
+        "description": "Notification settings section title for the Horizont push relay."
     },
-    "notificationsPushRelaySectionDescription": "{pushProvider} מספקת התראות דחיפה רק דרך השירות שלה, ולכן ההתראות למכשיר הזה עוברות דרך הממסר של Fluxer.",
+    "notificationsPushRelaySectionDescription": "{pushProvider} מספקת התראות דחיפה רק דרך השירות שלה, ולכן ההתראות למכשיר הזה עוברות דרך הממסר של Horizont.",
     "@notificationsPushRelaySectionDescription": {
         "description": "Notification settings section description explaining why the push relay exists.",
         "placeholders": {
@@ -11038,9 +11038,9 @@
             }
         }
     },
-    "notificationsPushRelayConsentLabel": "שימוש בממסר הדחיפה של Fluxer",
+    "notificationsPushRelayConsentLabel": "שימוש בממסר הדחיפה של Horizont",
     "@notificationsPushRelayConsentLabel": {
-        "description": "Toggle label for agreeing to the Fluxer push relay on this device."
+        "description": "Toggle label for agreeing to the Horizont push relay on this device."
     },
     "notificationsPushRelayConsentDescription": "כיבוי האפשרות הזו מסיר את רישום הדחיפה של המכשיר, והוא יפסיק לקבל התראות דחיפה.",
     "@notificationsPushRelayConsentDescription": {
@@ -11048,9 +11048,9 @@
     },
     "pushRelayConsentTitle": "ממסר התראות דחיפה",
     "@pushRelayConsentTitle": {
-        "description": "Title of the one-time Fluxer push relay consent sheet."
+        "description": "Title of the one-time Horizont push relay consent sheet."
     },
-    "pushRelayConsentDescription": "{pushProvider} מספקת התראות דחיפה רק דרך השירות שלה, ולכן ההתראות למכשיר הזה עוברות דרך הממסר של Fluxer.",
+    "pushRelayConsentDescription": "{pushProvider} מספקת התראות דחיפה רק דרך השירות שלה, ולכן ההתראות למכשיר הזה עוברות דרך הממסר של Horizont.",
     "@pushRelayConsentDescription": {
         "description": "Subtitle of the push relay consent sheet explaining why the relay exists.",
         "placeholders": {
@@ -11348,7 +11348,7 @@
     "@userSettingsNavAppLogs": {
         "description": "User settings navigation item for in-app logs."
     },
-    "userSettingsNavFluxerAppPrivacyPolicy": "מדיניות הפרטיות של אפליקציית Fluxer",
+    "userSettingsNavFluxerAppPrivacyPolicy": "מדיניות הפרטיות של אפליקציית Horizont",
     "userSettingsNavDeveloperTools": "כלי מפתחים",
     "@userSettingsNavDeveloperTools": {
         "description": "User settings navigation item for staff developer tools."
@@ -11600,25 +11600,25 @@
     "@instanceUrlLabel": {
         "description": "Label for the self-hosted instance URL input on the login screen."
     },
-    "instanceUrlPlaceholder": "הזן כתובת URL של מופע (לדוגמה, fluxer.com)",
+    "instanceUrlPlaceholder": "הזן כתובת URL של מופע (לדוגמה, chat.horizontmc.eu)",
     "@instanceUrlPlaceholder": {
         "description": "Placeholder for the self-hosted instance URL input."
     },
-    "instanceUrlHelper": "השתמש ב-fluxer.com עבור המופע הרשמי, או בכתובת ה-URL המדויקת של מופע באירוח עצמי.",
+    "instanceUrlHelper": "השתמש ב-chat.horizontmc.eu עבור המופע הרשמי, או בכתובת ה-URL המדויקת של מופע באירוח עצמי.",
     "@instanceUrlHelper": {
         "description": "Helper text explaining official vs self-hosted instance URLs."
     },
-    "resetToDefaultInstance": "אפס ל-Fluxer",
+    "resetToDefaultInstance": "אפס ל-Horizont",
     "@resetToDefaultInstance": {
-        "description": "Tooltip for the button that resets the instance URL to the official Fluxer instance."
+        "description": "Tooltip for the button that resets the instance URL to the official Horizont instance."
     },
     "instanceConnect": "התחבר",
     "@instanceConnect": {
-        "description": "Button label to connect to a custom Fluxer instance."
+        "description": "Button label to connect to a custom Horizont instance."
     },
     "instanceConnecting": "מתחבר…",
     "@instanceConnecting": {
-        "description": "Status text while discovering a custom Fluxer instance."
+        "description": "Status text while discovering a custom Horizont instance."
     },
     "instanceConnectFailed": "נכשל החיבור למופע",
     "@instanceConnectFailed": {
@@ -11643,7 +11643,7 @@
     },
     "changeInstance": "שנה",
     "@changeInstance": {
-        "description": "Link to change the connected Fluxer instance."
+        "description": "Link to change the connected Horizont instance."
     },
     "instanceConnectionRequired": "התחבר/י לשרת כדי להיכנס",
     "@instanceConnectionRequired": {
@@ -15245,7 +15245,7 @@
     "@homeQuickActionDms": {
         "description": "Home screen quick action that opens Direct Messages."
     },
-    "assistantNeedsLogin": "פתח את Fluxer והיכנס קודם.",
+    "assistantNeedsLogin": "פתח את Horizont והיכנס קודם.",
     "@assistantNeedsLogin": {
         "description": "Siri/Shortcuts result when the user is logged out."
     },
@@ -15253,7 +15253,7 @@
     "@assistantNotInVoice": {
         "description": "Siri/Shortcuts result when mute or leave runs with no live call."
     },
-    "assistantNotFound": "Fluxer לא מצא את זה.",
+    "assistantNotFound": "Horizont לא מצא את זה.",
     "@assistantNotFound": {
         "description": "Siri/Shortcuts result when a friend, channel, or community cannot be resolved."
     },
@@ -15261,7 +15261,7 @@
     "@assistantDmsDisabled": {
         "description": "Siri/Shortcuts result when DM actions are blocked by instance config."
     },
-    "assistantFailed": "Fluxer לא הצליח להשלים זאת.",
+    "assistantFailed": "Horizont לא הצליח להשלים זאת.",
     "@assistantFailed": {
         "description": "Siri/Shortcuts fallback when an assistant command fails."
     },
@@ -15278,7 +15278,7 @@
             }
         }
     },
-    "assistantOkOpened": "פותח את Fluxer.",
+    "assistantOkOpened": "פותח את Horizont.",
     "lookAndFeelChatWallpaperTitle": "טפט צ'אט",
     "@lookAndFeelChatWallpaperTitle": {
         "description": "Look and Feel section title for chat wallpaper presets."
@@ -16193,7 +16193,7 @@
     },
     "notificationsPushDeliveryRelayOff": "כבוי",
     "@notificationsPushDeliveryRelayOff": {
-        "description": "Fluxer relay is required but not enabled for this device."
+        "description": "Horizont relay is required but not enabled for this device."
     },
     "appIconAndroidChangeConfirm": "שינוי אייקון",
     "@appIconAndroidChangeConfirm": {
@@ -17660,7 +17660,7 @@
     },
     "storePlutoniumRestorePurchases": "שחזור רכישות",
     "@storePlutoniumRestorePurchases": {
-        "description": "Button on the iOS Plutonium store page that restores App Store subscriptions bought with the same Apple ID."
+        "description": "Button on the iOS Premium store page that restores App Store subscriptions bought with the same Apple ID."
     },
     "notificationsPushDeliveryProviderLabel": "ספק Push",
     "@notificationsPushDeliveryProviderLabel": {
@@ -17686,17 +17686,17 @@
     "@notificationsPushDeliveryGatewayLabel": {
         "description": "Label for the UnifiedPush gateway host on notification settings."
     },
-    "notificationsPushDeliveryRelayLabel": "ממסר Fluxer Push",
+    "notificationsPushDeliveryRelayLabel": "ממסר Horizont Push",
     "@notificationsPushDeliveryRelayLabel": {
-        "description": "Label for Fluxer Push relay status on notification settings."
+        "description": "Label for Horizont Push relay status on notification settings."
     },
     "notificationsPushDeliveryRelayInUse": "בשימוש",
     "@notificationsPushDeliveryRelayInUse": {
-        "description": "Fluxer relay is active for this device."
+        "description": "Horizont relay is active for this device."
     },
     "notificationsPushDeliveryRelayNotUsed": "לא בשימוש",
     "@notificationsPushDeliveryRelayNotUsed": {
-        "description": "This push provider does not use the Fluxer relay."
+        "description": "This push provider does not use the Horizont relay."
     },
     "appIconSectionDescriptionAndroid": "בחר איזה אייקון יופיע במסך הבית שלך. שינוי האייקון מפעיל מחדש את האפליקציה.",
     "@appIconSectionDescriptionAndroid": {
@@ -17706,7 +17706,7 @@
     "@appIconAndroidChangeTitle": {
         "description": "Title for the confirmation sheet before changing the app icon on Android."
     },
-    "appIconAndroidChangeDescription": "Fluxer תופעל מחדש כדי להחיל את האייקון החדש במסך הבית.",
+    "appIconAndroidChangeDescription": "Horizont תופעל מחדש כדי להחיל את האייקון החדש במסך הבית.",
     "@appIconAndroidChangeDescription": {
         "description": "Body for the confirmation sheet before changing the app icon on Android."
     },
@@ -17734,13 +17734,13 @@
     "@appIconOptionGreyscaleBrutalist": {
         "description": "App icon option for the greyscale brutalist alternate icon."
     },
-    "advancedCrashReportingSectionDescription": "עזור ל-Fluxer לתקן באגים באפליקציה הזו על ידי שיתוף נתוני קריסות וביצועים. אפשרות זו כבויה כברירת מחדל.",
+    "advancedCrashReportingSectionDescription": "עזור ל-Horizont לתקן באגים באפליקציה הזו על ידי שיתוף נתוני קריסות וביצועים. אפשרות זו כבויה כברירת מחדל.",
     "@advancedCrashReportingSectionDescription": {
-        "description": "Advanced settings section description for opt-in crash and performance reporting, which is off until the user turns it on. Keep the name Fluxer as is. Fluxer is the company that runs the error tracker."
+        "description": "Advanced settings section description for opt-in crash and performance reporting, which is off until the user turns it on. Keep the name Horizont as is. Horizont is the company that runs the error tracker."
     },
-    "advancedCrashReportingDescription": "הדוחות נשלחים למערכת מעקב השגיאות של Fluxer, גם כשאתה מחובר למופע אחר. הם מקושרים למזהה אקראי של ההתקנה הזו ולא כוללים את מזהה החשבון שלך, שמות מופעים או תוכן הודעות.",
+    "advancedCrashReportingDescription": "הדוחות נשלחים למערכת מעקב השגיאות של Horizont, גם כשאתה מחובר למופע אחר. הם מקושרים למזהה אקראי של ההתקנה הזו ולא כוללים את מזהה החשבון שלך, שמות מופעים או תוכן הודעות.",
     "@advancedCrashReportingDescription": {
-        "description": "Toggle description for crash and performance reporting. Reports always go to the error tracker run by Fluxer, the company, never to the instance the user is signed in to, and leave out instance names, IDs and message content. Keep the name Fluxer as is."
+        "description": "Toggle description for crash and performance reporting. Reports always go to the error tracker run by Horizont, the company, never to the instance the user is signed in to, and leave out instance names, IDs and message content. Keep the name Horizont as is."
     },
     "observabilityReportingConsentTitle": "עזור לתקן קריסות",
     "@observabilityReportingConsentTitle": {
@@ -17762,13 +17762,13 @@
     },
     "userSettingsGiveFeedback": "שליחת משוב",
     "@userSettingsGiveFeedback": {
-        "description": "User settings navigation action to open the Fluxer feedback site."
+        "description": "User settings navigation action to open the Horizont feedback site."
     },
     "instanceInvalidDiscoveryResponse": "לא ניתן לקרוא את התצורה של המופע הזה. בדוק את הכתובת ונסה שוב.",
     "@instanceInvalidDiscoveryResponse": {
         "description": "Error when the instance discovery document cannot be parsed."
     },
-    "instanceOutdatedForClient": "המופע הזה לא מעודכן עבור האפליקציה. בקש ממי שמפעיל את {domain} לעדכן את Fluxer.",
+    "instanceOutdatedForClient": "המופע הזה לא מעודכן עבור האפליקציה. בקש ממי שמפעיל את {domain} לעדכן את Horizont.",
     "@instanceOutdatedForClient": {
         "description": "Error when the instance api_code_version is below what this client requires.",
         "placeholders": {
@@ -17777,7 +17777,7 @@
             }
         }
     },
-    "instanceRequiresNewerClient": "{domain} מריץ גרסה חדשה יותר של Fluxer מהאפליקציה הזו. עדכן את האפליקציה ונסה שוב.",
+    "instanceRequiresNewerClient": "{domain} מריץ גרסה חדשה יותר של Horizont מהאפליקציה הזו. עדכן את האפליקציה ונסה שוב.",
     "@instanceRequiresNewerClient": {
         "description": "Error when the instance speaks a protocol generation this client does not support.",
         "placeholders": {
@@ -18438,7 +18438,7 @@
     "@animatedImageUseStatic": {
         "description": "Body of the dialog shown when an animated image can't be used on this account."
     },
-    "gatewayOfflineToast": "אין חיבור לאינטרנט. Fluxer יתחבר מחדש כשהחיבור יחזור.",
+    "gatewayOfflineToast": "אין חיבור לאינטרנט. Horizont יתחבר מחדש כשהחיבור יחזור.",
     "@gatewayOfflineToast": {
         "description": "Banner shown instead of the reconnecting message when the device has no network connection. The app keeps showing cached content and reconnects on its own."
     },
@@ -18660,9 +18660,9 @@
     "@stickerPickerNoResultsBody": {
         "description": "Body shown in the sticker picker when the search matches nothing."
     },
-    "stickerPlutoniumUpsellText": "שחרר {stickerCount} מ-{communityCount} עם Plutonium.",
+    "stickerPlutoniumUpsellText": "שחרר {stickerCount} מ-{communityCount} עם Premium.",
     "@stickerPlutoniumUpsellText": {
-        "description": "Upsell banner text in the sticker picker for users without Plutonium. {stickerCount} is a sticker count label and {communityCount} is a community count label.",
+        "description": "Upsell banner text in the sticker picker for users without Premium. {stickerCount} is a sticker count label and {communityCount} is a community count label.",
         "placeholders": {
             "stickerCount": {
                 "type": "String"
@@ -18762,9 +18762,9 @@
     "@operatorPassHideCount": {
         "description": "Switch to hide Operator Pass count on the badge."
     },
-    "plutoniumNotSoldHere": "אי אפשר לקנות Plutonium בגרסה הזו של האפליקציה.",
+    "plutoniumNotSoldHere": "אי אפשר לקנות Premium בגרסה הזו של האפליקציה.",
     "@plutoniumNotSoldHere": {
-        "description": "Body of the sheet shown when someone taps a Plutonium upsell in a build that does not sell Plutonium, and the message on the Plutonium page when purchases are off in this build."
+        "description": "Body of the sheet shown when someone taps a Premium upsell in a build that does not sell Premium, and the message on the Premium page when purchases are off in this build."
     },
     "sudoEmailCodeSend": "שלח לי קוד באימייל",
     "@sudoEmailCodeSend": {
@@ -18862,13 +18862,13 @@
     "@dangerZoneDeleteNowConfirmBody": {
         "description": "Body of the confirmation sheet after tapping \"Delete now\"."
     },
-    "dangerZoneDeleteAppStoreBilling": "המנוי שלך ל-Plutonium מחויב על ידי Apple. מחיקת החשבון לא מבטלת אותו, לכן בטל אותו קודם ב-App Store.",
+    "dangerZoneDeleteAppStoreBilling": "המנוי שלך ל-Premium מחויב על ידי Apple. מחיקת החשבון לא מבטלת אותו, לכן בטל אותו קודם ב-App Store.",
     "@dangerZoneDeleteAppStoreBilling": {
-        "description": "Notice in the delete account sheet when the Plutonium subscription was bought in the App Store."
+        "description": "Notice in the delete account sheet when the Premium subscription was bought in the App Store."
     },
-    "dangerZoneDeleteGooglePlayBilling": "המנוי שלך ל-Plutonium מחויב על ידי Google Play. מחיקת החשבון לא מבטלת אותו, לכן בטל אותו קודם ב-Google Play.",
+    "dangerZoneDeleteGooglePlayBilling": "המנוי שלך ל-Premium מחויב על ידי Google Play. מחיקת החשבון לא מבטלת אותו, לכן בטל אותו קודם ב-Google Play.",
     "@dangerZoneDeleteGooglePlayBilling": {
-        "description": "Notice in the delete account sheet when the Plutonium subscription was bought in Google Play."
+        "description": "Notice in the delete account sheet when the Premium subscription was bought in Google Play."
     },
     "dangerZoneDeleteOwnsCommunitiesList": "אתה הבעלים של הקהילות האלה. מחק כל אחת מהן, או העבר אותה לחבר אחר, לפני שתמחק את החשבון שלך.",
     "@dangerZoneDeleteOwnsCommunitiesList": {
@@ -18890,7 +18890,7 @@
     "@matureMediaMinorLockedLabel": {
         "description": "Shown on blurred sensitive media when the account belongs to a minor, in place of the reveal button."
     },
-    "matureContentAppLockedBody": "תוכן 18+ כבוי ב-iPhone וב-iPad. כדי לצפות כאן בקהילות ובערוצים שמסומנים 18+, פתח את Fluxer בדפדפן או במחשב, עבור אל \"פרטיות\" בהגדרות והפעל את \"אפשר תוכן 18+ ב-iPhone וב-iPad\".",
+    "matureContentAppLockedBody": "תוכן 18+ כבוי ב-iPhone וב-iPad. כדי לצפות כאן בקהילות ובערוצים שמסומנים 18+, פתח את Horizont בדפדפן או במחשב, עבור אל \"פרטיות\" בהגדרות והפעל את \"אפשר תוכן 18+ ב-iPhone וב-iPad\".",
     "@matureContentAppLockedBody": {
         "description": "Body of the gate shown in place of an 18+ community or channel in the iOS app when the account has not allowed 18+ content on the web. The quoted labels must match the web app's Privacy tab and switch."
     },
@@ -18898,15 +18898,15 @@
     "@matureMessageHiddenPreview": {
         "description": "Shown instead of a message preview in the inbox, mentions, saved messages and the DM list when 18+ content is not available to the account or device."
     },
-    "ageRangeUnderMinimumTitle": "Fluxer אינו זמין בחשבון הזה",
+    "ageRangeUnderMinimumTitle": "Horizont אינו זמין בחשבון הזה",
     "@ageRangeUnderMinimumTitle": {
         "description": "Title of the full-screen page shown on iPhone and iPad when the age range shared by the Apple Account is under 13."
     },
-    "ageRangeUnderMinimumBody": "טווח הגילאים שמשותף על ידי ה-Apple Account שלך הוא מתחת ל-13. Fluxer מיועד רק לבני 13 ומעלה.",
+    "ageRangeUnderMinimumBody": "טווח הגילאים שמשותף על ידי ה-Apple Account שלך הוא מתחת ל-13. Horizont מיועד רק לבני 13 ומעלה.",
     "@ageRangeUnderMinimumBody": {
         "description": "Body of the full-screen page shown on iPhone and iPad when the age range shared by the Apple Account is under 13."
     },
-    "sensitiveContentAppLockedHint": "כדי לבחור כאן \"הצגה\", פתח את Fluxer בדפדפן או במחשב, עבור אל \"פרטיות\" בהגדרות והפעל את \"אפשר תוכן 18+ ב-iPhone וב-iPad\".",
+    "sensitiveContentAppLockedHint": "כדי לבחור כאן \"הצגה\", פתח את Horizont בדפדפן או במחשב, עבור אל \"פרטיות\" בהגדרות והפעל את \"אפשר תוכן 18+ ב-iPhone וב-iPad\".",
     "@sensitiveContentAppLockedHint": {
         "description": "Hint under the sensitive content settings in the iOS app when the account has not allowed 18+ content on the web. The quoted labels must match the web app's labels."
     },
@@ -19033,49 +19033,49 @@
     "storePlutoniumManageHeading": "המנוי שלך",
     "storePlutoniumAppleEula": "תנאי השימוש הסטנדרטיים של Apple (EULA)",
     "@storePlutoniumAppleEula": {
-        "description": "Link under the iOS Plutonium buttons to Apple's standard end user licence agreement."
+        "description": "Link under the iOS Premium buttons to Apple's standard end user licence agreement."
     },
-    "storePlutoniumRestoreDone": "המנוי שלך ל-Plutonium שוחזר.",
+    "storePlutoniumRestoreDone": "המנוי שלך ל-Premium שוחזר.",
     "@storePlutoniumRestoreDone": {
-        "description": "Toast after \"Restore purchases\" on the iOS Plutonium page found and restored a subscription."
+        "description": "Toast after \"Restore purchases\" on the iOS Premium page found and restored a subscription."
     },
-    "storePlutoniumRestoreNothing": "אין מנוי Plutonium לשחזור עבור ה-Apple Account הזה.",
+    "storePlutoniumRestoreNothing": "אין מנוי Premium לשחזור עבור ה-Apple Account הזה.",
     "@storePlutoniumRestoreNothing": {
-        "description": "Toast after \"Restore purchases\" on the iOS Plutonium page found nothing to restore."
+        "description": "Toast after \"Restore purchases\" on the iOS Premium page found nothing to restore."
     },
     "storePlutoniumRestoreFailed": "לא ניתן היה לשחזר רכישות. נסה שוב בעוד רגע.",
     "@storePlutoniumRestoreFailed": {
-        "description": "Toast when \"Restore purchases\" on the iOS Plutonium page failed."
+        "description": "Toast when \"Restore purchases\" on the iOS Premium page failed."
     },
-    "storePlutoniumOwnedByOtherAccount": "ה-Apple Account במכשיר הזה כבר משלם על Plutonium בחשבון Fluxer אחר.",
+    "storePlutoniumOwnedByOtherAccount": "ה-Apple Account במכשיר הזה כבר משלם על Premium בחשבון Horizont אחר.",
     "@storePlutoniumOwnedByOtherAccount": {
-        "description": "Shown on the iOS Plutonium page when the App Store subscription on this device belongs to another Fluxer account."
+        "description": "Shown on the iOS Premium page when the App Store subscription on this device belongs to another Horizont account."
     },
-    "storePlutoniumClaimFailedTitle": "Plutonium לא נוסף",
+    "storePlutoniumClaimFailedTitle": "Premium לא נוסף",
     "@storePlutoniumClaimFailedTitle": {
-        "description": "Title of the dialog shown when the App Store confirmed a purchase but the server refused to add Plutonium."
+        "description": "Title of the dialog shown when the App Store confirmed a purchase but the server refused to add Premium."
     },
-    "storePlutoniumClaimFailedBody": "ה-App Store אישר את הרכישה שלך, אבל לא ניתן היה להוסיף את Plutonium לחשבון הזה. הקש על \"שחזור רכישות\" כדי לנסות שוב, או פנה לתמיכה אם זה עדיין לא עובד.",
+    "storePlutoniumClaimFailedBody": "ה-App Store אישר את הרכישה שלך, אבל לא ניתן היה להוסיף את Premium לחשבון הזה. הקש על \"שחזור רכישות\" כדי לנסות שוב, או פנה לתמיכה אם זה עדיין לא עובד.",
     "@storePlutoniumClaimFailedBody": {
-        "description": "Body of the dialog shown when the App Store confirmed a purchase but the server refused to add Plutonium."
+        "description": "Body of the dialog shown when the App Store confirmed a purchase but the server refused to add Premium."
     },
-    "storePlutoniumApprovalPending": "הרכישה שלך ממתינה לאישור. Plutonium יתווסף לחשבון שלך ברגע שהיא תאושר.",
+    "storePlutoniumApprovalPending": "הרכישה שלך ממתינה לאישור. Premium יתווסף לחשבון שלך ברגע שהיא תאושר.",
     "@storePlutoniumApprovalPending": {
-        "description": "Status line on the Plutonium page while a purchase waits for approval, for example Ask to Buy."
+        "description": "Status line on the Premium page while a purchase waits for approval, for example Ask to Buy."
     },
-    "storePlutoniumLoadFailed": "לא ניתן היה לטעון את התוכניות של Plutonium. בדוק את החיבור שלך ונסה שוב.",
+    "storePlutoniumLoadFailed": "לא ניתן היה לטעון את התוכניות של Premium. בדוק את החיבור שלך ונסה שוב.",
     "@storePlutoniumLoadFailed": {
-        "description": "Message on the Plutonium page when the plans failed to load."
+        "description": "Message on the Premium page when the plans failed to load."
     },
     "storePlutoniumRetry": "נסה שוב",
     "@storePlutoniumRetry": {
-        "description": "Button on the Plutonium page that loads the plans again after a failure."
+        "description": "Button on the Premium page that loads the plans again after a failure."
     },
-    "observabilityReportingConsentSubtitle": "Fluxer נסגר באופן בלתי צפוי. שליחת דוח קריסה עוזרת לנו למצוא ולתקן את הבעיה מהר יותר.",
+    "observabilityReportingConsentSubtitle": "Horizont נסגר באופן בלתי צפוי. שליחת דוח קריסה עוזרת לנו למצוא ולתקן את הבעיה מהר יותר.",
     "@observabilityReportingConsentSubtitle": {
-        "description": "Subtitle on the post-crash crash reporting opt-in sheet. Keep the name Fluxer as is."
+        "description": "Subtitle on the post-crash crash reporting opt-in sheet. Keep the name Horizont as is."
     },
-    "observabilityReportingConsentBody": "הדוחות כוללים יומני קריסה, שגיאות, נתוני ביצועים, זמני בקשות רשת ואת המסכים וההקשות שהובילו לבעיה, ומקושרים למזהה אקראי של ההתקנה הזו. הם אף פעם לא כוללים תוכן הודעות, והם נשלחים רק למערכת מעקב השגיאות של Fluxer עצמה. אפשר לכבות את זה בכל עת.",
+    "observabilityReportingConsentBody": "הדוחות כוללים יומני קריסה, שגיאות, נתוני ביצועים, זמני בקשות רשת ואת המסכים וההקשות שהובילו לבעיה, ומקושרים למזהה אקראי של ההתקנה הזו. הם אף פעם לא כוללים תוכן הודעות, והם נשלחים רק למערכת מעקב השגיאות של Horizont עצמה. אפשר לכבות את זה בכל עת.",
     "@observabilityReportingConsentBody": {
         "description": "Body copy on the post-crash crash reporting opt-in sheet explaining what is collected."
     },
@@ -19126,7 +19126,7 @@
     "@userSettingsNavHelp": {
         "description": "User settings navigation item that opens the help center on the official instance."
     },
-    "instanceInsecureConnection": "{domain} לא משתמש בחיבור מאובטח (https). Fluxer מתחבר דרך http רק למופעים ברשת המקומית שלך.",
+    "instanceInsecureConnection": "{domain} לא משתמש בחיבור מאובטח (https). Horizont מתחבר דרך http רק למופעים ברשת המקומית שלך.",
     "@instanceInsecureConnection": {
         "description": "Error when adding an instance whose address uses http on the public internet. domain is the instance address.",
         "placeholders": {
@@ -19435,7 +19435,7 @@
     },
     "notificationChannelDescription": "הודעות והתראות",
     "@notificationChannelDescription": {
-        "description": "Description shown for Fluxer notification channels in Android settings."
+        "description": "Description shown for Horizont notification channels in Android settings."
     },
     "notificationNewMessageFallback": "הודעה חדשה",
     "@notificationNewMessageFallback": {

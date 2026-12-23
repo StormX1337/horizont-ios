@@ -1449,7 +1449,7 @@
     "@emojiCategoryFlags": {
         "description": "Flags category."
     },
-    "emojiPlutoniumUpsellText": "Plutoniumで{emojiCount}個の絵文字を{communityCount}個のコミュニティからアンロック。",
+    "emojiPlutoniumUpsellText": "Premiumで{emojiCount}個の絵文字を{communityCount}個のコミュニティからアンロック。",
     "@emojiPlutoniumUpsellText": {
         "description": "Upsell banner text in emoji picker for non-premium users.",
         "placeholders": {
@@ -1463,7 +1463,7 @@
     },
     "emojiPlutoniumUpsellDismiss": "今後表示しない",
     "@emojiPlutoniumUpsellDismiss": {
-        "description": "Dismiss link on the Plutonium upsell banner."
+        "description": "Dismiss link on the Premium upsell banner."
     },
     "emojiPlutoniumUpsellCustomEmoji": "{count, plural, =1{カスタム絵文字1個} other{カスタム絵文字{count}個}}",
     "@emojiPlutoniumUpsellCustomEmoji": {
@@ -1581,11 +1581,11 @@
     "@imageFileTooLarge": {
         "description": "Error when a selected image exceeds the maximum file size."
     },
-    "animatedAvatarsRequirePlutonium": "アニメーションアバターにはPlutoniumが必要です",
+    "animatedAvatarsRequirePlutonium": "アニメーションアバターにはPremiumが必要です",
     "@animatedAvatarsRequirePlutonium": {
         "description": "Toast shown when non-premium user tries uploading animated avatar."
     },
-    "animatedBannersRequirePlutonium": "アニメーションバナーにはPlutoniumが必要です",
+    "animatedBannersRequirePlutonium": "アニメーションバナーにはPremiumが必要です",
     "@animatedBannersRequirePlutonium": {
         "description": "Toast shown when non-premium user tries uploading animated banner."
     },
@@ -1675,7 +1675,7 @@
     "@customTagIsTemporary": {
         "description": "Title for the temporary tag warning sheet."
     },
-    "customTagTemporaryBodyWithDate": "カスタムの4桁タグは、Plutoniumサブスクリプションがアクティブな間のみ利用可能です。サブスクリプションが{date}に期限切れになると、3日間の猶予期間の後、タグはランダムに割り当てられた番号に戻ります。",
+    "customTagTemporaryBodyWithDate": "カスタムの4桁タグは、Premiumサブスクリプションがアクティブな間のみ利用可能です。サブスクリプションが{date}に期限切れになると、3日間の猶予期間の後、タグはランダムに割り当てられた番号に戻ります。",
     "@customTagTemporaryBodyWithDate": {
         "description": "Warning body when premium subscription has a known expiry date.",
         "placeholders": {
@@ -1684,7 +1684,7 @@
             }
         }
     },
-    "customTagTemporaryBody": "カスタムの4桁タグは、Plutoniumサブスクリプションがアクティブな間のみ利用可能です。サブスクリプションが期限切れになると、3日間の猶予期間の後、タグはランダムに割り当てられた番号に戻ります。",
+    "customTagTemporaryBody": "カスタムの4桁タグは、Premiumサブスクリプションがアクティブな間のみ利用可能です。サブスクリプションが期限切れになると、3日間の猶予期間の後、タグはランダムに割り当てられた番号に戻ります。",
     "@customTagTemporaryBody": {
         "description": "Warning body when premium subscription expiry date is unknown."
     },
@@ -1692,11 +1692,11 @@
     "@iUnderstandContinue": {
         "description": "Button to acknowledge a warning and proceed."
     },
-    "premiumWarningPendingDiscriminator": "このユーザー名、Plutoniumサブスクリプションが終了したときにカスタムの4桁タグはランダムな番号に戻ります。サブスクリプションの更新に失敗した場合、タグが変更される前に3日間の猶予期間があります。",
+    "premiumWarningPendingDiscriminator": "このユーザー名、Premiumサブスクリプションが終了したときにカスタムの4桁タグはランダムな番号に戻ります。サブスクリプションの更新に失敗した場合、タグが変更される前に3日間の猶予期間があります。",
     "@premiumWarningPendingDiscriminator": {
         "description": "Warning shown when premium user is about to change their discriminator."
     },
-    "premiumWarningActiveDiscriminator": "カスタムの4桁タグ（#{discriminator}）は、Plutoniumサブスクリプションがアクティブな間有効です。サブスクリプションが終了するか、3日間の猶予期間後に更新に失敗した場合、タグはランダムな番号に戻ります。",
+    "premiumWarningActiveDiscriminator": "カスタムの4桁タグ（#{discriminator}）は、Premiumサブスクリプションがアクティブな間有効です。サブスクリプションが終了するか、3日間の猶予期間後に更新に失敗した場合、タグはランダムな番号に戻ります。",
     "@premiumWarningActiveDiscriminator": {
         "description": "Warning shown when premium user already has a custom discriminator.",
         "placeholders": {
@@ -1707,7 +1707,7 @@
     },
     "premiumUpsellCustomizeTag": "4桁のタグをカスタマイズするか、ユーザー名を変更するときに保持してください",
     "@premiumUpsellCustomizeTag": {
-        "description": "Upsell text encouraging non-premium users to get Plutonium for tag customization."
+        "description": "Upsell text encouraging non-premium users to get Premium for tag customization."
     },
     "fluxerTagUpdated": "ユーザー名を更新しました",
     "@fluxerTagUpdated": {
@@ -1741,9 +1741,9 @@
     "@changeFluxerTag": {
         "description": "Button label to open the username change flow."
     },
-    "customizeTagWithPlutoniumTooltip": "Plutoniumを使って、お好みの4桁のタグ（#{discriminator}）にカスタマイズ",
+    "customizeTagWithPlutoniumTooltip": "Premiumを使って、お好みの4桁のタグ（#{discriminator}）にカスタマイズ",
     "@customizeTagWithPlutoniumTooltip": {
-        "description": "Tooltip on the Plutonium upsell button next to the username button.",
+        "description": "Tooltip on the Premium upsell button next to the username button.",
         "placeholders": {
             "discriminator": {
                 "type": "String"
@@ -1754,7 +1754,7 @@
     "@changeUsernameAndTagHint": {
         "description": "Hint text below the username buttons."
     },
-    "customTagSubscriptionWarning": "カスタムタグ（#{discriminator}）はPlutoniumサブスクリプションに紐づいています。期限が切れるとランダムなタグに戻ります。",
+    "customTagSubscriptionWarning": "カスタムタグ（#{discriminator}）はPremiumサブスクリプションに紐づいています。期限が切れるとランダムなタグに戻ります。",
     "@customTagSubscriptionWarning": {
         "description": "Warning shown when user has a premium discriminator that is not lifetime.",
         "placeholders": {
@@ -1823,38 +1823,38 @@
     "@emojiPickerTitle": {
         "description": "Title for the emoji picker sheet."
     },
-    "plutoniumBadgePrivacyTitle": "Plutoniumバッジのプライバシー",
+    "plutoniumBadgePrivacyTitle": "Premiumバッジのプライバシー",
     "@plutoniumBadgePrivacyTitle": {
         "description": "Heading for the premium badge privacy settings section."
     },
-    "plutoniumBadgePrivacyDescription": "Plutoniumバッジが他者にどのように表示されるかを制御",
+    "plutoniumBadgePrivacyDescription": "Premiumバッジが他者にどのように表示されるかを制御",
     "@plutoniumBadgePrivacyDescription": {
         "description": "Subheading for the premium badge privacy settings section."
     },
-    "hidePlutoniumBadgeLabel": "Plutoniumバッジを完全に非表示",
+    "hidePlutoniumBadgeLabel": "Premiumバッジを完全に非表示",
     "@hidePlutoniumBadgeLabel": {
-        "description": "Label for the toggle to hide the Plutonium badge."
+        "description": "Label for the toggle to hide the Premium badge."
     },
-    "hidePlutoniumBadgeDescription": "Plutoniumバッジを他のユーザーから完全に非表示にする",
+    "hidePlutoniumBadgeDescription": "Premiumバッジを他のユーザーから完全に非表示にする",
     "@hidePlutoniumBadgeDescription": {
-        "description": "Description for the toggle to hide the Plutonium badge."
+        "description": "Description for the toggle to hide the Premium badge."
     },
-    "hidePlutoniumPurchaseDate": "Plutonium購入日を非表示",
+    "hidePlutoniumPurchaseDate": "Premium購入日を非表示",
     "@hidePlutoniumPurchaseDate": {
-        "description": "Label for the toggle to hide the Plutonium purchase date."
+        "description": "Label for the toggle to hide the Premium purchase date."
     },
-    "hidePlutoniumPurchaseDateWithDate": "Plutonium購入日（{date}）を非表示",
+    "hidePlutoniumPurchaseDateWithDate": "Premium購入日（{date}）を非表示",
     "@hidePlutoniumPurchaseDateWithDate": {
-        "description": "Label for the toggle to hide the Plutonium purchase date, showing the actual date.",
+        "description": "Label for the toggle to hide the Premium purchase date, showing the actual date.",
         "placeholders": {
             "date": {
                 "type": "String"
             }
         }
     },
-    "hidePurchaseDateDescription": "Plutoniumを最初に購入した日付をバッジから削除",
+    "hidePurchaseDateDescription": "Premiumを最初に購入した日付をバッジから削除",
     "@hidePurchaseDateDescription": {
-        "description": "Description for the toggle to hide the Plutonium purchase date."
+        "description": "Description for the toggle to hide the Premium purchase date."
     },
     "maskVisionaryAsSubscription": "Visionaryをサブスクリプションとして表示",
     "@maskVisionaryAsSubscription": {
@@ -1881,21 +1881,21 @@
     "@hideVisionaryIdDescription": {
         "description": "Description for the toggle to hide the Visionary ID badge."
     },
-    "avatarDescriptionNonPremium": "JPEG、PNG、WebP。最大10MB。推奨：512×512px。アニメーションアバター（GIF）にはPlutoniumが必要です。",
+    "avatarDescriptionNonPremium": "JPEG、PNG、WebP。最大10MB。推奨：512×512px。アニメーションアバター（GIF）にはPremiumが必要です。",
     "@avatarDescriptionNonPremium": {
-        "description": "Avatar helper text for non-premium users, mentioning Plutonium requirement for animated avatars."
+        "description": "Avatar helper text for non-premium users, mentioning Premium requirement for animated avatars."
     },
     "bannerPlutoniumUpsell": "静止画またはアニメーションバナー画像でプロフィールをカスタマイズして目立たせましょう。",
     "@bannerPlutoniumUpsell": {
         "description": "Upsell text shown in place of banner upload for non-premium users."
     },
-    "getPlutonium": "Plutoniumを入手",
+    "getPlutonium": "Premiumを入手",
     "@getPlutonium": {
-        "description": "Button label for the Plutonium upsell call-to-action."
+        "description": "Button label for the Premium upsell call-to-action."
     },
-    "plutoniumNotAvailableTitle": "Plutonium",
+    "plutoniumNotAvailableTitle": "Premium",
     "@plutoniumNotAvailableTitle": {
-        "description": "Title for the Plutonium not-available-yet bottom sheet."
+        "description": "Title for the Premium not-available-yet bottom sheet."
     },
     "profilePreviewLabel": "プレビュー",
     "@profilePreviewLabel": {
@@ -1942,7 +1942,7 @@
     "@communityNicknameLabel": {
         "description": "Label for the community nickname field"
     },
-    "perGuildPremiumUpsellText": "バナー、アクセントカラー、自己紹介をコミュニティごとにカスタマイズするには、Plutoniumが必要です。コミュニティでのニックネーム、アバター、代名詞は、どなたでも無料で利用できます。アニメーションアバターにはPlutoniumが必要です。",
+    "perGuildPremiumUpsellText": "バナー、アクセントカラー、自己紹介をコミュニティごとにカスタマイズするには、Premiumが必要です。コミュニティでのニックネーム、アバター、代名詞は、どなたでも無料で利用できます。アニメーションアバターにはPremiumが必要です。",
     "@perGuildPremiumUpsellText": {
         "description": "Upsell text for per-guild premium features"
     },
@@ -2708,7 +2708,7 @@
     },
     "userProfilePremiumSubscriberSinceTooltip": "{premiumProductFullName}の登録日：{date}",
     "@userProfilePremiumSubscriberSinceTooltip": {
-        "description": "Badge label with a date in the user profile badges popout. Preserve {premiumProductFullName} and {date}; they are inserted by code. premiumProductFullName is the instance product name followed by its premium product name, for example Fluxer Plutonium. In English, keep \"subscriber since\" lowercase. Other locales should use natural local capitalization.",
+        "description": "Badge label with a date in the user profile badges popout. Preserve {premiumProductFullName} and {date}; they are inserted by code. premiumProductFullName is the instance product name followed by its premium product name, for example Premium. In English, keep \"subscriber since\" lowercase. Other locales should use natural local capitalization.",
         "placeholders": {
             "premiumProductFullName": {
                 "type": "String"
@@ -3541,7 +3541,7 @@
     },
     "systemDmComposerBarrier": "{productName}スタッフからのシステムアナウンスです。ここに返信することはできません。",
     "@systemDmComposerBarrier": {
-        "description": "Read-only system DM barrier message. productName is the Fluxer product name.",
+        "description": "Read-only system DM barrier message. productName is the Horizont product name.",
         "placeholders": {
             "productName": {
                 "type": "String"
@@ -4265,7 +4265,7 @@
     },
     "lookAndFeelCollapseDMsLabel": "DMをフォルダにまとめる",
     "@lookAndFeelCollapseDMsLabel": {
-        "description": "Toggle label — collapse unread DMs into the Fluxer button folder."
+        "description": "Toggle label — collapse unread DMs into the Horizont button folder."
     },
     "lookAndFeelCollapseDMsDescription": "有効にすると、サーバーサイドバーの未読DMが{productName}ボタンのフォルダにまとめられます。フォルダを展開または折りたたむには、DMページで{productName}ボタンをクリックしてください。",
     "@lookAndFeelCollapseDMsDescription": {
@@ -5089,7 +5089,7 @@
     },
     "characterCounterRemainingPlutoniumUpsell": "{remaining}文字残っています。{productName}を入手すると、最大{premiumMaxLength}文字まで書けます。",
     "@characterCounterRemainingPlutoniumUpsell": {
-        "description": "Character counter tooltip with a Plutonium upsell when nearing the limit.",
+        "description": "Character counter tooltip with a Premium upsell when nearing the limit.",
         "placeholders": {
             "remaining": {
                 "type": "int"
@@ -5400,7 +5400,7 @@
         "placeholders": {
             "productName": {
                 "type": "String",
-                "example": "Fluxer"
+                "example": "Horizont"
             }
         }
     },
@@ -5888,9 +5888,9 @@
     "@userSettingsNavSecurityLogin": {
         "description": "User settings navigation item for security and login settings."
     },
-    "userSettingsNavFluxerPlutonium": "Fluxer Plutonium",
+    "userSettingsNavFluxerPlutonium": "Premium",
     "@userSettingsNavFluxerPlutonium": {
-        "description": "User settings navigation item for Fluxer Plutonium subscription settings."
+        "description": "User settings navigation item for Premium subscription settings."
     },
     "userSettingsNavGiftsAndCodes": "ギフト",
     "@userSettingsNavGiftsAndCodes": {
@@ -5956,7 +5956,7 @@
     "@userSettingsNavAppLogs": {
         "description": "User settings navigation item for in-app logs."
     },
-    "userSettingsNavFluxerAppPrivacyPolicy": "Fluxerアプリのプライバシーポリシー",
+    "userSettingsNavFluxerAppPrivacyPolicy": "Horizontアプリのプライバシーポリシー",
     "userSettingsNavDeveloperTools": "開発者ツール",
     "@userSettingsNavDeveloperTools": {
         "description": "User settings navigation item for staff developer tools."
@@ -6139,25 +6139,25 @@
     "@instanceUrlLabel": {
         "description": "Label for the self-hosted instance URL input on the login screen."
     },
-    "instanceUrlPlaceholder": "インスタンスURLを入力 (例: fluxer.com)",
+    "instanceUrlPlaceholder": "インスタンスURLを入力 (例: chat.horizontmc.eu)",
     "@instanceUrlPlaceholder": {
         "description": "Placeholder for the self-hosted instance URL input."
     },
-    "instanceUrlHelper": "公式インスタンスにはfluxer.comを、セルフホスト型インスタンスには正確なURLを使用してください。",
+    "instanceUrlHelper": "公式インスタンスにはchat.horizontmc.euを、セルフホスト型インスタンスには正確なURLを使用してください。",
     "@instanceUrlHelper": {
         "description": "Helper text explaining official vs self-hosted instance URLs."
     },
-    "resetToDefaultInstance": "Fluxerにリセット",
+    "resetToDefaultInstance": "Horizontにリセット",
     "@resetToDefaultInstance": {
-        "description": "Tooltip for the button that resets the instance URL to the official Fluxer instance."
+        "description": "Tooltip for the button that resets the instance URL to the official Horizont instance."
     },
     "instanceConnect": "接続",
     "@instanceConnect": {
-        "description": "Button label to connect to a custom Fluxer instance."
+        "description": "Button label to connect to a custom Horizont instance."
     },
     "instanceConnecting": "接続中…",
     "@instanceConnecting": {
-        "description": "Status text while discovering a custom Fluxer instance."
+        "description": "Status text while discovering a custom Horizont instance."
     },
     "instanceConnectFailed": "インスタンスに接続できませんでした",
     "@instanceConnectFailed": {
@@ -6182,7 +6182,7 @@
     },
     "changeInstance": "変更",
     "@changeInstance": {
-        "description": "Link to change the connected Fluxer instance."
+        "description": "Link to change the connected Horizont instance."
     },
     "instanceConnectionRequired": "サインインするにはインスタンスに接続してください",
     "@instanceConnectionRequired": {
@@ -8867,9 +8867,9 @@
     },
     "notificationsPushRelaySectionTitle": "プッシュ通知リレー",
     "@notificationsPushRelaySectionTitle": {
-        "description": "Notification settings section title for the Fluxer push relay."
+        "description": "Notification settings section title for the Horizont push relay."
     },
-    "notificationsPushRelaySectionDescription": "{pushProvider} は自社のサービス経由でしかプッシュ通知を配信しないため、このデバイスへの通知は Fluxer のリレーを経由します。",
+    "notificationsPushRelaySectionDescription": "{pushProvider} は自社のサービス経由でしかプッシュ通知を配信しないため、このデバイスへの通知は Horizont のリレーを経由します。",
     "@notificationsPushRelaySectionDescription": {
         "description": "Notification settings section description explaining why the push relay exists.",
         "placeholders": {
@@ -8878,9 +8878,9 @@
             }
         }
     },
-    "notificationsPushRelayConsentLabel": "Fluxer のプッシュリレーを使う",
+    "notificationsPushRelayConsentLabel": "Horizont のプッシュリレーを使う",
     "@notificationsPushRelayConsentLabel": {
-        "description": "Toggle label for agreeing to the Fluxer push relay on this device."
+        "description": "Toggle label for agreeing to the Horizont push relay on this device."
     },
     "notificationsPushRelayConsentDescription": "これをオフにすると、このデバイスのプッシュ登録が削除され、プッシュ通知を受け取らなくなります。",
     "@notificationsPushRelayConsentDescription": {
@@ -8888,9 +8888,9 @@
     },
     "pushRelayConsentTitle": "プッシュ通知リレー",
     "@pushRelayConsentTitle": {
-        "description": "Title of the one-time Fluxer push relay consent sheet."
+        "description": "Title of the one-time Horizont push relay consent sheet."
     },
-    "pushRelayConsentDescription": "{pushProvider} は自社のサービス経由でしかプッシュ通知を配信しないため、このデバイスへの通知は Fluxer のリレーを経由します。",
+    "pushRelayConsentDescription": "{pushProvider} は自社のサービス経由でしかプッシュ通知を配信しないため、このデバイスへの通知は Horizont のリレーを経由します。",
     "@pushRelayConsentDescription": {
         "description": "Subtitle of the push relay consent sheet explaining why the relay exists.",
         "placeholders": {
@@ -10115,7 +10115,7 @@
         "placeholders": {
             "productName": {
                 "type": "String",
-                "example": "Fluxer"
+                "example": "Horizont"
             }
         }
     },
@@ -11056,7 +11056,7 @@
         "placeholders": {
             "productName": {
                 "type": "String",
-                "example": "Fluxer"
+                "example": "Horizont"
             }
         }
     },
@@ -11555,7 +11555,7 @@
         "placeholders": {
             "productName": {
                 "type": "String",
-                "example": "Plutonium"
+                "example": "Premium"
             }
         }
     },
@@ -11568,7 +11568,7 @@
             },
             "productName": {
                 "type": "String",
-                "example": "Plutonium"
+                "example": "Premium"
             }
         }
     },
@@ -11581,7 +11581,7 @@
             },
             "productName": {
                 "type": "String",
-                "example": "Plutonium"
+                "example": "Premium"
             }
         }
     },
@@ -11594,7 +11594,7 @@
             },
             "productName": {
                 "type": "String",
-                "example": "Plutonium"
+                "example": "Premium"
             }
         }
     },
@@ -11607,7 +11607,7 @@
             },
             "productName": {
                 "type": "String",
-                "example": "Plutonium"
+                "example": "Premium"
             }
         }
     },
@@ -11654,7 +11654,7 @@
         "placeholders": {
             "productName": {
                 "type": "String",
-                "example": "Plutonium"
+                "example": "Premium"
             }
         }
     },
@@ -11704,11 +11704,11 @@
     },
     "giftVisionaryCannotRedeemTitle": "このギフトは引き換えられません",
     "@giftVisionaryCannotRedeemTitle": {
-        "description": "Error modal title when a Visionary user cannot redeem Plutonium."
+        "description": "Error modal title when a Visionary user cannot redeem Premium."
     },
-    "giftVisionaryCannotRedeemMessage": "ビジョナリーアカウントでは、Plutoniumギフトを交換できません。代わりに、リンクをコピーして友達と共有してください。",
+    "giftVisionaryCannotRedeemMessage": "ビジョナリーアカウントでは、Premiumギフトを交換できません。代わりに、リンクをコピーして友達と共有してください。",
     "@giftVisionaryCannotRedeemMessage": {
-        "description": "Error modal body when a Visionary user cannot redeem Plutonium."
+        "description": "Error modal body when a Visionary user cannot redeem Premium."
     },
     "giftCopyLink": "ギフトリンクをコピー",
     "@giftCopyLink": {
@@ -12403,7 +12403,7 @@
     },
     "accessibilityReducedMotionOverrideLabel": "動きを減らす",
     "@accessibilityReducedMotionOverrideLabel": {
-        "description": "Toggle label for reducing motion in Fluxer."
+        "description": "Toggle label for reducing motion in Horizont."
     },
     "accessibilityReducedMotionOverrideSyncedDescription": "アニメーションと画面遷移を無効にします。現在はシステム設定によって制御されています。",
     "@accessibilityReducedMotionOverrideSyncedDescription": {
@@ -13602,7 +13602,7 @@
     },
     "addGuildImportTemplateInvalid": "コミュニティテンプレートのデータが無効または破損しています。",
     "@addGuildImportTemplateInvalid": {
-        "description": "API error when Fluxer rejects the imported community template payload."
+        "description": "API error when Horizont rejects the imported community template payload."
     },
     "memberListPermissionDeniedTitle": "メンバーを表示できません",
     "@memberListPermissionDeniedTitle": {
@@ -13990,17 +13990,17 @@
         "description": "Empty state shown when user settings search has no matches."
     },
     "giftSettingsClaimAccountTitle": "アカウントを登録",
-    "giftSettingsClaimAccountDescription": "Plutoniumギフトコードの引き換えや管理のためにアカウントを請求してください。",
+    "giftSettingsClaimAccountDescription": "Premiumギフトコードの引き換えや管理のためにアカウントを請求してください。",
     "giftSettingsRedeemTitle": "ギフトを引き換える",
-    "giftSettingsRedeemDescription": "アカウントにPlutoniumを適用するには、ギフトコードを入力してください。",
+    "giftSettingsRedeemDescription": "アカウントにPremiumを適用するには、ギフトコードを入力してください。",
     "giftSettingsRedeemPlaceholder": "ギフトコードを入力…",
     "giftSettingsRedeemButton": "引き換える",
-    "giftSettingsRedeemSuccess": "Plutoniumの引き換えに成功しました。お楽しみください。",
+    "giftSettingsRedeemSuccess": "Premiumの引き換えに成功しました。お楽しみください。",
     "giftSettingsPurchasedTitle": "購入済みギフト",
-    "giftSettingsPurchasedDescription": "購入したPlutoniumギフトコードを管理します。ギフトURLを特別な人に共有するか、自分で引き換えてください！",
+    "giftSettingsPurchasedDescription": "購入したPremiumギフトコードを管理します。ギフトURLを特別な人に共有するか、自分で引き換えてください！",
     "giftSettingsEmptyTitle": "まだギフトがありません",
-    "giftSettingsEmptyDescription": "PlutoniumタブからPlutoniumギフトを購入して、友達と共有しましょう。",
-    "giftSettingsGoToPlutonium": "Plutoniumに移動",
+    "giftSettingsEmptyDescription": "PremiumタブからPremiumギフトを購入して、友達と共有しましょう。",
+    "giftSettingsGoToPlutonium": "Premiumに移動",
     "giftSettingsLoadFailedTitle": "ギフトインベントリの読み込みに失敗しました",
     "giftSettingsLoadFailedDescription": "後でもう一度お試しください。",
     "giftSettingsTryAgain": "再試行",
@@ -14037,8 +14037,8 @@
     "premiumMonthly": "月額",
     "premiumYearly": "年額",
     "premiumBuyGift": "ギフトを購入",
-    "premiumScrollPrompt": "Plutoniumに含まれる特典をすべて表示するには、下にスクロールしてください",
-    "premiumFreeVsPlutonium": "無料版とPlutonium版",
+    "premiumScrollPrompt": "Premiumに含まれる特典をすべて表示するには、下にスクロールしてください",
+    "premiumFreeVsPlutonium": "無料版とPremium版",
     "premiumFreeColumn": "無料",
     "premiumGiftBannerOne": "ギフトコードが届いています！",
     "premiumGiftBannerMany": "{count}件の新しいギフトコードが届いています！",
@@ -14091,13 +14091,13 @@
             }
         }
     },
-    "premiumGiftGraceEnded": "ギフト期間が終了しました。Plutoniumを継続するには、サブスクライブしてください。",
+    "premiumGiftGraceEnded": "ギフト期間が終了しました。Premiumを継続するには、サブスクライブしてください。",
     "@premiumGiftGraceEnded": {
-        "description": "Plutonium settings summary line shown during the grace period after gifted Plutonium time runs out."
+        "description": "Premium settings summary line shown during the grace period after gifted Premium time runs out."
     },
     "premiumGiftTimeAddedAfterSubscription": "今すぐ課金されます。ギフトの残り時間は有料期間の後に加算されるため、無駄になることはありません。",
     "@premiumGiftTimeAddedAfterSubscription": {
-        "description": "Note next to the subscription plans when the user still has gifted Plutonium time left."
+        "description": "Note next to the subscription plans when the user still has gifted Premium time left."
     },
     "premiumComparisonFeatureColumn": "機能",
     "premiumDisclaimerRefund": "お支払いから3日以内、かつ30日に1回まで、ご自身で返金手続きが可能です。サブスクリプションを返金すると、サブスクリプションはキャンセルされます。EU/EEA圏の購入者は、コンテンツにすぐにアクセスするため、チェックアウト時に14日間の撤回権を放棄します。チャージバックではなく、アプリ内の返金ボタンをご利用ください。チャージバックはアカウントの永久的な制限につながる可能性があります。Stripeが支払いを安全に処理します。お客様のカード番号全体が当社に表示されることはありません。",
@@ -14108,11 +14108,11 @@
     "premiumPlanUnavailable": "このプランはご利用いただけません。サポートにお問い合わせください。",
     "premiumPlanUnavailableSelfHosted": "このプランはご利用いただけません。このインスタンスの管理者にお問い合わせください。",
     "@premiumPlanUnavailableSelfHosted": {
-        "description": "Error shown on a self-hosted instance when the selected Plutonium plan is not available. Names no support mailbox."
+        "description": "Error shown on a self-hosted instance when the selected Premium plan is not available. Names no support mailbox."
     },
     "premiumDistributionPriceNote": "このバージョンのアプリでは、各支払いの{percent}が配信費用に充てられるため、価格が少し高くなっています。",
     "@premiumDistributionPriceNote": {
-        "description": "Note under the Plutonium plan prices in app builds whose prices include an extra charge for the place the app was installed from. percent is a formatted percentage such as 5%.",
+        "description": "Note under the Premium plan prices in app builds whose prices include an extra charge for the place the app was installed from. percent is a formatted percentage such as 5%.",
         "placeholders": {
             "percent": {
                 "type": "String"
@@ -14120,7 +14120,7 @@
         }
     },
     "premiumCompletePaymentTitle": "支払いを完了",
-    "premiumCompletePaymentBody": "支払いを完了するためにStripeに移動します。完了したらFluxerに戻ってください。",
+    "premiumCompletePaymentBody": "支払いを完了するためにStripeに移動します。完了したらHorizontに戻ってください。",
     "premiumChoosePaymentMethodTitle": "支払い方法を選択",
     "premiumPixPaymentPromptDescription": "Pix自動払いで、ブラジル国内銀行から直接定期請求を承認します。または、カードを使用を選択して、次の画面でStripeにクレジットカード情報を入力してください。",
     "premiumUsePix": "Pix を使う",
@@ -14132,7 +14132,7 @@
     "premiumAlreadyVisionaryTitle": "すでにVisionaryです",
     "premiumAlreadyVisionaryBody": "Visionaryには永続的なアクセス権がすでに含まれているため、定期的なサブスクリプションは不要です。他のユーザーへのギフトは引き続き購入できます。",
     "premiumExistingSubscriptionTitle": "すでにサブスクリプションをご利用中です",
-    "premiumExistingSubscriptionBody": "このアカウントには、既存のFluxer Plutoniumサブスクリプションが見つかりました。支払い方法の更新や更新状況の確認は、安全な請求ポータルで管理してください。最近お支払いいただいた場合は、1分ほど待ってからこのページを再度開いてください。",
+    "premiumExistingSubscriptionBody": "このアカウントには、既存のPremiumサブスクリプションが見つかりました。支払い方法の更新や更新状況の確認は、安全な請求ポータルで管理してください。最近お支払いいただいた場合は、1分ほど待ってからこのページを再度開いてください。",
     "premiumPurchasesDisabledTitle": "購入できません",
     "premiumPurchasesDisabledBody": "このアカウントでは購入が無効になっています。問題があると思われる場合は、{supportEmail} までお問い合わせください。",
     "@premiumPurchasesDisabledBody": {
@@ -14147,8 +14147,8 @@
     "@premiumPurchasesDisabledBodySelfHosted": {
         "description": "Shown on a self-hosted instance when purchases are disabled for the account. Names no email address."
     },
-    "premiumClaimAccountToPurchase": "Fluxer Plutonium を購入するためにアカウントを請求してください。",
-    "premiumVerifyEmailToPurchase": "Fluxer Plutonium を購入するには、メールアドレスの認証が必要です。",
+    "premiumClaimAccountToPurchase": "Premium を購入するためにアカウントを請求してください。",
+    "premiumVerifyEmailToPurchase": "Premium を購入するには、メールアドレスの認証が必要です。",
     "premiumPerkCommunities": "コミュニティ",
     "premiumPerkMessageCharacterLimit": "メッセージの文字数制限",
     "premiumPerkFileUploadSize": "ファイルアップロードサイズ",
@@ -14187,8 +14187,8 @@
     "storePlutoniumHighlightsMore": "その他多数",
     "storePlutoniumRenewsThroughPlay": "キャンセルするまでGoogle Playを通じて自動更新されます。",
     "storePlutoniumRenewsThroughAppStore": "キャンセルしない限り、App Storeを通じて自動的に更新されます。",
-    "storePlutoniumAlreadySubscribed": "すでにFluxer Plutoniumサブスクリプションをご利用中です。",
-    "storePlutoniumWaiting": "購入を受け付けました。Plutoniumは有効化されるとここに表示されます。",
+    "storePlutoniumAlreadySubscribed": "すでにPremiumサブスクリプションをご利用中です。",
+    "storePlutoniumWaiting": "購入を受け付けました。Premiumは有効化されるとここに表示されます。",
     "storePlutoniumVisionaryStatus": "Visionaryには永続的なアクセス権が含まれているため、定期購入は不要です。",
     "userSettingsNavShortcuts": "ショートカット",
     "@userSettingsNavShortcuts": {
@@ -15282,7 +15282,7 @@
     "@homeQuickActionDms": {
         "description": "Home screen quick action that opens Direct Messages."
     },
-    "assistantNeedsLogin": "まずFluxerを開いてサインインしてください。",
+    "assistantNeedsLogin": "まずHorizontを開いてサインインしてください。",
     "@assistantNeedsLogin": {
         "description": "Siri/Shortcuts result when the user is logged out."
     },
@@ -15290,7 +15290,7 @@
     "@assistantNotInVoice": {
         "description": "Siri/Shortcuts result when mute or leave runs with no live call."
     },
-    "assistantNotFound": "Fluxerでそれを見つけられませんでした。",
+    "assistantNotFound": "Horizontでそれを見つけられませんでした。",
     "@assistantNotFound": {
         "description": "Siri/Shortcuts result when a friend, channel, or community cannot be resolved."
     },
@@ -15298,7 +15298,7 @@
     "@assistantDmsDisabled": {
         "description": "Siri/Shortcuts result when DM actions are blocked by instance config."
     },
-    "assistantFailed": "Fluxerがその操作を完了できませんでした。",
+    "assistantFailed": "Horizontがその操作を完了できませんでした。",
     "@assistantFailed": {
         "description": "Siri/Shortcuts fallback when an assistant command fails."
     },
@@ -15315,7 +15315,7 @@
             }
         }
     },
-    "assistantOkOpened": "Fluxerを開いています。",
+    "assistantOkOpened": "Horizontを開いています。",
     "applicationsTitle": "アプリ",
     "@applicationsTitle": {
         "description": "Title for the developer Applications settings tab."
@@ -16188,7 +16188,7 @@
     },
     "notificationsPushDeliveryRelayOff": "オフ",
     "@notificationsPushDeliveryRelayOff": {
-        "description": "Fluxer relay is required but not enabled for this device."
+        "description": "Horizont relay is required but not enabled for this device."
     },
     "appIconAndroidChangeConfirm": "アイコンを変更",
     "@appIconAndroidChangeConfirm": {
@@ -17643,7 +17643,7 @@
     },
     "storePlutoniumRestorePurchases": "購入を復元",
     "@storePlutoniumRestorePurchases": {
-        "description": "Button on the iOS Plutonium store page that restores App Store subscriptions bought with the same Apple ID."
+        "description": "Button on the iOS Premium store page that restores App Store subscriptions bought with the same Apple ID."
     },
     "notificationsPushDeliveryProviderLabel": "プッシュプロバイダー",
     "@notificationsPushDeliveryProviderLabel": {
@@ -17669,17 +17669,17 @@
     "@notificationsPushDeliveryGatewayLabel": {
         "description": "Label for the UnifiedPush gateway host on notification settings."
     },
-    "notificationsPushDeliveryRelayLabel": "Fluxer Pushリレー",
+    "notificationsPushDeliveryRelayLabel": "Horizont Pushリレー",
     "@notificationsPushDeliveryRelayLabel": {
-        "description": "Label for Fluxer Push relay status on notification settings."
+        "description": "Label for Horizont Push relay status on notification settings."
     },
     "notificationsPushDeliveryRelayInUse": "使用中",
     "@notificationsPushDeliveryRelayInUse": {
-        "description": "Fluxer relay is active for this device."
+        "description": "Horizont relay is active for this device."
     },
     "notificationsPushDeliveryRelayNotUsed": "未使用",
     "@notificationsPushDeliveryRelayNotUsed": {
-        "description": "This push provider does not use the Fluxer relay."
+        "description": "This push provider does not use the Horizont relay."
     },
     "appIconSectionDescriptionAndroid": "ホーム画面に表示されるアイコンを選択します。アイコンを変更するとアプリが再起動します。",
     "@appIconSectionDescriptionAndroid": {
@@ -17689,7 +17689,7 @@
     "@appIconAndroidChangeTitle": {
         "description": "Title for the confirmation sheet before changing the app icon on Android."
     },
-    "appIconAndroidChangeDescription": "新しいホーム画面アイコンを適用するため、Fluxerが再起動します。",
+    "appIconAndroidChangeDescription": "新しいホーム画面アイコンを適用するため、Horizontが再起動します。",
     "@appIconAndroidChangeDescription": {
         "description": "Body for the confirmation sheet before changing the app icon on Android."
     },
@@ -17717,13 +17717,13 @@
     "@appIconOptionGreyscaleBrutalist": {
         "description": "App icon option for the greyscale brutalist alternate icon."
     },
-    "advancedCrashReportingSectionDescription": "クラッシュとパフォーマンスのデータを共有して、Fluxerがこのアプリのバグを修正できるようにご協力ください。この設定はデフォルトでオフです。",
+    "advancedCrashReportingSectionDescription": "クラッシュとパフォーマンスのデータを共有して、Horizontがこのアプリのバグを修正できるようにご協力ください。この設定はデフォルトでオフです。",
     "@advancedCrashReportingSectionDescription": {
-        "description": "Advanced settings section description for opt-in crash and performance reporting, which is off until the user turns it on. Keep the name Fluxer as is. Fluxer is the company that runs the error tracker."
+        "description": "Advanced settings section description for opt-in crash and performance reporting, which is off until the user turns it on. Keep the name Horizont as is. Horizont is the company that runs the error tracker."
     },
-    "advancedCrashReportingDescription": "レポートは、別のインスタンスにサインインしている場合でも、Fluxerのエラートラッカーに送信されます。レポートはこのインストールのランダムなIDに紐づけられ、アカウントID、インスタンス名、メッセージの内容は含まれません。",
+    "advancedCrashReportingDescription": "レポートは、別のインスタンスにサインインしている場合でも、Horizontのエラートラッカーに送信されます。レポートはこのインストールのランダムなIDに紐づけられ、アカウントID、インスタンス名、メッセージの内容は含まれません。",
     "@advancedCrashReportingDescription": {
-        "description": "Toggle description for crash and performance reporting. Reports always go to the error tracker run by Fluxer, the company, never to the instance the user is signed in to, and leave out instance names, IDs and message content. Keep the name Fluxer as is."
+        "description": "Toggle description for crash and performance reporting. Reports always go to the error tracker run by Horizont, the company, never to the instance the user is signed in to, and leave out instance names, IDs and message content. Keep the name Horizont as is."
     },
     "observabilityReportingConsentTitle": "クラッシュの修正にご協力ください",
     "@observabilityReportingConsentTitle": {
@@ -17745,13 +17745,13 @@
     },
     "userSettingsGiveFeedback": "フィードバックを送る",
     "@userSettingsGiveFeedback": {
-        "description": "User settings navigation action to open the Fluxer feedback site."
+        "description": "User settings navigation action to open the Horizont feedback site."
     },
     "instanceInvalidDiscoveryResponse": "このインスタンスの設定を読み取れませんでした。アドレスを確認して、もう一度お試しください。",
     "@instanceInvalidDiscoveryResponse": {
         "description": "Error when the instance discovery document cannot be parsed."
     },
-    "instanceOutdatedForClient": "このインスタンスはこのアプリに対して古いバージョンです。{domain}の運営者にFluxerの更新を依頼してください。",
+    "instanceOutdatedForClient": "このインスタンスはこのアプリに対して古いバージョンです。{domain}の運営者にHorizontの更新を依頼してください。",
     "@instanceOutdatedForClient": {
         "description": "Error when the instance api_code_version is below what this client requires.",
         "placeholders": {
@@ -17760,7 +17760,7 @@
             }
         }
     },
-    "instanceRequiresNewerClient": "{domain}はこのアプリより新しいバージョンのFluxerを使用しています。アプリを更新してから、もう一度お試しください。",
+    "instanceRequiresNewerClient": "{domain}はこのアプリより新しいバージョンのHorizontを使用しています。アプリを更新してから、もう一度お試しください。",
     "@instanceRequiresNewerClient": {
         "description": "Error when the instance speaks a protocol generation this client does not support.",
         "placeholders": {
@@ -18421,7 +18421,7 @@
     "@animatedImageUseStatic": {
         "description": "Body of the dialog shown when an animated image can't be used on this account."
     },
-    "gatewayOfflineToast": "オフラインです。オンラインに戻るとFluxerは自動的に再接続します。",
+    "gatewayOfflineToast": "オフラインです。オンラインに戻るとHorizontは自動的に再接続します。",
     "@gatewayOfflineToast": {
         "description": "Banner shown instead of the reconnecting message when the device has no network connection. The app keeps showing cached content and reconnects on its own."
     },
@@ -18643,9 +18643,9 @@
     "@stickerPickerNoResultsBody": {
         "description": "Body shown in the sticker picker when the search matches nothing."
     },
-    "stickerPlutoniumUpsellText": "Plutoniumで{communityCount}の{stickerCount}をアンロック。",
+    "stickerPlutoniumUpsellText": "Premiumで{communityCount}の{stickerCount}をアンロック。",
     "@stickerPlutoniumUpsellText": {
-        "description": "Upsell banner text in the sticker picker for users without Plutonium. {stickerCount} is a sticker count label and {communityCount} is a community count label.",
+        "description": "Upsell banner text in the sticker picker for users without Premium. {stickerCount} is a sticker count label and {communityCount} is a community count label.",
         "placeholders": {
             "stickerCount": {
                 "type": "String"
@@ -18745,9 +18745,9 @@
     "@operatorPassHideCount": {
         "description": "Switch to hide Operator Pass count on the badge."
     },
-    "plutoniumNotSoldHere": "このバージョンのアプリではPlutoniumを購入できません。",
+    "plutoniumNotSoldHere": "このバージョンのアプリではPremiumを購入できません。",
     "@plutoniumNotSoldHere": {
-        "description": "Body of the sheet shown when someone taps a Plutonium upsell in a build that does not sell Plutonium, and the message on the Plutonium page when purchases are off in this build."
+        "description": "Body of the sheet shown when someone taps a Premium upsell in a build that does not sell Premium, and the message on the Premium page when purchases are off in this build."
     },
     "sudoEmailCodeSend": "コードをメールで送信",
     "@sudoEmailCodeSend": {
@@ -18845,13 +18845,13 @@
     "@dangerZoneDeleteNowConfirmBody": {
         "description": "Body of the confirmation sheet after tapping \"Delete now\"."
     },
-    "dangerZoneDeleteAppStoreBilling": "PlutoniumのサブスクリプションはAppleから請求されています。アカウントを削除してもサブスクリプションはキャンセルされないため、先にApp Storeでキャンセルしてください。",
+    "dangerZoneDeleteAppStoreBilling": "PremiumのサブスクリプションはAppleから請求されています。アカウントを削除してもサブスクリプションはキャンセルされないため、先にApp Storeでキャンセルしてください。",
     "@dangerZoneDeleteAppStoreBilling": {
-        "description": "Notice in the delete account sheet when the Plutonium subscription was bought in the App Store."
+        "description": "Notice in the delete account sheet when the Premium subscription was bought in the App Store."
     },
-    "dangerZoneDeleteGooglePlayBilling": "PlutoniumのサブスクリプションはGoogle Playから請求されています。アカウントを削除してもサブスクリプションはキャンセルされないため、先にGoogle Playでキャンセルしてください。",
+    "dangerZoneDeleteGooglePlayBilling": "PremiumのサブスクリプションはGoogle Playから請求されています。アカウントを削除してもサブスクリプションはキャンセルされないため、先にGoogle Playでキャンセルしてください。",
     "@dangerZoneDeleteGooglePlayBilling": {
-        "description": "Notice in the delete account sheet when the Plutonium subscription was bought in Google Play."
+        "description": "Notice in the delete account sheet when the Premium subscription was bought in Google Play."
     },
     "dangerZoneDeleteOwnsCommunitiesList": "あなたは以下のコミュニティのオーナーです。アカウントを削除する前に、各コミュニティを削除するか、別のメンバーに譲ってください。",
     "@dangerZoneDeleteOwnsCommunitiesList": {
@@ -18873,7 +18873,7 @@
     "@matureMediaMinorLockedLabel": {
         "description": "Shown on blurred sensitive media when the account belongs to a minor, in place of the reveal button."
     },
-    "matureContentAppLockedBody": "iPhoneとiPadでは18歳以上向けコンテンツがオフになっています。18歳以上向けに指定されたコミュニティやチャンネルをここで見るには、ウェブまたはデスクトップでFluxerを開き、設定の「プライバシー」で「iPhoneとiPadで18歳以上向けコンテンツを許可」をオンにしてください。",
+    "matureContentAppLockedBody": "iPhoneとiPadでは18歳以上向けコンテンツがオフになっています。18歳以上向けに指定されたコミュニティやチャンネルをここで見るには、ウェブまたはデスクトップでHorizontを開き、設定の「プライバシー」で「iPhoneとiPadで18歳以上向けコンテンツを許可」をオンにしてください。",
     "@matureContentAppLockedBody": {
         "description": "Body of the gate shown in place of an 18+ community or channel in the iOS app when the account has not allowed 18+ content on the web. The quoted labels must match the web app's Privacy tab and switch."
     },
@@ -18881,15 +18881,15 @@
     "@matureMessageHiddenPreview": {
         "description": "Shown instead of a message preview in the inbox, mentions, saved messages and the DM list when 18+ content is not available to the account or device."
     },
-    "ageRangeUnderMinimumTitle": "このアカウントではFluxerを利用できません",
+    "ageRangeUnderMinimumTitle": "このアカウントではHorizontを利用できません",
     "@ageRangeUnderMinimumTitle": {
         "description": "Title of the full-screen page shown on iPhone and iPad when the age range shared by the Apple Account is under 13."
     },
-    "ageRangeUnderMinimumBody": "Apple Accountで共有された年齢層は13歳未満です。Fluxerは13歳以上の方のみご利用いただけます。",
+    "ageRangeUnderMinimumBody": "Apple Accountで共有された年齢層は13歳未満です。Horizontは13歳以上の方のみご利用いただけます。",
     "@ageRangeUnderMinimumBody": {
         "description": "Body of the full-screen page shown on iPhone and iPad when the age range shared by the Apple Account is under 13."
     },
-    "sensitiveContentAppLockedHint": "ここで「表示」を選ぶには、ウェブまたはデスクトップでFluxerを開き、設定の「プライバシー」で「iPhoneとiPadで18歳以上向けコンテンツを許可」をオンにしてください。",
+    "sensitiveContentAppLockedHint": "ここで「表示」を選ぶには、ウェブまたはデスクトップでHorizontを開き、設定の「プライバシー」で「iPhoneとiPadで18歳以上向けコンテンツを許可」をオンにしてください。",
     "@sensitiveContentAppLockedHint": {
         "description": "Hint under the sensitive content settings in the iOS app when the account has not allowed 18+ content on the web. The quoted labels must match the web app's labels."
     },
@@ -19016,49 +19016,49 @@
     "storePlutoniumManageHeading": "あなたのサブスクリプション",
     "storePlutoniumAppleEula": "Appleの標準利用規約（EULA）",
     "@storePlutoniumAppleEula": {
-        "description": "Link under the iOS Plutonium buttons to Apple's standard end user licence agreement."
+        "description": "Link under the iOS Premium buttons to Apple's standard end user licence agreement."
     },
-    "storePlutoniumRestoreDone": "Plutoniumのサブスクリプションを復元しました。",
+    "storePlutoniumRestoreDone": "Premiumのサブスクリプションを復元しました。",
     "@storePlutoniumRestoreDone": {
-        "description": "Toast after \"Restore purchases\" on the iOS Plutonium page found and restored a subscription."
+        "description": "Toast after \"Restore purchases\" on the iOS Premium page found and restored a subscription."
     },
-    "storePlutoniumRestoreNothing": "このApple Accountで復元できるPlutoniumのサブスクリプションはありません。",
+    "storePlutoniumRestoreNothing": "このApple Accountで復元できるPremiumのサブスクリプションはありません。",
     "@storePlutoniumRestoreNothing": {
-        "description": "Toast after \"Restore purchases\" on the iOS Plutonium page found nothing to restore."
+        "description": "Toast after \"Restore purchases\" on the iOS Premium page found nothing to restore."
     },
     "storePlutoniumRestoreFailed": "購入を復元できませんでした。しばらくしてからもう一度お試しください。",
     "@storePlutoniumRestoreFailed": {
-        "description": "Toast when \"Restore purchases\" on the iOS Plutonium page failed."
+        "description": "Toast when \"Restore purchases\" on the iOS Premium page failed."
     },
-    "storePlutoniumOwnedByOtherAccount": "このデバイスのApple Accountは、すでに別のFluxerアカウントでPlutoniumの料金を支払っています。",
+    "storePlutoniumOwnedByOtherAccount": "このデバイスのApple Accountは、すでに別のHorizontアカウントでPremiumの料金を支払っています。",
     "@storePlutoniumOwnedByOtherAccount": {
-        "description": "Shown on the iOS Plutonium page when the App Store subscription on this device belongs to another Fluxer account."
+        "description": "Shown on the iOS Premium page when the App Store subscription on this device belongs to another Horizont account."
     },
-    "storePlutoniumClaimFailedTitle": "Plutoniumを追加できませんでした",
+    "storePlutoniumClaimFailedTitle": "Premiumを追加できませんでした",
     "@storePlutoniumClaimFailedTitle": {
-        "description": "Title of the dialog shown when the App Store confirmed a purchase but the server refused to add Plutonium."
+        "description": "Title of the dialog shown when the App Store confirmed a purchase but the server refused to add Premium."
     },
-    "storePlutoniumClaimFailedBody": "App Storeで購入は確認されましたが、このアカウントにPlutoniumを追加できませんでした。「購入を復元」をタップしてもう一度お試しください。それでも解決しない場合はサポートにお問い合わせください。",
+    "storePlutoniumClaimFailedBody": "App Storeで購入は確認されましたが、このアカウントにPremiumを追加できませんでした。「購入を復元」をタップしてもう一度お試しください。それでも解決しない場合はサポートにお問い合わせください。",
     "@storePlutoniumClaimFailedBody": {
-        "description": "Body of the dialog shown when the App Store confirmed a purchase but the server refused to add Plutonium."
+        "description": "Body of the dialog shown when the App Store confirmed a purchase but the server refused to add Premium."
     },
-    "storePlutoniumApprovalPending": "購入は承認待ちです。承認されると、Plutoniumがアカウントに追加されます。",
+    "storePlutoniumApprovalPending": "購入は承認待ちです。承認されると、Premiumがアカウントに追加されます。",
     "@storePlutoniumApprovalPending": {
-        "description": "Status line on the Plutonium page while a purchase waits for approval, for example Ask to Buy."
+        "description": "Status line on the Premium page while a purchase waits for approval, for example Ask to Buy."
     },
-    "storePlutoniumLoadFailed": "Plutoniumのプランを読み込めませんでした。接続を確認して、もう一度お試しください。",
+    "storePlutoniumLoadFailed": "Premiumのプランを読み込めませんでした。接続を確認して、もう一度お試しください。",
     "@storePlutoniumLoadFailed": {
-        "description": "Message on the Plutonium page when the plans failed to load."
+        "description": "Message on the Premium page when the plans failed to load."
     },
     "storePlutoniumRetry": "再試行",
     "@storePlutoniumRetry": {
-        "description": "Button on the Plutonium page that loads the plans again after a failure."
+        "description": "Button on the Premium page that loads the plans again after a failure."
     },
-    "observabilityReportingConsentSubtitle": "Fluxerが予期せず終了しました。クラッシュレポートを送信していただくと、問題をより早く見つけて修正できます。",
+    "observabilityReportingConsentSubtitle": "Horizontが予期せず終了しました。クラッシュレポートを送信していただくと、問題をより早く見つけて修正できます。",
     "@observabilityReportingConsentSubtitle": {
-        "description": "Subtitle on the post-crash crash reporting opt-in sheet. Keep the name Fluxer as is."
+        "description": "Subtitle on the post-crash crash reporting opt-in sheet. Keep the name Horizont as is."
     },
-    "observabilityReportingConsentBody": "レポートには、クラッシュログ、エラー、パフォーマンスデータ、ネットワークリクエストの所要時間、問題が起きるまでに表示した画面とタップが含まれ、このインストール用のランダムなIDに紐づけられます。メッセージの内容が含まれることはなく、送信先はFluxer自身のエラートラッカーだけです。この設定はいつでもオフにできます。",
+    "observabilityReportingConsentBody": "レポートには、クラッシュログ、エラー、パフォーマンスデータ、ネットワークリクエストの所要時間、問題が起きるまでに表示した画面とタップが含まれ、このインストール用のランダムなIDに紐づけられます。メッセージの内容が含まれることはなく、送信先はHorizont自身のエラートラッカーだけです。この設定はいつでもオフにできます。",
     "@observabilityReportingConsentBody": {
         "description": "Body copy on the post-crash crash reporting opt-in sheet explaining what is collected."
     },
@@ -19109,7 +19109,7 @@
     "@userSettingsNavHelp": {
         "description": "User settings navigation item that opens the help center on the official instance."
     },
-    "instanceInsecureConnection": "{domain}は安全な接続（https）を使用していません。Fluxerがhttpで接続するのは、ローカルネットワーク上のインスタンスだけです。",
+    "instanceInsecureConnection": "{domain}は安全な接続（https）を使用していません。Horizontがhttpで接続するのは、ローカルネットワーク上のインスタンスだけです。",
     "@instanceInsecureConnection": {
         "description": "Error when adding an instance whose address uses http on the public internet. domain is the instance address.",
         "placeholders": {
@@ -19418,7 +19418,7 @@
     },
     "notificationChannelDescription": "メッセージとアラート",
     "@notificationChannelDescription": {
-        "description": "Description shown for Fluxer notification channels in Android settings."
+        "description": "Description shown for Horizont notification channels in Android settings."
     },
     "notificationNewMessageFallback": "新しいメッセージ",
     "@notificationNewMessageFallback": {

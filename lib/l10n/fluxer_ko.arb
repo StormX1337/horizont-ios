@@ -1449,7 +1449,7 @@
     "@emojiCategoryFlags": {
         "description": "Flags category."
     },
-    "emojiPlutoniumUpsellText": "Plutonium으로 {communityCount}개의 커뮤니티에서 {emojiCount}개를 잠금 해제하세요.",
+    "emojiPlutoniumUpsellText": "Premium으로 {communityCount}개의 커뮤니티에서 {emojiCount}개를 잠금 해제하세요.",
     "@emojiPlutoniumUpsellText": {
         "description": "Upsell banner text in emoji picker for non-premium users.",
         "placeholders": {
@@ -1463,7 +1463,7 @@
     },
     "emojiPlutoniumUpsellDismiss": "다시 보지 않기",
     "@emojiPlutoniumUpsellDismiss": {
-        "description": "Dismiss link on the Plutonium upsell banner."
+        "description": "Dismiss link on the Premium upsell banner."
     },
     "emojiPlutoniumUpsellCustomEmoji": "{count, plural, =1{맞춤 이모티콘 1개} other{맞춤 이모티콘 {count}개}}",
     "@emojiPlutoniumUpsellCustomEmoji": {
@@ -1581,11 +1581,11 @@
     "@imageFileTooLarge": {
         "description": "Error when a selected image exceeds the maximum file size."
     },
-    "animatedAvatarsRequirePlutonium": "애니메이션 아바타에는 Plutonium이 필요합니다.",
+    "animatedAvatarsRequirePlutonium": "애니메이션 아바타에는 Premium이 필요합니다.",
     "@animatedAvatarsRequirePlutonium": {
         "description": "Toast shown when non-premium user tries uploading animated avatar."
     },
-    "animatedBannersRequirePlutonium": "애니메이션 배너에는 Plutonium이 필요합니다.",
+    "animatedBannersRequirePlutonium": "애니메이션 배너에는 Premium이 필요합니다.",
     "@animatedBannersRequirePlutonium": {
         "description": "Toast shown when non-premium user tries uploading animated banner."
     },
@@ -1675,7 +1675,7 @@
     "@customTagIsTemporary": {
         "description": "Title for the temporary tag warning sheet."
     },
-    "customTagTemporaryBodyWithDate": "사용자 지정 4자리 태그는 Plutonium 구독이 활성 상태인 동안에만 사용할 수 있습니다. 구독이 {date}에 만료되면 3일의 유예 기간 후 태그가 무작위로 할당된 숫자로 되돌아갑니다.",
+    "customTagTemporaryBodyWithDate": "사용자 지정 4자리 태그는 Premium 구독이 활성 상태인 동안에만 사용할 수 있습니다. 구독이 {date}에 만료되면 3일의 유예 기간 후 태그가 무작위로 할당된 숫자로 되돌아갑니다.",
     "@customTagTemporaryBodyWithDate": {
         "description": "Warning body when premium subscription has a known expiry date.",
         "placeholders": {
@@ -1684,7 +1684,7 @@
             }
         }
     },
-    "customTagTemporaryBody": "사용자 지정 4자리 태그는 Plutonium 구독이 활성 상태인 동안에만 사용할 수 있습니다. 구독이 만료되면 3일의 유예 기간 후 태그가 무작위로 할당된 숫자로 되돌아갑니다.",
+    "customTagTemporaryBody": "사용자 지정 4자리 태그는 Premium 구독이 활성 상태인 동안에만 사용할 수 있습니다. 구독이 만료되면 3일의 유예 기간 후 태그가 무작위로 할당된 숫자로 되돌아갑니다.",
     "@customTagTemporaryBody": {
         "description": "Warning body when premium subscription expiry date is unknown."
     },
@@ -1692,11 +1692,11 @@
     "@iUnderstandContinue": {
         "description": "Button to acknowledge a warning and proceed."
     },
-    "premiumWarningPendingDiscriminator": "이 사용자 이름 저장하면 Plutonium 구독이 종료될 때 사용자 지정 4자리 태그가 무작위 숫자로 되돌아갑니다. 구독이 갱신되지 않으면 태그가 변경되기 전에 3일의 유예 기간이 있습니다.",
+    "premiumWarningPendingDiscriminator": "이 사용자 이름 저장하면 Premium 구독이 종료될 때 사용자 지정 4자리 태그가 무작위 숫자로 되돌아갑니다. 구독이 갱신되지 않으면 태그가 변경되기 전에 3일의 유예 기간이 있습니다.",
     "@premiumWarningPendingDiscriminator": {
         "description": "Warning shown when premium user is about to change their discriminator."
     },
-    "premiumWarningActiveDiscriminator": "사용자 지정 4자리 태그(#{discriminator})는 Plutonium 구독이 활성 상태인 동안 활성입니다. 구독이 종료되거나 3일의 유예 기간 후 갱신되지 않으면 태그가 무작위 숫자로 되돌아갑니다.",
+    "premiumWarningActiveDiscriminator": "사용자 지정 4자리 태그(#{discriminator})는 Premium 구독이 활성 상태인 동안 활성입니다. 구독이 종료되거나 3일의 유예 기간 후 갱신되지 않으면 태그가 무작위 숫자로 되돌아갑니다.",
     "@premiumWarningActiveDiscriminator": {
         "description": "Warning shown when premium user already has a custom discriminator.",
         "placeholders": {
@@ -1707,7 +1707,7 @@
     },
     "premiumUpsellCustomizeTag": "사용자 지정 4자리 태그를 사용자 지정하거나 사용자 이름을 변경할 때 유지하세요.",
     "@premiumUpsellCustomizeTag": {
-        "description": "Upsell text encouraging non-premium users to get Plutonium for tag customization."
+        "description": "Upsell text encouraging non-premium users to get Premium for tag customization."
     },
     "fluxerTagUpdated": "사용자 이름 업데이트됨",
     "@fluxerTagUpdated": {
@@ -1741,9 +1741,9 @@
     "@changeFluxerTag": {
         "description": "Button label to open the username change flow."
     },
-    "customizeTagWithPlutoniumTooltip": "Plutonium으로 4자리 태그(#{discriminator})를 원하는 대로 꾸며보세요",
+    "customizeTagWithPlutoniumTooltip": "Premium으로 4자리 태그(#{discriminator})를 원하는 대로 꾸며보세요",
     "@customizeTagWithPlutoniumTooltip": {
-        "description": "Tooltip on the Plutonium upsell button next to the username button.",
+        "description": "Tooltip on the Premium upsell button next to the username button.",
         "placeholders": {
             "discriminator": {
                 "type": "String"
@@ -1754,7 +1754,7 @@
     "@changeUsernameAndTagHint": {
         "description": "Hint text below the username buttons."
     },
-    "customTagSubscriptionWarning": "맞춤 태그(#{discriminator})는 Plutonium 구독에 연결되어 있으며, 만료 시 무작위 태그로 돌아갑니다.",
+    "customTagSubscriptionWarning": "맞춤 태그(#{discriminator})는 Premium 구독에 연결되어 있으며, 만료 시 무작위 태그로 돌아갑니다.",
     "@customTagSubscriptionWarning": {
         "description": "Warning shown when user has a premium discriminator that is not lifetime.",
         "placeholders": {
@@ -1823,38 +1823,38 @@
     "@emojiPickerTitle": {
         "description": "Title for the emoji picker sheet."
     },
-    "plutoniumBadgePrivacyTitle": "Plutonium 배지 개인 정보",
+    "plutoniumBadgePrivacyTitle": "Premium 배지 개인 정보",
     "@plutoniumBadgePrivacyTitle": {
         "description": "Heading for the premium badge privacy settings section."
     },
-    "plutoniumBadgePrivacyDescription": "Plutonium 배지가 다른 사용자에게 표시되는 방식을 제어하세요.",
+    "plutoniumBadgePrivacyDescription": "Premium 배지가 다른 사용자에게 표시되는 방식을 제어하세요.",
     "@plutoniumBadgePrivacyDescription": {
         "description": "Subheading for the premium badge privacy settings section."
     },
-    "hidePlutoniumBadgeLabel": "Plutonium 배지 전체 숨기기",
+    "hidePlutoniumBadgeLabel": "Premium 배지 전체 숨기기",
     "@hidePlutoniumBadgeLabel": {
-        "description": "Label for the toggle to hide the Plutonium badge."
+        "description": "Label for the toggle to hide the Premium badge."
     },
-    "hidePlutoniumBadgeDescription": "Plutonium 배지를 다른 사용자에게 완전히 숨깁니다.",
+    "hidePlutoniumBadgeDescription": "Premium 배지를 다른 사용자에게 완전히 숨깁니다.",
     "@hidePlutoniumBadgeDescription": {
-        "description": "Description for the toggle to hide the Plutonium badge."
+        "description": "Description for the toggle to hide the Premium badge."
     },
-    "hidePlutoniumPurchaseDate": "Plutonium 구매 날짜 숨기기",
+    "hidePlutoniumPurchaseDate": "Premium 구매 날짜 숨기기",
     "@hidePlutoniumPurchaseDate": {
-        "description": "Label for the toggle to hide the Plutonium purchase date."
+        "description": "Label for the toggle to hide the Premium purchase date."
     },
-    "hidePlutoniumPurchaseDateWithDate": "Plutonium 구매 날짜 숨기기({date})",
+    "hidePlutoniumPurchaseDateWithDate": "Premium 구매 날짜 숨기기({date})",
     "@hidePlutoniumPurchaseDateWithDate": {
-        "description": "Label for the toggle to hide the Plutonium purchase date, showing the actual date.",
+        "description": "Label for the toggle to hide the Premium purchase date, showing the actual date.",
         "placeholders": {
             "date": {
                 "type": "String"
             }
         }
     },
-    "hidePurchaseDateDescription": "배지에서 Plutonium을 처음 구매한 날짜를 삭제합니다.",
+    "hidePurchaseDateDescription": "배지에서 Premium을 처음 구매한 날짜를 삭제합니다.",
     "@hidePurchaseDateDescription": {
-        "description": "Description for the toggle to hide the Plutonium purchase date."
+        "description": "Description for the toggle to hide the Premium purchase date."
     },
     "maskVisionaryAsSubscription": "Visionary를 구독으로 표시",
     "@maskVisionaryAsSubscription": {
@@ -1881,21 +1881,21 @@
     "@hideVisionaryIdDescription": {
         "description": "Description for the toggle to hide the Visionary ID badge."
     },
-    "avatarDescriptionNonPremium": "JPEG, PNG, WebP. 최대 10MB. 권장: 512×512px. 애니메이션 아바타(GIF)에는 Plutonium이 필요합니다.",
+    "avatarDescriptionNonPremium": "JPEG, PNG, WebP. 최대 10MB. 권장: 512×512px. 애니메이션 아바타(GIF)에는 Premium이 필요합니다.",
     "@avatarDescriptionNonPremium": {
-        "description": "Avatar helper text for non-premium users, mentioning Plutonium requirement for animated avatars."
+        "description": "Avatar helper text for non-premium users, mentioning Premium requirement for animated avatars."
     },
     "bannerPlutoniumUpsell": "정적 또는 애니메이션 배너 이미지로 프로필을 꾸며 돋보이게 하세요.",
     "@bannerPlutoniumUpsell": {
         "description": "Upsell text shown in place of banner upload for non-premium users."
     },
-    "getPlutonium": "Plutonium 받기",
+    "getPlutonium": "Premium 받기",
     "@getPlutonium": {
-        "description": "Button label for the Plutonium upsell call-to-action."
+        "description": "Button label for the Premium upsell call-to-action."
     },
-    "plutoniumNotAvailableTitle": "Plutonium",
+    "plutoniumNotAvailableTitle": "Premium",
     "@plutoniumNotAvailableTitle": {
-        "description": "Title for the Plutonium not-available-yet bottom sheet."
+        "description": "Title for the Premium not-available-yet bottom sheet."
     },
     "profilePreviewLabel": "미리보기",
     "@profilePreviewLabel": {
@@ -1942,7 +1942,7 @@
     "@communityNicknameLabel": {
         "description": "Label for the community nickname field"
     },
-    "perGuildPremiumUpsellText": "개별 커뮤니티에서 배너, 강조 색상, 소개를 맞춤 설정하려면 Plutonium이(가) 필요합니다. 커뮤니티 닉네임, 아바타, 대명사는 모든 사용자에게 무료로 제공됩니다. 움직이는 아바타에는 Plutonium이(가) 필요합니다.",
+    "perGuildPremiumUpsellText": "개별 커뮤니티에서 배너, 강조 색상, 소개를 맞춤 설정하려면 Premium이(가) 필요합니다. 커뮤니티 닉네임, 아바타, 대명사는 모든 사용자에게 무료로 제공됩니다. 움직이는 아바타에는 Premium이(가) 필요합니다.",
     "@perGuildPremiumUpsellText": {
         "description": "Upsell text for per-guild premium features"
     },
@@ -2708,7 +2708,7 @@
     },
     "userProfilePremiumSubscriberSinceTooltip": "{premiumProductFullName} 구독 시작일: {date}",
     "@userProfilePremiumSubscriberSinceTooltip": {
-        "description": "Badge label with a date in the user profile badges popout. Preserve {premiumProductFullName} and {date}; they are inserted by code. premiumProductFullName is the instance product name followed by its premium product name, for example Fluxer Plutonium. In English, keep \"subscriber since\" lowercase. Other locales should use natural local capitalization.",
+        "description": "Badge label with a date in the user profile badges popout. Preserve {premiumProductFullName} and {date}; they are inserted by code. premiumProductFullName is the instance product name followed by its premium product name, for example Premium. In English, keep \"subscriber since\" lowercase. Other locales should use natural local capitalization.",
         "placeholders": {
             "premiumProductFullName": {
                 "type": "String"
@@ -3541,7 +3541,7 @@
     },
     "systemDmComposerBarrier": "{productName} 직원의 시스템 공지입니다. 여기에 답장할 수 없습니다.",
     "@systemDmComposerBarrier": {
-        "description": "Read-only system DM barrier message. productName is the Fluxer product name.",
+        "description": "Read-only system DM barrier message. productName is the Horizont product name.",
         "placeholders": {
             "productName": {
                 "type": "String"
@@ -4265,7 +4265,7 @@
     },
     "lookAndFeelCollapseDMsLabel": "DM을 폴더로 축소",
     "@lookAndFeelCollapseDMsLabel": {
-        "description": "Toggle label — collapse unread DMs into the Fluxer button folder."
+        "description": "Toggle label — collapse unread DMs into the Horizont button folder."
     },
     "lookAndFeelCollapseDMsDescription": "활성화하면 서버 사이드바의 읽지 않은 DM이 {productName} 버튼 폴더로 축소됩니다. 폴더를 확장하거나 축소하려면 DM 페이지에서 {productName} 버튼을 클릭하세요.",
     "@lookAndFeelCollapseDMsDescription": {
@@ -5089,7 +5089,7 @@
     },
     "characterCounterRemainingPlutoniumUpsell": "{remaining}자 남음. {productName}을(를) 사용하여 최대 {premiumMaxLength}자까지 작성하세요.",
     "@characterCounterRemainingPlutoniumUpsell": {
-        "description": "Character counter tooltip with a Plutonium upsell when nearing the limit.",
+        "description": "Character counter tooltip with a Premium upsell when nearing the limit.",
         "placeholders": {
             "remaining": {
                 "type": "int"
@@ -5400,7 +5400,7 @@
         "placeholders": {
             "productName": {
                 "type": "String",
-                "example": "Fluxer"
+                "example": "Horizont"
             }
         }
     },
@@ -5888,9 +5888,9 @@
     "@userSettingsNavSecurityLogin": {
         "description": "User settings navigation item for security and login settings."
     },
-    "userSettingsNavFluxerPlutonium": "Fluxer Plutonium",
+    "userSettingsNavFluxerPlutonium": "Premium",
     "@userSettingsNavFluxerPlutonium": {
-        "description": "User settings navigation item for Fluxer Plutonium subscription settings."
+        "description": "User settings navigation item for Premium subscription settings."
     },
     "userSettingsNavGiftsAndCodes": "선물",
     "@userSettingsNavGiftsAndCodes": {
@@ -5956,7 +5956,7 @@
     "@userSettingsNavAppLogs": {
         "description": "User settings navigation item for in-app logs."
     },
-    "userSettingsNavFluxerAppPrivacyPolicy": "Fluxer 앱 개인정보처리방침",
+    "userSettingsNavFluxerAppPrivacyPolicy": "Horizont 앱 개인정보처리방침",
     "userSettingsNavDeveloperTools": "개발자 도구",
     "@userSettingsNavDeveloperTools": {
         "description": "User settings navigation item for staff developer tools."
@@ -6139,25 +6139,25 @@
     "@instanceUrlLabel": {
         "description": "Label for the self-hosted instance URL input on the login screen."
     },
-    "instanceUrlPlaceholder": "인스턴스 URL 입력 (예: fluxer.com)",
+    "instanceUrlPlaceholder": "인스턴스 URL 입력 (예: chat.horizontmc.eu)",
     "@instanceUrlPlaceholder": {
         "description": "Placeholder for the self-hosted instance URL input."
     },
-    "instanceUrlHelper": "공식 인스턴스에는 fluxer.com을 사용하거나 자체 호스팅 인스턴스의 정확한 URL을 사용하세요.",
+    "instanceUrlHelper": "공식 인스턴스에는 chat.horizontmc.eu을 사용하거나 자체 호스팅 인스턴스의 정확한 URL을 사용하세요.",
     "@instanceUrlHelper": {
         "description": "Helper text explaining official vs self-hosted instance URLs."
     },
-    "resetToDefaultInstance": "Fluxer로 재설정",
+    "resetToDefaultInstance": "Horizont로 재설정",
     "@resetToDefaultInstance": {
-        "description": "Tooltip for the button that resets the instance URL to the official Fluxer instance."
+        "description": "Tooltip for the button that resets the instance URL to the official Horizont instance."
     },
     "instanceConnect": "연결",
     "@instanceConnect": {
-        "description": "Button label to connect to a custom Fluxer instance."
+        "description": "Button label to connect to a custom Horizont instance."
     },
     "instanceConnecting": "연결 중…",
     "@instanceConnecting": {
-        "description": "Status text while discovering a custom Fluxer instance."
+        "description": "Status text while discovering a custom Horizont instance."
     },
     "instanceConnectFailed": "인스턴스에 연결하지 못했습니다",
     "@instanceConnectFailed": {
@@ -6182,7 +6182,7 @@
     },
     "changeInstance": "변경",
     "@changeInstance": {
-        "description": "Link to change the connected Fluxer instance."
+        "description": "Link to change the connected Horizont instance."
     },
     "instanceConnectionRequired": "로그인하려면 인스턴스에 연결하세요",
     "@instanceConnectionRequired": {
@@ -8536,9 +8536,9 @@
     },
     "notificationsPushRelaySectionTitle": "푸시 알림 릴레이",
     "@notificationsPushRelaySectionTitle": {
-        "description": "Notification settings section title for the Fluxer push relay."
+        "description": "Notification settings section title for the Horizont push relay."
     },
-    "notificationsPushRelaySectionDescription": "{pushProvider}은(는) 자사 서비스를 통해서만 푸시 알림을 전달하므로 이 기기의 푸시는 Fluxer 릴레이를 거칩니다.",
+    "notificationsPushRelaySectionDescription": "{pushProvider}은(는) 자사 서비스를 통해서만 푸시 알림을 전달하므로 이 기기의 푸시는 Horizont 릴레이를 거칩니다.",
     "@notificationsPushRelaySectionDescription": {
         "description": "Notification settings section description explaining why the push relay exists.",
         "placeholders": {
@@ -8547,9 +8547,9 @@
             }
         }
     },
-    "notificationsPushRelayConsentLabel": "Fluxer 푸시 릴레이 사용",
+    "notificationsPushRelayConsentLabel": "Horizont 푸시 릴레이 사용",
     "@notificationsPushRelayConsentLabel": {
-        "description": "Toggle label for agreeing to the Fluxer push relay on this device."
+        "description": "Toggle label for agreeing to the Horizont push relay on this device."
     },
     "notificationsPushRelayConsentDescription": "이 설정을 끄면 이 기기의 푸시 등록이 삭제되어 푸시 알림을 더 이상 받지 않습니다.",
     "@notificationsPushRelayConsentDescription": {
@@ -8557,9 +8557,9 @@
     },
     "pushRelayConsentTitle": "푸시 알림 릴레이",
     "@pushRelayConsentTitle": {
-        "description": "Title of the one-time Fluxer push relay consent sheet."
+        "description": "Title of the one-time Horizont push relay consent sheet."
     },
-    "pushRelayConsentDescription": "{pushProvider}은(는) 자사 서비스를 통해서만 푸시 알림을 전달하므로 이 기기의 푸시는 Fluxer 릴레이를 거칩니다.",
+    "pushRelayConsentDescription": "{pushProvider}은(는) 자사 서비스를 통해서만 푸시 알림을 전달하므로 이 기기의 푸시는 Horizont 릴레이를 거칩니다.",
     "@pushRelayConsentDescription": {
         "description": "Subtitle of the push relay consent sheet explaining why the relay exists.",
         "placeholders": {
@@ -9747,7 +9747,7 @@
         "placeholders": {
             "productName": {
                 "type": "String",
-                "example": "Fluxer"
+                "example": "Horizont"
             }
         }
     },
@@ -10220,7 +10220,7 @@
         "placeholders": {
             "productName": {
                 "type": "String",
-                "example": "Fluxer"
+                "example": "Horizont"
             }
         }
     },
@@ -11555,7 +11555,7 @@
         "placeholders": {
             "productName": {
                 "type": "String",
-                "example": "Plutonium"
+                "example": "Premium"
             }
         }
     },
@@ -11568,7 +11568,7 @@
             },
             "productName": {
                 "type": "String",
-                "example": "Plutonium"
+                "example": "Premium"
             }
         }
     },
@@ -11581,7 +11581,7 @@
             },
             "productName": {
                 "type": "String",
-                "example": "Plutonium"
+                "example": "Premium"
             }
         }
     },
@@ -11594,7 +11594,7 @@
             },
             "productName": {
                 "type": "String",
-                "example": "Plutonium"
+                "example": "Premium"
             }
         }
     },
@@ -11607,7 +11607,7 @@
             },
             "productName": {
                 "type": "String",
-                "example": "Plutonium"
+                "example": "Premium"
             }
         }
     },
@@ -11654,7 +11654,7 @@
         "placeholders": {
             "productName": {
                 "type": "String",
-                "example": "Plutonium"
+                "example": "Premium"
             }
         }
     },
@@ -11704,11 +11704,11 @@
     },
     "giftVisionaryCannotRedeemTitle": "이 선물은 사용할 수 없어요",
     "@giftVisionaryCannotRedeemTitle": {
-        "description": "Error modal title when a Visionary user cannot redeem Plutonium."
+        "description": "Error modal title when a Visionary user cannot redeem Premium."
     },
-    "giftVisionaryCannotRedeemMessage": "Visionary 계정은 Plutonium 선물을 사용할 수 없습니다. 대신 친구에게 공유할 링크를 복사하세요.",
+    "giftVisionaryCannotRedeemMessage": "Visionary 계정은 Premium 선물을 사용할 수 없습니다. 대신 친구에게 공유할 링크를 복사하세요.",
     "@giftVisionaryCannotRedeemMessage": {
-        "description": "Error modal body when a Visionary user cannot redeem Plutonium."
+        "description": "Error modal body when a Visionary user cannot redeem Premium."
     },
     "giftCopyLink": "선물 링크 복사",
     "@giftCopyLink": {
@@ -12403,7 +12403,7 @@
     },
     "accessibilityReducedMotionOverrideLabel": "동작 줄이기",
     "@accessibilityReducedMotionOverrideLabel": {
-        "description": "Toggle label for reducing motion in Fluxer."
+        "description": "Toggle label for reducing motion in Horizont."
     },
     "accessibilityReducedMotionOverrideSyncedDescription": "애니메이션 및 전환 효과를 사용 중지합니다. 현재 시스템 설정에 따라 제어됩니다.",
     "@accessibilityReducedMotionOverrideSyncedDescription": {
@@ -13602,7 +13602,7 @@
     },
     "addGuildImportTemplateInvalid": "커뮤니티 템플릿 데이터가 유효하지 않거나 잘못되었습니다.",
     "@addGuildImportTemplateInvalid": {
-        "description": "API error when Fluxer rejects the imported community template payload."
+        "description": "API error when Horizont rejects the imported community template payload."
     },
     "memberListPermissionDeniedTitle": "멤버를 볼 수 없습니다",
     "@memberListPermissionDeniedTitle": {
@@ -13990,17 +13990,17 @@
         "description": "Empty state shown when user settings search has no matches."
     },
     "giftSettingsClaimAccountTitle": "계정 등록하기",
-    "giftSettingsClaimAccountDescription": "Plutonium 선물 코드를 사용하거나 관리하려면 계정을 등록하세요.",
+    "giftSettingsClaimAccountDescription": "Premium 선물 코드를 사용하거나 관리하려면 계정을 등록하세요.",
     "giftSettingsRedeemTitle": "선물 사용하기",
-    "giftSettingsRedeemDescription": "계정에 Plutonium을 등록하려면 선물 코드를 입력하세요.",
+    "giftSettingsRedeemDescription": "계정에 Premium을 등록하려면 선물 코드를 입력하세요.",
     "giftSettingsRedeemPlaceholder": "선물 코드 입력…",
     "giftSettingsRedeemButton": "사용하기",
-    "giftSettingsRedeemSuccess": "선물이 성공적으로 사용되었습니다. Plutonium을 즐겨보세요.",
+    "giftSettingsRedeemSuccess": "선물이 성공적으로 사용되었습니다. Premium을 즐겨보세요.",
     "giftSettingsPurchasedTitle": "구매한 선물",
-    "giftSettingsPurchasedDescription": "구매한 Plutonium 선물 코드의 관리. 특별한 사람에게 선물 URL을 공유하거나 직접 사용하세요!",
+    "giftSettingsPurchasedDescription": "구매한 Premium 선물 코드의 관리. 특별한 사람에게 선물 URL을 공유하거나 직접 사용하세요!",
     "giftSettingsEmptyTitle": "아직 선물이 없어요",
-    "giftSettingsEmptyDescription": "Plutonium 탭에서 Plutonium 선물을 구매하여 친구들과 공유하세요.",
-    "giftSettingsGoToPlutonium": "Plutonium으로 이동",
+    "giftSettingsEmptyDescription": "Premium 탭에서 Premium 선물을 구매하여 친구들과 공유하세요.",
+    "giftSettingsGoToPlutonium": "Premium으로 이동",
     "giftSettingsLoadFailedTitle": "선물함을 불러오지 못했습니다",
     "giftSettingsLoadFailedDescription": "나중에 다시 시도해 주세요.",
     "giftSettingsTryAgain": "다시 시도",
@@ -14037,8 +14037,8 @@
     "premiumMonthly": "월간",
     "premiumYearly": "연간",
     "premiumBuyGift": "선물 구매",
-    "premiumScrollPrompt": "Plutonium의 모든 혜택을 보려면 아래로 스크롤하세요.",
-    "premiumFreeVsPlutonium": "무료 vs Plutonium",
+    "premiumScrollPrompt": "Premium의 모든 혜택을 보려면 아래로 스크롤하세요.",
+    "premiumFreeVsPlutonium": "무료 vs Premium",
     "premiumFreeColumn": "무료",
     "premiumGiftBannerOne": "새 선물 코드가 기다리고 있어요!",
     "premiumGiftBannerMany": "새 선물 코드가 {count}개 있습니다!",
@@ -14091,16 +14091,16 @@
             }
         }
     },
-    "premiumGiftGraceEnded": "선물 받은 시간이 종료되었습니다. Plutonium을(를) 계속 사용하려면 구독하세요.",
+    "premiumGiftGraceEnded": "선물 받은 시간이 종료되었습니다. Premium을(를) 계속 사용하려면 구독하세요.",
     "@premiumGiftGraceEnded": {
-        "description": "Plutonium settings summary line shown during the grace period after gifted Plutonium time runs out."
+        "description": "Premium settings summary line shown during the grace period after gifted Premium time runs out."
     },
     "premiumGiftTimeAddedAfterSubscription": "지금 결제됩니다. 선물 받은 기간은 유료 기간 이후에 추가되므로 남은 기간이 사라지지 않습니다.",
     "@premiumGiftTimeAddedAfterSubscription": {
-        "description": "Note next to the subscription plans when the user still has gifted Plutonium time left."
+        "description": "Note next to the subscription plans when the user still has gifted Premium time left."
     },
     "premiumComparisonFeatureColumn": "기능",
-    "premiumDisclaimerRefund": "결제 후 3일 이내, 30일마다 한 번씩 직접 환불할 수 있습니다. 구독을 환불하면 구독이 취소됩니다. EU/EEA 구매자는 콘텐츠에 즉시 액세스하기 위해 결제 시 14일 철회 권리를 포기합니다. 차지백 대신 앱 내 환불 버튼을 사용하세요. 차지백은 계정을 영구적으로 제한할 수 있습니다. Stripe가 결제를 안전하게 처리하며, Fluxer는 고객님의 전체 카드 번호를 볼 수 없습니다.",
+    "premiumDisclaimerRefund": "결제 후 3일 이내, 30일마다 한 번씩 직접 환불할 수 있습니다. 구독을 환불하면 구독이 취소됩니다. EU/EEA 구매자는 콘텐츠에 즉시 액세스하기 위해 결제 시 14일 철회 권리를 포기합니다. 차지백 대신 앱 내 환불 버튼을 사용하세요. 차지백은 계정을 영구적으로 제한할 수 있습니다. Stripe가 결제를 안전하게 처리하며, Horizont는 고객님의 전체 카드 번호를 볼 수 없습니다.",
     "premiumTermsOfService": "이용약관",
     "premiumPrivacyPolicy": "개인정보처리방침",
     "premiumCheckoutStartFailedTitle": "결제를 시작할 수 없습니다",
@@ -14108,11 +14108,11 @@
     "premiumPlanUnavailable": "이용할 수 없는 플랜입니다. 고객지원팀에 문의하세요.",
     "premiumPlanUnavailableSelfHosted": "이용할 수 없는 플랜입니다. 이 인스턴스의 관리자에게 문의하세요.",
     "@premiumPlanUnavailableSelfHosted": {
-        "description": "Error shown on a self-hosted instance when the selected Plutonium plan is not available. Names no support mailbox."
+        "description": "Error shown on a self-hosted instance when the selected Premium plan is not available. Names no support mailbox."
     },
     "premiumDistributionPriceNote": "이 버전의 앱은 각 결제 금액의 {percent}가 배포 비용으로 쓰이기 때문에 가격이 조금 더 높습니다.",
     "@premiumDistributionPriceNote": {
-        "description": "Note under the Plutonium plan prices in app builds whose prices include an extra charge for the place the app was installed from. percent is a formatted percentage such as 5%.",
+        "description": "Note under the Premium plan prices in app builds whose prices include an extra charge for the place the app was installed from. percent is a formatted percentage such as 5%.",
         "placeholders": {
             "percent": {
                 "type": "String"
@@ -14120,7 +14120,7 @@
         }
     },
     "premiumCompletePaymentTitle": "결제 완료하기",
-    "premiumCompletePaymentBody": "결제를 완료하기 위해 Stripe로 이동합니다. 완료 후 Fluxer로 돌아오세요.",
+    "premiumCompletePaymentBody": "결제를 완료하기 위해 Stripe로 이동합니다. 완료 후 Horizont로 돌아오세요.",
     "premiumChoosePaymentMethodTitle": "결제 수단 선택",
     "premiumPixPaymentPromptDescription": "자동 Pix 결제로 브라질 은행에서 직접 정기 결제를 승인하세요. 또는 카드 사용을 선택하여 Stripe의 다음 화면에서 신용카드를 입력하세요.",
     "premiumUsePix": "Pix 사용",
@@ -14132,7 +14132,7 @@
     "premiumAlreadyVisionaryTitle": "이미 Visionary이시네요",
     "premiumAlreadyVisionaryBody": "Visionary에는 이미 영구 이용 권한이 포함되어 있어 반복 구독이 필요하지 않습니다. 다른 사람에게 줄 선물은 계속 구매할 수 있습니다.",
     "premiumExistingSubscriptionTitle": "이미 구독 중입니다",
-    "premiumExistingSubscriptionBody": "이 계정에 기존 Fluxer Plutonium 구독이 있습니다. 결제 정보 업데이트 또는 갱신 상태 확인은 보안 결제 포털에서 관리하세요. 방금 결제하셨다면 1분 정도 기다렸다가 이 페이지를 다시 열어주세요.",
+    "premiumExistingSubscriptionBody": "이 계정에 기존 Premium 구독이 있습니다. 결제 정보 업데이트 또는 갱신 상태 확인은 보안 결제 포털에서 관리하세요. 방금 결제하셨다면 1분 정도 기다렸다가 이 페이지를 다시 열어주세요.",
     "premiumPurchasesDisabledTitle": "구매 불가",
     "premiumPurchasesDisabledBody": "이 계정에서는 구매가 비활성화되어 있습니다. 문제가 잘못된 것으로 보이면 {supportEmail}으로 문의하세요.",
     "@premiumPurchasesDisabledBody": {
@@ -14147,8 +14147,8 @@
     "@premiumPurchasesDisabledBodySelfHosted": {
         "description": "Shown on a self-hosted instance when purchases are disabled for the account. Names no email address."
     },
-    "premiumClaimAccountToPurchase": "Fluxer Plutonium을 구매하려면 계정을 등록하세요.",
-    "premiumVerifyEmailToPurchase": "Fluxer Plutonium을 구매하려면 먼저 이메일을 인증해야 합니다.",
+    "premiumClaimAccountToPurchase": "Premium을 구매하려면 계정을 등록하세요.",
+    "premiumVerifyEmailToPurchase": "Premium을 구매하려면 먼저 이메일을 인증해야 합니다.",
     "premiumPerkCommunities": "커뮤니티",
     "premiumPerkMessageCharacterLimit": "메시지 글자 수 제한",
     "premiumPerkFileUploadSize": "파일 업로드 크기",
@@ -14187,8 +14187,8 @@
     "storePlutoniumHighlightsMore": "그 외 더 많은 혜택",
     "storePlutoniumRenewsThroughPlay": "취소할 때까지 Google Play를 통해 자동 갱신됩니다.",
     "storePlutoniumRenewsThroughAppStore": "취소할 때까지 App Store를 통해 자동 갱신됩니다.",
-    "storePlutoniumAlreadySubscribed": "이미 Fluxer Plutonium을 구독 중입니다.",
-    "storePlutoniumWaiting": "구매가 완료되었습니다. Plutonium이 활성화되면 여기에 표시됩니다.",
+    "storePlutoniumAlreadySubscribed": "이미 Premium을 구독 중입니다.",
+    "storePlutoniumWaiting": "구매가 완료되었습니다. Premium이 활성화되면 여기에 표시됩니다.",
     "storePlutoniumVisionaryStatus": "Visionary에는 영구 액세스가 포함되어 있으므로 정기 구독은 필요하지 않습니다.",
     "userSettingsNavShortcuts": "단축키",
     "@userSettingsNavShortcuts": {
@@ -15282,7 +15282,7 @@
     "@homeQuickActionDms": {
         "description": "Home screen quick action that opens Direct Messages."
     },
-    "assistantNeedsLogin": "Fluxer를 열고 먼저 로그인하세요.",
+    "assistantNeedsLogin": "Horizont를 열고 먼저 로그인하세요.",
     "@assistantNeedsLogin": {
         "description": "Siri/Shortcuts result when the user is logged out."
     },
@@ -15290,7 +15290,7 @@
     "@assistantNotInVoice": {
         "description": "Siri/Shortcuts result when mute or leave runs with no live call."
     },
-    "assistantNotFound": "Fluxer에서 찾을 수 없습니다.",
+    "assistantNotFound": "Horizont에서 찾을 수 없습니다.",
     "@assistantNotFound": {
         "description": "Siri/Shortcuts result when a friend, channel, or community cannot be resolved."
     },
@@ -15298,7 +15298,7 @@
     "@assistantDmsDisabled": {
         "description": "Siri/Shortcuts result when DM actions are blocked by instance config."
     },
-    "assistantFailed": "Fluxer가 작업을 완료할 수 없습니다.",
+    "assistantFailed": "Horizont가 작업을 완료할 수 없습니다.",
     "@assistantFailed": {
         "description": "Siri/Shortcuts fallback when an assistant command fails."
     },
@@ -15315,7 +15315,7 @@
             }
         }
     },
-    "assistantOkOpened": "Fluxer를 엽니다.",
+    "assistantOkOpened": "Horizont를 엽니다.",
     "applicationsTitle": "앱",
     "@applicationsTitle": {
         "description": "Title for the developer Applications settings tab."
@@ -16176,7 +16176,7 @@
     },
     "notificationsPushDeliveryRelayOff": "꺼짐",
     "@notificationsPushDeliveryRelayOff": {
-        "description": "Fluxer relay is required but not enabled for this device."
+        "description": "Horizont relay is required but not enabled for this device."
     },
     "appIconAndroidChangeConfirm": "아이콘 변경",
     "@appIconAndroidChangeConfirm": {
@@ -17643,7 +17643,7 @@
     },
     "storePlutoniumRestorePurchases": "구매 복원",
     "@storePlutoniumRestorePurchases": {
-        "description": "Button on the iOS Plutonium store page that restores App Store subscriptions bought with the same Apple ID."
+        "description": "Button on the iOS Premium store page that restores App Store subscriptions bought with the same Apple ID."
     },
     "notificationsPushDeliveryProviderLabel": "푸시 제공자",
     "@notificationsPushDeliveryProviderLabel": {
@@ -17669,17 +17669,17 @@
     "@notificationsPushDeliveryGatewayLabel": {
         "description": "Label for the UnifiedPush gateway host on notification settings."
     },
-    "notificationsPushDeliveryRelayLabel": "Fluxer 푸시 릴레이",
+    "notificationsPushDeliveryRelayLabel": "Horizont 푸시 릴레이",
     "@notificationsPushDeliveryRelayLabel": {
-        "description": "Label for Fluxer Push relay status on notification settings."
+        "description": "Label for Horizont Push relay status on notification settings."
     },
     "notificationsPushDeliveryRelayInUse": "사용 중",
     "@notificationsPushDeliveryRelayInUse": {
-        "description": "Fluxer relay is active for this device."
+        "description": "Horizont relay is active for this device."
     },
     "notificationsPushDeliveryRelayNotUsed": "사용 안 함",
     "@notificationsPushDeliveryRelayNotUsed": {
-        "description": "This push provider does not use the Fluxer relay."
+        "description": "This push provider does not use the Horizont relay."
     },
     "appIconSectionDescriptionAndroid": "홈 화면에 표시할 아이콘을 선택하세요. 아이콘을 변경하면 앱이 다시 시작됩니다.",
     "@appIconSectionDescriptionAndroid": {
@@ -17689,7 +17689,7 @@
     "@appIconAndroidChangeTitle": {
         "description": "Title for the confirmation sheet before changing the app icon on Android."
     },
-    "appIconAndroidChangeDescription": "새 홈 화면 아이콘을 적용하기 위해 Fluxer가 다시 시작됩니다.",
+    "appIconAndroidChangeDescription": "새 홈 화면 아이콘을 적용하기 위해 Horizont가 다시 시작됩니다.",
     "@appIconAndroidChangeDescription": {
         "description": "Body for the confirmation sheet before changing the app icon on Android."
     },
@@ -17717,13 +17717,13 @@
     "@appIconOptionGreyscaleBrutalist": {
         "description": "App icon option for the greyscale brutalist alternate icon."
     },
-    "advancedCrashReportingSectionDescription": "충돌 및 성능 데이터를 공유하여 Fluxer가 이 앱의 버그를 고칠 수 있도록 도와주세요. 기본적으로 꺼져 있습니다.",
+    "advancedCrashReportingSectionDescription": "충돌 및 성능 데이터를 공유하여 Horizont가 이 앱의 버그를 고칠 수 있도록 도와주세요. 기본적으로 꺼져 있습니다.",
     "@advancedCrashReportingSectionDescription": {
-        "description": "Advanced settings section description for opt-in crash and performance reporting, which is off until the user turns it on. Keep the name Fluxer as is. Fluxer is the company that runs the error tracker."
+        "description": "Advanced settings section description for opt-in crash and performance reporting, which is off until the user turns it on. Keep the name Horizont as is. Horizont is the company that runs the error tracker."
     },
-    "advancedCrashReportingDescription": "다른 인스턴스에 로그인되어 있더라도 보고서는 Fluxer의 오류 추적 시스템으로 전송됩니다. 보고서는 이 설치의 임의 ID에 연결되며, 계정 ID, 인스턴스 이름, 메시지 내용은 포함되지 않습니다.",
+    "advancedCrashReportingDescription": "다른 인스턴스에 로그인되어 있더라도 보고서는 Horizont의 오류 추적 시스템으로 전송됩니다. 보고서는 이 설치의 임의 ID에 연결되며, 계정 ID, 인스턴스 이름, 메시지 내용은 포함되지 않습니다.",
     "@advancedCrashReportingDescription": {
-        "description": "Toggle description for crash and performance reporting. Reports always go to the error tracker run by Fluxer, the company, never to the instance the user is signed in to, and leave out instance names, IDs and message content. Keep the name Fluxer as is."
+        "description": "Toggle description for crash and performance reporting. Reports always go to the error tracker run by Horizont, the company, never to the instance the user is signed in to, and leave out instance names, IDs and message content. Keep the name Horizont as is."
     },
     "observabilityReportingConsentTitle": "충돌 문제 해결에 도움 주기",
     "@observabilityReportingConsentTitle": {
@@ -17745,13 +17745,13 @@
     },
     "userSettingsGiveFeedback": "피드백 보내기",
     "@userSettingsGiveFeedback": {
-        "description": "User settings navigation action to open the Fluxer feedback site."
+        "description": "User settings navigation action to open the Horizont feedback site."
     },
     "instanceInvalidDiscoveryResponse": "이 인스턴스의 구성을 읽을 수 없습니다. 주소를 확인하고 다시 시도해 주세요.",
     "@instanceInvalidDiscoveryResponse": {
         "description": "Error when the instance discovery document cannot be parsed."
     },
-    "instanceOutdatedForClient": "이 인스턴스는 이 앱을 지원하기에는 버전이 오래되었습니다. {domain} 운영자에게 Fluxer 업데이트를 요청하세요.",
+    "instanceOutdatedForClient": "이 인스턴스는 이 앱을 지원하기에는 버전이 오래되었습니다. {domain} 운영자에게 Horizont 업데이트를 요청하세요.",
     "@instanceOutdatedForClient": {
         "description": "Error when the instance api_code_version is below what this client requires.",
         "placeholders": {
@@ -17760,7 +17760,7 @@
             }
         }
     },
-    "instanceRequiresNewerClient": "{domain}은(는) 이 앱보다 최신 버전의 Fluxer를 실행 중입니다. 앱을 업데이트한 후 다시 시도해 주세요.",
+    "instanceRequiresNewerClient": "{domain}은(는) 이 앱보다 최신 버전의 Horizont를 실행 중입니다. 앱을 업데이트한 후 다시 시도해 주세요.",
     "@instanceRequiresNewerClient": {
         "description": "Error when the instance speaks a protocol generation this client does not support.",
         "placeholders": {
@@ -18421,7 +18421,7 @@
     "@animatedImageUseStatic": {
         "description": "Body of the dialog shown when an animated image can't be used on this account."
     },
-    "gatewayOfflineToast": "오프라인 상태입니다. 다시 온라인이 되면 Fluxer가 다시 연결됩니다.",
+    "gatewayOfflineToast": "오프라인 상태입니다. 다시 온라인이 되면 Horizont가 다시 연결됩니다.",
     "@gatewayOfflineToast": {
         "description": "Banner shown instead of the reconnecting message when the device has no network connection. The app keeps showing cached content and reconnects on its own."
     },
@@ -18643,9 +18643,9 @@
     "@stickerPickerNoResultsBody": {
         "description": "Body shown in the sticker picker when the search matches nothing."
     },
-    "stickerPlutoniumUpsellText": "Plutonium으로 {communityCount}의 {stickerCount}를 사용해 보세요.",
+    "stickerPlutoniumUpsellText": "Premium으로 {communityCount}의 {stickerCount}를 사용해 보세요.",
     "@stickerPlutoniumUpsellText": {
-        "description": "Upsell banner text in the sticker picker for users without Plutonium. {stickerCount} is a sticker count label and {communityCount} is a community count label.",
+        "description": "Upsell banner text in the sticker picker for users without Premium. {stickerCount} is a sticker count label and {communityCount} is a community count label.",
         "placeholders": {
             "stickerCount": {
                 "type": "String"
@@ -18745,9 +18745,9 @@
     "@operatorPassHideCount": {
         "description": "Switch to hide Operator Pass count on the badge."
     },
-    "plutoniumNotSoldHere": "이 버전의 앱에서는 Plutonium을 구매할 수 없습니다.",
+    "plutoniumNotSoldHere": "이 버전의 앱에서는 Premium을 구매할 수 없습니다.",
     "@plutoniumNotSoldHere": {
-        "description": "Body of the sheet shown when someone taps a Plutonium upsell in a build that does not sell Plutonium, and the message on the Plutonium page when purchases are off in this build."
+        "description": "Body of the sheet shown when someone taps a Premium upsell in a build that does not sell Premium, and the message on the Premium page when purchases are off in this build."
     },
     "sudoEmailCodeSend": "코드 이메일로 보내기",
     "@sudoEmailCodeSend": {
@@ -18845,13 +18845,13 @@
     "@dangerZoneDeleteNowConfirmBody": {
         "description": "Body of the confirmation sheet after tapping \"Delete now\"."
     },
-    "dangerZoneDeleteAppStoreBilling": "회원님의 Plutonium 구독은 Apple에서 청구합니다. 계정을 삭제해도 구독은 취소되지 않으므로 먼저 App Store에서 구독을 취소하세요.",
+    "dangerZoneDeleteAppStoreBilling": "회원님의 Premium 구독은 Apple에서 청구합니다. 계정을 삭제해도 구독은 취소되지 않으므로 먼저 App Store에서 구독을 취소하세요.",
     "@dangerZoneDeleteAppStoreBilling": {
-        "description": "Notice in the delete account sheet when the Plutonium subscription was bought in the App Store."
+        "description": "Notice in the delete account sheet when the Premium subscription was bought in the App Store."
     },
-    "dangerZoneDeleteGooglePlayBilling": "회원님의 Plutonium 구독은 Google Play에서 청구합니다. 계정을 삭제해도 구독은 취소되지 않으므로 먼저 Google Play에서 구독을 취소하세요.",
+    "dangerZoneDeleteGooglePlayBilling": "회원님의 Premium 구독은 Google Play에서 청구합니다. 계정을 삭제해도 구독은 취소되지 않으므로 먼저 Google Play에서 구독을 취소하세요.",
     "@dangerZoneDeleteGooglePlayBilling": {
-        "description": "Notice in the delete account sheet when the Plutonium subscription was bought in Google Play."
+        "description": "Notice in the delete account sheet when the Premium subscription was bought in Google Play."
     },
     "dangerZoneDeleteOwnsCommunitiesList": "회원님이 소유한 커뮤니티입니다. 계정을 삭제하기 전에 각 커뮤니티를 삭제하거나 다른 멤버에게 넘겨주세요.",
     "@dangerZoneDeleteOwnsCommunitiesList": {
@@ -18873,7 +18873,7 @@
     "@matureMediaMinorLockedLabel": {
         "description": "Shown on blurred sensitive media when the account belongs to a minor, in place of the reveal button."
     },
-    "matureContentAppLockedBody": "iPhone 및 iPad에서는 18+ 콘텐츠가 꺼져 있습니다. 여기에서 18+로 표시된 커뮤니티와 채널을 보려면 웹이나 데스크톱에서 Fluxer를 열고 설정의 \"개인정보 보호\"로 이동한 다음 \"iPhone 및 iPad에서 18+ 콘텐츠 허용\"을(를) 켜세요.",
+    "matureContentAppLockedBody": "iPhone 및 iPad에서는 18+ 콘텐츠가 꺼져 있습니다. 여기에서 18+로 표시된 커뮤니티와 채널을 보려면 웹이나 데스크톱에서 Horizont를 열고 설정의 \"개인정보 보호\"로 이동한 다음 \"iPhone 및 iPad에서 18+ 콘텐츠 허용\"을(를) 켜세요.",
     "@matureContentAppLockedBody": {
         "description": "Body of the gate shown in place of an 18+ community or channel in the iOS app when the account has not allowed 18+ content on the web. The quoted labels must match the web app's Privacy tab and switch."
     },
@@ -18881,15 +18881,15 @@
     "@matureMessageHiddenPreview": {
         "description": "Shown instead of a message preview in the inbox, mentions, saved messages and the DM list when 18+ content is not available to the account or device."
     },
-    "ageRangeUnderMinimumTitle": "이 계정에서는 Fluxer를 이용할 수 없습니다",
+    "ageRangeUnderMinimumTitle": "이 계정에서는 Horizont를 이용할 수 없습니다",
     "@ageRangeUnderMinimumTitle": {
         "description": "Title of the full-screen page shown on iPhone and iPad when the age range shared by the Apple Account is under 13."
     },
-    "ageRangeUnderMinimumBody": "회원님의 Apple Account에서 공유한 연령대가 13세 미만입니다. Fluxer는 13세 이상만 이용할 수 있습니다.",
+    "ageRangeUnderMinimumBody": "회원님의 Apple Account에서 공유한 연령대가 13세 미만입니다. Horizont는 13세 이상만 이용할 수 있습니다.",
     "@ageRangeUnderMinimumBody": {
         "description": "Body of the full-screen page shown on iPhone and iPad when the age range shared by the Apple Account is under 13."
     },
-    "sensitiveContentAppLockedHint": "여기에서 \"표시\"를 선택하려면 웹이나 데스크톱에서 Fluxer를 열고 설정의 \"개인정보 보호\"로 이동한 다음 \"iPhone 및 iPad에서 18+ 콘텐츠 허용\"을(를) 켜세요.",
+    "sensitiveContentAppLockedHint": "여기에서 \"표시\"를 선택하려면 웹이나 데스크톱에서 Horizont를 열고 설정의 \"개인정보 보호\"로 이동한 다음 \"iPhone 및 iPad에서 18+ 콘텐츠 허용\"을(를) 켜세요.",
     "@sensitiveContentAppLockedHint": {
         "description": "Hint under the sensitive content settings in the iOS app when the account has not allowed 18+ content on the web. The quoted labels must match the web app's labels."
     },
@@ -19016,49 +19016,49 @@
     "storePlutoniumManageHeading": "내 구독",
     "storePlutoniumAppleEula": "Apple 표준 이용 약관(EULA)",
     "@storePlutoniumAppleEula": {
-        "description": "Link under the iOS Plutonium buttons to Apple's standard end user licence agreement."
+        "description": "Link under the iOS Premium buttons to Apple's standard end user licence agreement."
     },
-    "storePlutoniumRestoreDone": "Plutonium 구독이 복원되었습니다.",
+    "storePlutoniumRestoreDone": "Premium 구독이 복원되었습니다.",
     "@storePlutoniumRestoreDone": {
-        "description": "Toast after \"Restore purchases\" on the iOS Plutonium page found and restored a subscription."
+        "description": "Toast after \"Restore purchases\" on the iOS Premium page found and restored a subscription."
     },
-    "storePlutoniumRestoreNothing": "이 Apple Account에는 복원할 Plutonium 구독이 없습니다.",
+    "storePlutoniumRestoreNothing": "이 Apple Account에는 복원할 Premium 구독이 없습니다.",
     "@storePlutoniumRestoreNothing": {
-        "description": "Toast after \"Restore purchases\" on the iOS Plutonium page found nothing to restore."
+        "description": "Toast after \"Restore purchases\" on the iOS Premium page found nothing to restore."
     },
     "storePlutoniumRestoreFailed": "구매를 복원하지 못했습니다. 잠시 후 다시 시도해 주세요.",
     "@storePlutoniumRestoreFailed": {
-        "description": "Toast when \"Restore purchases\" on the iOS Plutonium page failed."
+        "description": "Toast when \"Restore purchases\" on the iOS Premium page failed."
     },
-    "storePlutoniumOwnedByOtherAccount": "이 기기의 Apple Account는 이미 다른 Fluxer 계정의 Plutonium 요금을 결제하고 있습니다.",
+    "storePlutoniumOwnedByOtherAccount": "이 기기의 Apple Account는 이미 다른 Horizont 계정의 Premium 요금을 결제하고 있습니다.",
     "@storePlutoniumOwnedByOtherAccount": {
-        "description": "Shown on the iOS Plutonium page when the App Store subscription on this device belongs to another Fluxer account."
+        "description": "Shown on the iOS Premium page when the App Store subscription on this device belongs to another Horizont account."
     },
-    "storePlutoniumClaimFailedTitle": "Plutonium이 추가되지 않았습니다",
+    "storePlutoniumClaimFailedTitle": "Premium이 추가되지 않았습니다",
     "@storePlutoniumClaimFailedTitle": {
-        "description": "Title of the dialog shown when the App Store confirmed a purchase but the server refused to add Plutonium."
+        "description": "Title of the dialog shown when the App Store confirmed a purchase but the server refused to add Premium."
     },
-    "storePlutoniumClaimFailedBody": "App Store에서 구매를 확인했지만 이 계정에 Plutonium을 추가하지 못했습니다. \"구매 복원\"을 탭하여 다시 시도하고, 그래도 안 되면 지원팀에 문의하세요.",
+    "storePlutoniumClaimFailedBody": "App Store에서 구매를 확인했지만 이 계정에 Premium을 추가하지 못했습니다. \"구매 복원\"을 탭하여 다시 시도하고, 그래도 안 되면 지원팀에 문의하세요.",
     "@storePlutoniumClaimFailedBody": {
-        "description": "Body of the dialog shown when the App Store confirmed a purchase but the server refused to add Plutonium."
+        "description": "Body of the dialog shown when the App Store confirmed a purchase but the server refused to add Premium."
     },
-    "storePlutoniumApprovalPending": "구매 승인을 기다리고 있습니다. 승인되면 계정에 Plutonium이 추가됩니다.",
+    "storePlutoniumApprovalPending": "구매 승인을 기다리고 있습니다. 승인되면 계정에 Premium이 추가됩니다.",
     "@storePlutoniumApprovalPending": {
-        "description": "Status line on the Plutonium page while a purchase waits for approval, for example Ask to Buy."
+        "description": "Status line on the Premium page while a purchase waits for approval, for example Ask to Buy."
     },
-    "storePlutoniumLoadFailed": "Plutonium 요금제를 불러오지 못했습니다. 연결 상태를 확인하고 다시 시도해 주세요.",
+    "storePlutoniumLoadFailed": "Premium 요금제를 불러오지 못했습니다. 연결 상태를 확인하고 다시 시도해 주세요.",
     "@storePlutoniumLoadFailed": {
-        "description": "Message on the Plutonium page when the plans failed to load."
+        "description": "Message on the Premium page when the plans failed to load."
     },
     "storePlutoniumRetry": "다시 시도",
     "@storePlutoniumRetry": {
-        "description": "Button on the Plutonium page that loads the plans again after a failure."
+        "description": "Button on the Premium page that loads the plans again after a failure."
     },
-    "observabilityReportingConsentSubtitle": "Fluxer가 예기치 않게 종료되었습니다. 충돌 보고서를 보내 주시면 문제를 더 빨리 찾아 해결하는 데 도움이 됩니다.",
+    "observabilityReportingConsentSubtitle": "Horizont가 예기치 않게 종료되었습니다. 충돌 보고서를 보내 주시면 문제를 더 빨리 찾아 해결하는 데 도움이 됩니다.",
     "@observabilityReportingConsentSubtitle": {
-        "description": "Subtitle on the post-crash crash reporting opt-in sheet. Keep the name Fluxer as is."
+        "description": "Subtitle on the post-crash crash reporting opt-in sheet. Keep the name Horizont as is."
     },
-    "observabilityReportingConsentBody": "보고서에는 충돌 로그, 오류, 성능 데이터, 네트워크 요청 시간, 문제가 발생하기까지의 화면과 탭 기록이 포함되며, 이 설치에 대한 임의 ID와 연결됩니다. 메시지 내용은 절대 포함되지 않으며, 보고서는 Fluxer 자체 오류 추적기로만 전송됩니다. 언제든지 이 기능을 끌 수 있습니다.",
+    "observabilityReportingConsentBody": "보고서에는 충돌 로그, 오류, 성능 데이터, 네트워크 요청 시간, 문제가 발생하기까지의 화면과 탭 기록이 포함되며, 이 설치에 대한 임의 ID와 연결됩니다. 메시지 내용은 절대 포함되지 않으며, 보고서는 Horizont 자체 오류 추적기로만 전송됩니다. 언제든지 이 기능을 끌 수 있습니다.",
     "@observabilityReportingConsentBody": {
         "description": "Body copy on the post-crash crash reporting opt-in sheet explaining what is collected."
     },
@@ -19109,7 +19109,7 @@
     "@userSettingsNavHelp": {
         "description": "User settings navigation item that opens the help center on the official instance."
     },
-    "instanceInsecureConnection": "{domain}은(는) 보안 연결(https)을 사용하지 않습니다. Fluxer는 로컬 네트워크에 있는 인스턴스에만 http로 연결합니다.",
+    "instanceInsecureConnection": "{domain}은(는) 보안 연결(https)을 사용하지 않습니다. Horizont는 로컬 네트워크에 있는 인스턴스에만 http로 연결합니다.",
     "@instanceInsecureConnection": {
         "description": "Error when adding an instance whose address uses http on the public internet. domain is the instance address.",
         "placeholders": {
@@ -19418,7 +19418,7 @@
     },
     "notificationChannelDescription": "메시지 및 알림",
     "@notificationChannelDescription": {
-        "description": "Description shown for Fluxer notification channels in Android settings."
+        "description": "Description shown for Horizont notification channels in Android settings."
     },
     "notificationNewMessageFallback": "새 메시지",
     "@notificationNewMessageFallback": {

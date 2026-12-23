@@ -1449,7 +1449,7 @@
     "@emojiCategoryFlags": {
         "description": "Flags category."
     },
-    "emojiPlutoniumUpsellText": "通过 Plutonium 解锁 {communityCount} 个社群中的 {emojiCount} 个表情符号。",
+    "emojiPlutoniumUpsellText": "通过 Premium 解锁 {communityCount} 个社群中的 {emojiCount} 个表情符号。",
     "@emojiPlutoniumUpsellText": {
         "description": "Upsell banner text in emoji picker for non-premium users.",
         "placeholders": {
@@ -1463,7 +1463,7 @@
     },
     "emojiPlutoniumUpsellDismiss": "不再显示",
     "@emojiPlutoniumUpsellDismiss": {
-        "description": "Dismiss link on the Plutonium upsell banner."
+        "description": "Dismiss link on the Premium upsell banner."
     },
     "emojiPlutoniumUpsellCustomEmoji": "{count, plural, =1{1 个自定义表情符号} other{{count} 个自定义表情符号}}",
     "@emojiPlutoniumUpsellCustomEmoji": {
@@ -1581,11 +1581,11 @@
     "@imageFileTooLarge": {
         "description": "Error when a selected image exceeds the maximum file size."
     },
-    "animatedAvatarsRequirePlutonium": "动态头像需要 Plutonium",
+    "animatedAvatarsRequirePlutonium": "动态头像需要 Premium",
     "@animatedAvatarsRequirePlutonium": {
         "description": "Toast shown when non-premium user tries uploading animated avatar."
     },
-    "animatedBannersRequirePlutonium": "动态横幅需要 Plutonium",
+    "animatedBannersRequirePlutonium": "动态横幅需要 Premium",
     "@animatedBannersRequirePlutonium": {
         "description": "Toast shown when non-premium user tries uploading animated banner."
     },
@@ -1675,7 +1675,7 @@
     "@customTagIsTemporary": {
         "description": "Title for the temporary tag warning sheet."
     },
-    "customTagTemporaryBodyWithDate": "您的自定义 4 位数字标签仅在您的 Plutonium 订阅有效期间可用。当您的订阅于 {date} 到期后，您的标签将在 3 天宽限期后恢复为随机分配的数字。",
+    "customTagTemporaryBodyWithDate": "您的自定义 4 位数字标签仅在您的 Premium 订阅有效期间可用。当您的订阅于 {date} 到期后，您的标签将在 3 天宽限期后恢复为随机分配的数字。",
     "@customTagTemporaryBodyWithDate": {
         "description": "Warning body when premium subscription has a known expiry date.",
         "placeholders": {
@@ -1684,7 +1684,7 @@
             }
         }
     },
-    "customTagTemporaryBody": "您的自定义 4 位数字标签仅在您的 Plutonium 订阅有效期间可用。当您的订阅到期后，您的标签将在 3 天宽限期后恢复为随机分配的数字。",
+    "customTagTemporaryBody": "您的自定义 4 位数字标签仅在您的 Premium 订阅有效期间可用。当您的订阅到期后，您的标签将在 3 天宽限期后恢复为随机分配的数字。",
     "@customTagTemporaryBody": {
         "description": "Warning body when premium subscription expiry date is unknown."
     },
@@ -1692,11 +1692,11 @@
     "@iUnderstandContinue": {
         "description": "Button to acknowledge a warning and proceed."
     },
-    "premiumWarningPendingDiscriminator": "如果您保存此 用户名，您的自定义 4 位数字标签将在您的 Plutonium 订阅结束时恢复为随机数字。如果您的订阅未能续订，您将有 3 天宽限期，之后标签才会更改。",
+    "premiumWarningPendingDiscriminator": "如果您保存此 用户名，您的自定义 4 位数字标签将在您的 Premium 订阅结束时恢复为随机数字。如果您的订阅未能续订，您将有 3 天宽限期，之后标签才会更改。",
     "@premiumWarningPendingDiscriminator": {
         "description": "Warning shown when premium user is about to change their discriminator."
     },
-    "premiumWarningActiveDiscriminator": "您的自定义 4 位数字标签（#{discriminator}）在您的 Plutonium 订阅有效期间处于激活状态。如果您的订阅在 3 天宽限期后结束或未能续订，您的标签将恢复为随机数字。",
+    "premiumWarningActiveDiscriminator": "您的自定义 4 位数字标签（#{discriminator}）在您的 Premium 订阅有效期间处于激活状态。如果您的订阅在 3 天宽限期后结束或未能续订，您的标签将恢复为随机数字。",
     "@premiumWarningActiveDiscriminator": {
         "description": "Warning shown when premium user already has a custom discriminator.",
         "placeholders": {
@@ -1707,7 +1707,7 @@
     },
     "premiumUpsellCustomizeTag": "自定义您的 4 位数字标签或在更改用户名时保留它",
     "@premiumUpsellCustomizeTag": {
-        "description": "Upsell text encouraging non-premium users to get Plutonium for tag customization."
+        "description": "Upsell text encouraging non-premium users to get Premium for tag customization."
     },
     "fluxerTagUpdated": "用户名已更新",
     "@fluxerTagUpdated": {
@@ -1741,9 +1741,9 @@
     "@changeFluxerTag": {
         "description": "Button label to open the username change flow."
     },
-    "customizeTagWithPlutoniumTooltip": "使用 Plutonium 自定义你的 4 位数字标签 (#{discriminator})",
+    "customizeTagWithPlutoniumTooltip": "使用 Premium 自定义你的 4 位数字标签 (#{discriminator})",
     "@customizeTagWithPlutoniumTooltip": {
-        "description": "Tooltip on the Plutonium upsell button next to the username button.",
+        "description": "Tooltip on the Premium upsell button next to the username button.",
         "placeholders": {
             "discriminator": {
                 "type": "String"
@@ -1754,7 +1754,7 @@
     "@changeUsernameAndTagHint": {
         "description": "Hint text below the username buttons."
     },
-    "customTagSubscriptionWarning": "你的自定义标签 (#{discriminator}) 与你的 Plutonium 订阅绑定，如果订阅过期，它将恢复为随机标签。",
+    "customTagSubscriptionWarning": "你的自定义标签 (#{discriminator}) 与你的 Premium 订阅绑定，如果订阅过期，它将恢复为随机标签。",
     "@customTagSubscriptionWarning": {
         "description": "Warning shown when user has a premium discriminator that is not lifetime.",
         "placeholders": {
@@ -1823,38 +1823,38 @@
     "@emojiPickerTitle": {
         "description": "Title for the emoji picker sheet."
     },
-    "plutoniumBadgePrivacyTitle": "Plutonium 徽章隐私",
+    "plutoniumBadgePrivacyTitle": "Premium 徽章隐私",
     "@plutoniumBadgePrivacyTitle": {
         "description": "Heading for the premium badge privacy settings section."
     },
-    "plutoniumBadgePrivacyDescription": "控制他人如何看到你的 Plutonium 徽章",
+    "plutoniumBadgePrivacyDescription": "控制他人如何看到你的 Premium 徽章",
     "@plutoniumBadgePrivacyDescription": {
         "description": "Subheading for the premium badge privacy settings section."
     },
-    "hidePlutoniumBadgeLabel": "完全隐藏 Plutonium 徽章",
+    "hidePlutoniumBadgeLabel": "完全隐藏 Premium 徽章",
     "@hidePlutoniumBadgeLabel": {
-        "description": "Label for the toggle to hide the Plutonium badge."
+        "description": "Label for the toggle to hide the Premium badge."
     },
-    "hidePlutoniumBadgeDescription": "从其他用户那里完全隐藏你的 Plutonium 徽章",
+    "hidePlutoniumBadgeDescription": "从其他用户那里完全隐藏你的 Premium 徽章",
     "@hidePlutoniumBadgeDescription": {
-        "description": "Description for the toggle to hide the Plutonium badge."
+        "description": "Description for the toggle to hide the Premium badge."
     },
-    "hidePlutoniumPurchaseDate": "隐藏 Plutonium 购买日期",
+    "hidePlutoniumPurchaseDate": "隐藏 Premium 购买日期",
     "@hidePlutoniumPurchaseDate": {
-        "description": "Label for the toggle to hide the Plutonium purchase date."
+        "description": "Label for the toggle to hide the Premium purchase date."
     },
-    "hidePlutoniumPurchaseDateWithDate": "隐藏 Plutonium 购买日期 ({date})",
+    "hidePlutoniumPurchaseDateWithDate": "隐藏 Premium 购买日期 ({date})",
     "@hidePlutoniumPurchaseDateWithDate": {
-        "description": "Label for the toggle to hide the Plutonium purchase date, showing the actual date.",
+        "description": "Label for the toggle to hide the Premium purchase date, showing the actual date.",
         "placeholders": {
             "date": {
                 "type": "String"
             }
         }
     },
-    "hidePurchaseDateDescription": "从你的徽章中移除 Plutonium 的首次购买日期",
+    "hidePurchaseDateDescription": "从你的徽章中移除 Premium 的首次购买日期",
     "@hidePurchaseDateDescription": {
-        "description": "Description for the toggle to hide the Plutonium purchase date."
+        "description": "Description for the toggle to hide the Premium purchase date."
     },
     "maskVisionaryAsSubscription": "将 Visionary 显示为普通订阅",
     "@maskVisionaryAsSubscription": {
@@ -1881,21 +1881,21 @@
     "@hideVisionaryIdDescription": {
         "description": "Description for the toggle to hide the Visionary ID badge."
     },
-    "avatarDescriptionNonPremium": "JPEG、PNG、WebP。最大 10MB。推荐：512×512px。动态头像 (GIF) 需要 Plutonium。",
+    "avatarDescriptionNonPremium": "JPEG、PNG、WebP。最大 10MB。推荐：512×512px。动态头像 (GIF) 需要 Premium。",
     "@avatarDescriptionNonPremium": {
-        "description": "Avatar helper text for non-premium users, mentioning Plutonium requirement for animated avatars."
+        "description": "Avatar helper text for non-premium users, mentioning Premium requirement for animated avatars."
     },
     "bannerPlutoniumUpsell": "使用静态或动态横幅图片自定义你的个人资料，使其脱颖而出。",
     "@bannerPlutoniumUpsell": {
         "description": "Upsell text shown in place of banner upload for non-premium users."
     },
-    "getPlutonium": "获取 Plutonium",
+    "getPlutonium": "获取 Premium",
     "@getPlutonium": {
-        "description": "Button label for the Plutonium upsell call-to-action."
+        "description": "Button label for the Premium upsell call-to-action."
     },
-    "plutoniumNotAvailableTitle": "Plutonium",
+    "plutoniumNotAvailableTitle": "Premium",
     "@plutoniumNotAvailableTitle": {
-        "description": "Title for the Plutonium not-available-yet bottom sheet."
+        "description": "Title for the Premium not-available-yet bottom sheet."
     },
     "profilePreviewLabel": "预览",
     "@profilePreviewLabel": {
@@ -1942,7 +1942,7 @@
     "@communityNicknameLabel": {
         "description": "Label for the community nickname field"
     },
-    "perGuildPremiumUpsellText": "在不同社区中自定义横幅、主题色和个人简介需要 Plutonium。社区昵称、头像和代词所有人均可免费使用。动态头像需要 Plutonium。",
+    "perGuildPremiumUpsellText": "在不同社区中自定义横幅、主题色和个人简介需要 Premium。社区昵称、头像和代词所有人均可免费使用。动态头像需要 Premium。",
     "@perGuildPremiumUpsellText": {
         "description": "Upsell text for per-guild premium features"
     },
@@ -2708,7 +2708,7 @@
     },
     "userProfilePremiumSubscriberSinceTooltip": "{premiumProductFullName} 订阅者，自 {date} 起",
     "@userProfilePremiumSubscriberSinceTooltip": {
-        "description": "Badge label with a date in the user profile badges popout. Preserve {premiumProductFullName} and {date}; they are inserted by code. premiumProductFullName is the instance product name followed by its premium product name, for example Fluxer Plutonium. In English, keep \"subscriber since\" lowercase. Other locales should use natural local capitalization.",
+        "description": "Badge label with a date in the user profile badges popout. Preserve {premiumProductFullName} and {date}; they are inserted by code. premiumProductFullName is the instance product name followed by its premium product name, for example Premium. In English, keep \"subscriber since\" lowercase. Other locales should use natural local capitalization.",
         "placeholders": {
             "premiumProductFullName": {
                 "type": "String"
@@ -3541,7 +3541,7 @@
     },
     "systemDmComposerBarrier": "来自 {productName} 员工的系统公告。你无法在此回复。",
     "@systemDmComposerBarrier": {
-        "description": "Read-only system DM barrier message. productName is the Fluxer product name.",
+        "description": "Read-only system DM barrier message. productName is the Horizont product name.",
         "placeholders": {
             "productName": {
                 "type": "String"
@@ -4265,7 +4265,7 @@
     },
     "lookAndFeelCollapseDMsLabel": "将私信折叠到文件夹",
     "@lookAndFeelCollapseDMsLabel": {
-        "description": "Toggle label — collapse unread DMs into the Fluxer button folder."
+        "description": "Toggle label — collapse unread DMs into the Horizont button folder."
     },
     "lookAndFeelCollapseDMsDescription": "启用后，服务器边栏中的未读私信将折叠到 {productName} 按钮文件夹中。在私信页面上单击 {productName} 按钮可展开或折叠文件夹。",
     "@lookAndFeelCollapseDMsDescription": {
@@ -5089,7 +5089,7 @@
     },
     "characterCounterRemainingPlutoniumUpsell": "{remaining} 个字符剩余。获取 {productName} 可输入最多 {premiumMaxLength} 个字符。",
     "@characterCounterRemainingPlutoniumUpsell": {
-        "description": "Character counter tooltip with a Plutonium upsell when nearing the limit.",
+        "description": "Character counter tooltip with a Premium upsell when nearing the limit.",
         "placeholders": {
             "remaining": {
                 "type": "int"
@@ -5400,7 +5400,7 @@
         "placeholders": {
             "productName": {
                 "type": "String",
-                "example": "Fluxer"
+                "example": "Horizont"
             }
         }
     },
@@ -5888,9 +5888,9 @@
     "@userSettingsNavSecurityLogin": {
         "description": "User settings navigation item for security and login settings."
     },
-    "userSettingsNavFluxerPlutonium": "Fluxer Plutonium",
+    "userSettingsNavFluxerPlutonium": "Premium",
     "@userSettingsNavFluxerPlutonium": {
-        "description": "User settings navigation item for Fluxer Plutonium subscription settings."
+        "description": "User settings navigation item for Premium subscription settings."
     },
     "userSettingsNavGiftsAndCodes": "礼物",
     "@userSettingsNavGiftsAndCodes": {
@@ -5956,7 +5956,7 @@
     "@userSettingsNavAppLogs": {
         "description": "User settings navigation item for in-app logs."
     },
-    "userSettingsNavFluxerAppPrivacyPolicy": "Fluxer 应用隐私政策",
+    "userSettingsNavFluxerAppPrivacyPolicy": "Horizont 应用隐私政策",
     "userSettingsNavDeveloperTools": "开发者工具",
     "@userSettingsNavDeveloperTools": {
         "description": "User settings navigation item for staff developer tools."
@@ -6139,25 +6139,25 @@
     "@instanceUrlLabel": {
         "description": "Label for the self-hosted instance URL input on the login screen."
     },
-    "instanceUrlPlaceholder": "输入实例 URL（例如 fluxer.com）",
+    "instanceUrlPlaceholder": "输入实例 URL（例如 chat.horizontmc.eu）",
     "@instanceUrlPlaceholder": {
         "description": "Placeholder for the self-hosted instance URL input."
     },
-    "instanceUrlHelper": "官方实例请使用 fluxer.com，自托管实例请使用确切的 URL。",
+    "instanceUrlHelper": "官方实例请使用 chat.horizontmc.eu，自托管实例请使用确切的 URL。",
     "@instanceUrlHelper": {
         "description": "Helper text explaining official vs self-hosted instance URLs."
     },
-    "resetToDefaultInstance": "重置为 Fluxer",
+    "resetToDefaultInstance": "重置为 Horizont",
     "@resetToDefaultInstance": {
-        "description": "Tooltip for the button that resets the instance URL to the official Fluxer instance."
+        "description": "Tooltip for the button that resets the instance URL to the official Horizont instance."
     },
     "instanceConnect": "连接",
     "@instanceConnect": {
-        "description": "Button label to connect to a custom Fluxer instance."
+        "description": "Button label to connect to a custom Horizont instance."
     },
     "instanceConnecting": "连接中…",
     "@instanceConnecting": {
-        "description": "Status text while discovering a custom Fluxer instance."
+        "description": "Status text while discovering a custom Horizont instance."
     },
     "instanceConnectFailed": "无法连接到实例",
     "@instanceConnectFailed": {
@@ -6182,7 +6182,7 @@
     },
     "changeInstance": "更改",
     "@changeInstance": {
-        "description": "Link to change the connected Fluxer instance."
+        "description": "Link to change the connected Horizont instance."
     },
     "instanceConnectionRequired": "连接到实例后才能登录",
     "@instanceConnectionRequired": {
@@ -11333,7 +11333,7 @@
         "placeholders": {
             "productName": {
                 "type": "String",
-                "example": "Fluxer"
+                "example": "Horizont"
             }
         }
     },
@@ -11347,7 +11347,7 @@
         "placeholders": {
             "productName": {
                 "type": "String",
-                "example": "Fluxer"
+                "example": "Horizont"
             }
         }
     },
@@ -11407,9 +11407,9 @@
     },
     "notificationsPushRelaySectionTitle": "推送通知中继",
     "@notificationsPushRelaySectionTitle": {
-        "description": "Notification settings section title for the Fluxer push relay."
+        "description": "Notification settings section title for the Horizont push relay."
     },
-    "notificationsPushRelaySectionDescription": "{pushProvider} 只通过自家服务投递推送通知，因此本设备的推送会经过 Fluxer 中继。",
+    "notificationsPushRelaySectionDescription": "{pushProvider} 只通过自家服务投递推送通知，因此本设备的推送会经过 Horizont 中继。",
     "@notificationsPushRelaySectionDescription": {
         "description": "Notification settings section description explaining why the push relay exists.",
         "placeholders": {
@@ -11418,9 +11418,9 @@
             }
         }
     },
-    "notificationsPushRelayConsentLabel": "使用 Fluxer 推送中继",
+    "notificationsPushRelayConsentLabel": "使用 Horizont 推送中继",
     "@notificationsPushRelayConsentLabel": {
-        "description": "Toggle label for agreeing to the Fluxer push relay on this device."
+        "description": "Toggle label for agreeing to the Horizont push relay on this device."
     },
     "notificationsPushRelayConsentDescription": "关闭后将移除本设备的推送注册，本设备将不再接收推送通知。",
     "@notificationsPushRelayConsentDescription": {
@@ -11428,9 +11428,9 @@
     },
     "pushRelayConsentTitle": "推送通知中继",
     "@pushRelayConsentTitle": {
-        "description": "Title of the one-time Fluxer push relay consent sheet."
+        "description": "Title of the one-time Horizont push relay consent sheet."
     },
-    "pushRelayConsentDescription": "{pushProvider} 只通过自家服务投递推送通知，因此本设备的推送会经过 Fluxer 中继。",
+    "pushRelayConsentDescription": "{pushProvider} 只通过自家服务投递推送通知，因此本设备的推送会经过 Horizont 中继。",
     "@pushRelayConsentDescription": {
         "description": "Subtitle of the push relay consent sheet explaining why the relay exists.",
         "placeholders": {
@@ -11555,7 +11555,7 @@
         "placeholders": {
             "productName": {
                 "type": "String",
-                "example": "Plutonium"
+                "example": "Premium"
             }
         }
     },
@@ -11568,7 +11568,7 @@
             },
             "productName": {
                 "type": "String",
-                "example": "Plutonium"
+                "example": "Premium"
             }
         }
     },
@@ -11581,7 +11581,7 @@
             },
             "productName": {
                 "type": "String",
-                "example": "Plutonium"
+                "example": "Premium"
             }
         }
     },
@@ -11594,7 +11594,7 @@
             },
             "productName": {
                 "type": "String",
-                "example": "Plutonium"
+                "example": "Premium"
             }
         }
     },
@@ -11607,7 +11607,7 @@
             },
             "productName": {
                 "type": "String",
-                "example": "Plutonium"
+                "example": "Premium"
             }
         }
     },
@@ -11654,7 +11654,7 @@
         "placeholders": {
             "productName": {
                 "type": "String",
-                "example": "Plutonium"
+                "example": "Premium"
             }
         }
     },
@@ -11704,11 +11704,11 @@
     },
     "giftVisionaryCannotRedeemTitle": "无法兑换此礼品",
     "@giftVisionaryCannotRedeemTitle": {
-        "description": "Error modal title when a Visionary user cannot redeem Plutonium."
+        "description": "Error modal title when a Visionary user cannot redeem Premium."
     },
-    "giftVisionaryCannotRedeemMessage": "Visionary 账户无法兑换 Plutonium 礼物。请复制链接分享给朋友。",
+    "giftVisionaryCannotRedeemMessage": "Visionary 账户无法兑换 Premium 礼物。请复制链接分享给朋友。",
     "@giftVisionaryCannotRedeemMessage": {
-        "description": "Error modal body when a Visionary user cannot redeem Plutonium."
+        "description": "Error modal body when a Visionary user cannot redeem Premium."
     },
     "giftCopyLink": "复制礼物链接",
     "@giftCopyLink": {
@@ -12403,7 +12403,7 @@
     },
     "accessibilityReducedMotionOverrideLabel": "减少动态效果",
     "@accessibilityReducedMotionOverrideLabel": {
-        "description": "Toggle label for reducing motion in Fluxer."
+        "description": "Toggle label for reducing motion in Horizont."
     },
     "accessibilityReducedMotionOverrideSyncedDescription": "禁用动画和过渡效果。当前由你的系统设置控制。",
     "@accessibilityReducedMotionOverrideSyncedDescription": {
@@ -13602,7 +13602,7 @@
     },
     "addGuildImportTemplateInvalid": "社区模板数据无效或格式错误。",
     "@addGuildImportTemplateInvalid": {
-        "description": "API error when Fluxer rejects the imported community template payload."
+        "description": "API error when Horizont rejects the imported community template payload."
     },
     "memberListPermissionDeniedTitle": "你无法查看成员",
     "@memberListPermissionDeniedTitle": {
@@ -13990,17 +13990,17 @@
         "description": "Empty state shown when user settings search has no matches."
     },
     "giftSettingsClaimAccountTitle": "认领你的账号",
-    "giftSettingsClaimAccountDescription": "领取你的账户以兑换或管理 Plutonium 礼品码。",
+    "giftSettingsClaimAccountDescription": "领取你的账户以兑换或管理 Premium 礼品码。",
     "giftSettingsRedeemTitle": "兑换礼物",
-    "giftSettingsRedeemDescription": "输入兑换码以兑换您账户的 Plutonium。",
+    "giftSettingsRedeemDescription": "输入兑换码以兑换您账户的 Premium。",
     "giftSettingsRedeemPlaceholder": "输入礼物码…",
     "giftSettingsRedeemButton": "兑换",
-    "giftSettingsRedeemSuccess": "已成功兑换礼物。请享用您的 Plutonium。",
+    "giftSettingsRedeemSuccess": "已成功兑换礼物。请享用您的 Premium。",
     "giftSettingsPurchasedTitle": "已购礼物",
-    "giftSettingsPurchasedDescription": "管理您购买的 Plutonium 礼品码。与特别的人分享礼品链接，或自行兑换！",
+    "giftSettingsPurchasedDescription": "管理您购买的 Premium 礼品码。与特别的人分享礼品链接，或自行兑换！",
     "giftSettingsEmptyTitle": "暂无礼物",
-    "giftSettingsEmptyDescription": "从“Plutonium”标签页购买 Plutonium 礼物与好友分享。",
-    "giftSettingsGoToPlutonium": "前往 Plutonium",
+    "giftSettingsEmptyDescription": "从“Premium”标签页购买 Premium 礼物与好友分享。",
+    "giftSettingsGoToPlutonium": "前往 Premium",
     "giftSettingsLoadFailedTitle": "礼物库存加载失败",
     "giftSettingsLoadFailedDescription": "请稍后重试。",
     "giftSettingsTryAgain": "重试",
@@ -14037,8 +14037,8 @@
     "premiumMonthly": "每月",
     "premiumYearly": "每年",
     "premiumBuyGift": "购买礼物",
-    "premiumScrollPrompt": "向下滚动，查看 Plutonium 包含的所有特权",
-    "premiumFreeVsPlutonium": "免费版与 Plutonium 版",
+    "premiumScrollPrompt": "向下滚动，查看 Premium 包含的所有特权",
+    "premiumFreeVsPlutonium": "免费版与 Premium 版",
     "premiumFreeColumn": "免费",
     "premiumGiftBannerOne": "您有一个新的礼品码等待领取！",
     "premiumGiftBannerMany": "您有 {count} 个新的礼品码待领取！",
@@ -14091,13 +14091,13 @@
             }
         }
     },
-    "premiumGiftGraceEnded": "您的赠送时间已结束。订阅即可继续使用 Plutonium。",
+    "premiumGiftGraceEnded": "您的赠送时间已结束。订阅即可继续使用 Premium。",
     "@premiumGiftGraceEnded": {
-        "description": "Plutonium settings summary line shown during the grace period after gifted Plutonium time runs out."
+        "description": "Premium settings summary line shown during the grace period after gifted Premium time runs out."
     },
     "premiumGiftTimeAddedAfterSubscription": "您将立即付费。剩余的赠送时长将添加到付费期之后，因此不会丢失。",
     "@premiumGiftTimeAddedAfterSubscription": {
-        "description": "Note next to the subscription plans when the user still has gifted Plutonium time left."
+        "description": "Note next to the subscription plans when the user still has gifted Premium time left."
     },
     "premiumComparisonFeatureColumn": "功能",
     "premiumDisclaimerRefund": "付款后 3 天内可自助退款，每 30 天限一次。为订阅退款会同时取消该订阅。欧盟/欧洲经济区买家在结账时放弃 14 天撤回权，以便立即使用内容。请使用应用内的退款按钮，不要申请拒付。拒付可能会永久限制你的账号。Stripe 会安全处理付款。我们绝不会看到你的完整卡号。",
@@ -14108,11 +14108,11 @@
     "premiumPlanUnavailable": "此套餐不可用。请联系支持团队。",
     "premiumPlanUnavailableSelfHosted": "此套餐不可用。请联系此实例的管理员。",
     "@premiumPlanUnavailableSelfHosted": {
-        "description": "Error shown on a self-hosted instance when the selected Plutonium plan is not available. Names no support mailbox."
+        "description": "Error shown on a self-hosted instance when the selected Premium plan is not available. Names no support mailbox."
     },
     "premiumDistributionPriceNote": "此版本应用的价格略高，因为每笔付款的 {percent} 用于支付其分发成本。",
     "@premiumDistributionPriceNote": {
-        "description": "Note under the Plutonium plan prices in app builds whose prices include an extra charge for the place the app was installed from. percent is a formatted percentage such as 5%.",
+        "description": "Note under the Premium plan prices in app builds whose prices include an extra charge for the place the app was installed from. percent is a formatted percentage such as 5%.",
         "placeholders": {
             "percent": {
                 "type": "String"
@@ -14120,7 +14120,7 @@
         }
     },
     "premiumCompletePaymentTitle": "完成支付",
-    "premiumCompletePaymentBody": "您即将跳转至 Stripe 完成支付。完成后请返回 Fluxer。",
+    "premiumCompletePaymentBody": "您即将跳转至 Stripe 完成支付。完成后请返回 Horizont。",
     "premiumChoosePaymentMethodTitle": "选择付款方式",
     "premiumPixPaymentPromptDescription": "使用 Pix 自动支付，直接从您的巴西银行账户授权定期扣款。或者选择使用银行卡，在 Stripe 的下一个屏幕上输入信用卡信息。",
     "premiumUsePix": "使用 Pix",
@@ -14132,7 +14132,7 @@
     "premiumAlreadyVisionaryTitle": "你已经是 Visionary",
     "premiumAlreadyVisionaryBody": "Visionary 已包含永久访问权限，因此无需周期性订阅。你仍然可以为他人购买礼物。",
     "premiumExistingSubscriptionTitle": "订阅已存在",
-    "premiumExistingSubscriptionBody": "我们已在此账号下找到一个现有的 Fluxer Plutonium 订阅。请在安全账单门户中管理它，以更新付款详情或查看续订状态。如果您刚付款，请等待一分钟后重新打开此页面。",
+    "premiumExistingSubscriptionBody": "我们已在此账号下找到一个现有的 Premium 订阅。请在安全账单门户中管理它，以更新付款详情或查看续订状态。如果您刚付款，请等待一分钟后重新打开此页面。",
     "premiumPurchasesDisabledTitle": "无法购买",
     "premiumPurchasesDisabledBody": "此账号已禁用购买功能。如果此情况不正确，请联系 {supportEmail}。",
     "@premiumPurchasesDisabledBody": {
@@ -14147,8 +14147,8 @@
     "@premiumPurchasesDisabledBodySelfHosted": {
         "description": "Shown on a self-hosted instance when purchases are disabled for the account. Names no email address."
     },
-    "premiumClaimAccountToPurchase": "认领您的账号以购买 Fluxer Plutonium。",
-    "premiumVerifyEmailToPurchase": "您需要先验证您的电子邮件，然后才能购买 Fluxer Plutonium。",
+    "premiumClaimAccountToPurchase": "认领您的账号以购买 Premium。",
+    "premiumVerifyEmailToPurchase": "您需要先验证您的电子邮件，然后才能购买 Premium。",
     "premiumPerkCommunities": "社区",
     "premiumPerkMessageCharacterLimit": "消息字数限制",
     "premiumPerkFileUploadSize": "文件上传大小",
@@ -14187,8 +14187,8 @@
     "storePlutoniumHighlightsMore": "以及更多",
     "storePlutoniumRenewsThroughPlay": "通过 Google Play 自动续订，直到你取消。",
     "storePlutoniumRenewsThroughAppStore": "通过 App Store 自动续订，直到你取消。",
-    "storePlutoniumAlreadySubscribed": "你已拥有 Fluxer Plutonium 订阅。",
-    "storePlutoniumWaiting": "已收到购买。Plutonium 激活后将在此处显示。",
+    "storePlutoniumAlreadySubscribed": "你已拥有 Premium 订阅。",
+    "storePlutoniumWaiting": "已收到购买。Premium 激活后将在此处显示。",
     "storePlutoniumVisionaryStatus": "Visionary 已包含永久访问权限，因此无需重复订阅。",
     "userSettingsNavShortcuts": "快捷键",
     "@userSettingsNavShortcuts": {
@@ -15282,7 +15282,7 @@
     "@homeQuickActionDms": {
         "description": "Home screen quick action that opens Direct Messages."
     },
-    "assistantNeedsLogin": "请先打开 Fluxer 并登录。",
+    "assistantNeedsLogin": "请先打开 Horizont 并登录。",
     "@assistantNeedsLogin": {
         "description": "Siri/Shortcuts result when the user is logged out."
     },
@@ -15290,7 +15290,7 @@
     "@assistantNotInVoice": {
         "description": "Siri/Shortcuts result when mute or leave runs with no live call."
     },
-    "assistantNotFound": "Fluxer 找不到该内容。",
+    "assistantNotFound": "Horizont 找不到该内容。",
     "@assistantNotFound": {
         "description": "Siri/Shortcuts result when a friend, channel, or community cannot be resolved."
     },
@@ -15298,7 +15298,7 @@
     "@assistantDmsDisabled": {
         "description": "Siri/Shortcuts result when DM actions are blocked by instance config."
     },
-    "assistantFailed": "Fluxer 无法完成此操作。",
+    "assistantFailed": "Horizont 无法完成此操作。",
     "@assistantFailed": {
         "description": "Siri/Shortcuts fallback when an assistant command fails."
     },
@@ -15315,7 +15315,7 @@
             }
         }
     },
-    "assistantOkOpened": "正在打开 Fluxer。",
+    "assistantOkOpened": "正在打开 Horizont。",
     "applicationsTitle": "应用",
     "@applicationsTitle": {
         "description": "Title for the developer Applications settings tab."
@@ -16201,7 +16201,7 @@
     },
     "notificationsPushDeliveryRelayOff": "关",
     "@notificationsPushDeliveryRelayOff": {
-        "description": "Fluxer relay is required but not enabled for this device."
+        "description": "Horizont relay is required but not enabled for this device."
     },
     "appIconAndroidChangeConfirm": "更改图标",
     "@appIconAndroidChangeConfirm": {
@@ -17659,7 +17659,7 @@
     },
     "storePlutoniumRestorePurchases": "恢复购买",
     "@storePlutoniumRestorePurchases": {
-        "description": "Button on the iOS Plutonium store page that restores App Store subscriptions bought with the same Apple ID."
+        "description": "Button on the iOS Premium store page that restores App Store subscriptions bought with the same Apple ID."
     },
     "notificationsPushDeliveryProviderLabel": "推送服务商",
     "@notificationsPushDeliveryProviderLabel": {
@@ -17685,17 +17685,17 @@
     "@notificationsPushDeliveryGatewayLabel": {
         "description": "Label for the UnifiedPush gateway host on notification settings."
     },
-    "notificationsPushDeliveryRelayLabel": "Fluxer Push 中继",
+    "notificationsPushDeliveryRelayLabel": "Horizont Push 中继",
     "@notificationsPushDeliveryRelayLabel": {
-        "description": "Label for Fluxer Push relay status on notification settings."
+        "description": "Label for Horizont Push relay status on notification settings."
     },
     "notificationsPushDeliveryRelayInUse": "使用中",
     "@notificationsPushDeliveryRelayInUse": {
-        "description": "Fluxer relay is active for this device."
+        "description": "Horizont relay is active for this device."
     },
     "notificationsPushDeliveryRelayNotUsed": "未使用",
     "@notificationsPushDeliveryRelayNotUsed": {
-        "description": "This push provider does not use the Fluxer relay."
+        "description": "This push provider does not use the Horizont relay."
     },
     "appIconSectionDescriptionAndroid": "选择显示在主屏幕上的图标。更改图标会重启应用。",
     "@appIconSectionDescriptionAndroid": {
@@ -17705,7 +17705,7 @@
     "@appIconAndroidChangeTitle": {
         "description": "Title for the confirmation sheet before changing the app icon on Android."
     },
-    "appIconAndroidChangeDescription": "Fluxer 将重启以应用新的主屏幕图标。",
+    "appIconAndroidChangeDescription": "Horizont 将重启以应用新的主屏幕图标。",
     "@appIconAndroidChangeDescription": {
         "description": "Body for the confirmation sheet before changing the app icon on Android."
     },
@@ -17733,13 +17733,13 @@
     "@appIconOptionGreyscaleBrutalist": {
         "description": "App icon option for the greyscale brutalist alternate icon."
     },
-    "advancedCrashReportingSectionDescription": "共享崩溃和性能数据，帮助 Fluxer 修复此应用中的错误。此功能默认关闭。",
+    "advancedCrashReportingSectionDescription": "共享崩溃和性能数据，帮助 Horizont 修复此应用中的错误。此功能默认关闭。",
     "@advancedCrashReportingSectionDescription": {
-        "description": "Advanced settings section description for opt-in crash and performance reporting, which is off until the user turns it on. Keep the name Fluxer as is. Fluxer is the company that runs the error tracker."
+        "description": "Advanced settings section description for opt-in crash and performance reporting, which is off until the user turns it on. Keep the name Horizont as is. Horizont is the company that runs the error tracker."
     },
-    "advancedCrashReportingDescription": "报告会发送到 Fluxer 的错误追踪服务，即使你登录的是其他实例也是如此。报告会关联到此次安装的随机 ID，不包含你的账号 ID、实例名称或消息内容。",
+    "advancedCrashReportingDescription": "报告会发送到 Horizont 的错误追踪服务，即使你登录的是其他实例也是如此。报告会关联到此次安装的随机 ID，不包含你的账号 ID、实例名称或消息内容。",
     "@advancedCrashReportingDescription": {
-        "description": "Toggle description for crash and performance reporting. Reports always go to the error tracker run by Fluxer, the company, never to the instance the user is signed in to, and leave out instance names, IDs and message content. Keep the name Fluxer as is."
+        "description": "Toggle description for crash and performance reporting. Reports always go to the error tracker run by Horizont, the company, never to the instance the user is signed in to, and leave out instance names, IDs and message content. Keep the name Horizont as is."
     },
     "observabilityReportingConsentTitle": "帮助修复崩溃",
     "@observabilityReportingConsentTitle": {
@@ -17761,13 +17761,13 @@
     },
     "userSettingsGiveFeedback": "提供反馈",
     "@userSettingsGiveFeedback": {
-        "description": "User settings navigation action to open the Fluxer feedback site."
+        "description": "User settings navigation action to open the Horizont feedback site."
     },
     "instanceInvalidDiscoveryResponse": "无法读取此实例的配置。请检查地址后重试。",
     "@instanceInvalidDiscoveryResponse": {
         "description": "Error when the instance discovery document cannot be parsed."
     },
-    "instanceOutdatedForClient": "此实例的版本对本应用来说过旧。请联系 {domain} 的运营者更新 Fluxer。",
+    "instanceOutdatedForClient": "此实例的版本对本应用来说过旧。请联系 {domain} 的运营者更新 Horizont。",
     "@instanceOutdatedForClient": {
         "description": "Error when the instance api_code_version is below what this client requires.",
         "placeholders": {
@@ -17776,7 +17776,7 @@
             }
         }
     },
-    "instanceRequiresNewerClient": "{domain} 运行的 Fluxer 版本比本应用更新。请更新应用后重试。",
+    "instanceRequiresNewerClient": "{domain} 运行的 Horizont 版本比本应用更新。请更新应用后重试。",
     "@instanceRequiresNewerClient": {
         "description": "Error when the instance speaks a protocol generation this client does not support.",
         "placeholders": {
@@ -18421,7 +18421,7 @@
     "@animatedImageUseStatic": {
         "description": "Body of the dialog shown when an animated image can't be used on this account."
     },
-    "gatewayOfflineToast": "你已离线。恢复联网后，Fluxer 会自动重新连接。",
+    "gatewayOfflineToast": "你已离线。恢复联网后，Horizont 会自动重新连接。",
     "@gatewayOfflineToast": {
         "description": "Banner shown instead of the reconnecting message when the device has no network connection. The app keeps showing cached content and reconnects on its own."
     },
@@ -18643,9 +18643,9 @@
     "@stickerPickerNoResultsBody": {
         "description": "Body shown in the sticker picker when the search matches nothing."
     },
-    "stickerPlutoniumUpsellText": "使用 Plutonium 解锁来自 {communityCount}的 {stickerCount}。",
+    "stickerPlutoniumUpsellText": "使用 Premium 解锁来自 {communityCount}的 {stickerCount}。",
     "@stickerPlutoniumUpsellText": {
-        "description": "Upsell banner text in the sticker picker for users without Plutonium. {stickerCount} is a sticker count label and {communityCount} is a community count label.",
+        "description": "Upsell banner text in the sticker picker for users without Premium. {stickerCount} is a sticker count label and {communityCount} is a community count label.",
         "placeholders": {
             "stickerCount": {
                 "type": "String"
@@ -18745,9 +18745,9 @@
     "@operatorPassHideCount": {
         "description": "Switch to hide Operator Pass count on the badge."
     },
-    "plutoniumNotSoldHere": "此版本的应用无法购买 Plutonium。",
+    "plutoniumNotSoldHere": "此版本的应用无法购买 Premium。",
     "@plutoniumNotSoldHere": {
-        "description": "Body of the sheet shown when someone taps a Plutonium upsell in a build that does not sell Plutonium, and the message on the Plutonium page when purchases are off in this build."
+        "description": "Body of the sheet shown when someone taps a Premium upsell in a build that does not sell Premium, and the message on the Premium page when purchases are off in this build."
     },
     "sudoEmailCodeSend": "通过邮件向我发送验证码",
     "@sudoEmailCodeSend": {
@@ -18845,13 +18845,13 @@
     "@dangerZoneDeleteNowConfirmBody": {
         "description": "Body of the confirmation sheet after tapping \"Delete now\"."
     },
-    "dangerZoneDeleteAppStoreBilling": "你的 Plutonium 订阅由 Apple 计费。删除账号不会取消该订阅，因此请先在 App Store 中取消订阅。",
+    "dangerZoneDeleteAppStoreBilling": "你的 Premium 订阅由 Apple 计费。删除账号不会取消该订阅，因此请先在 App Store 中取消订阅。",
     "@dangerZoneDeleteAppStoreBilling": {
-        "description": "Notice in the delete account sheet when the Plutonium subscription was bought in the App Store."
+        "description": "Notice in the delete account sheet when the Premium subscription was bought in the App Store."
     },
-    "dangerZoneDeleteGooglePlayBilling": "你的 Plutonium 订阅由 Google Play 计费。删除账号不会取消该订阅，因此请先在 Google Play 中取消订阅。",
+    "dangerZoneDeleteGooglePlayBilling": "你的 Premium 订阅由 Google Play 计费。删除账号不会取消该订阅，因此请先在 Google Play 中取消订阅。",
     "@dangerZoneDeleteGooglePlayBilling": {
-        "description": "Notice in the delete account sheet when the Plutonium subscription was bought in Google Play."
+        "description": "Notice in the delete account sheet when the Premium subscription was bought in Google Play."
     },
     "dangerZoneDeleteOwnsCommunitiesList": "你是以下社区的所有者。在删除账号之前，请删除每个社区，或将其转让给其他成员。",
     "@dangerZoneDeleteOwnsCommunitiesList": {
@@ -18873,7 +18873,7 @@
     "@matureMediaMinorLockedLabel": {
         "description": "Shown on blurred sensitive media when the account belongs to a minor, in place of the reveal button."
     },
-    "matureContentAppLockedBody": "18+ 内容在 iPhone 和 iPad 上已关闭。如需在这里查看标记为 18+ 的社区和频道，请在网页版或桌面版上打开 Fluxer，前往设置中的“隐私”，然后开启“允许在 iPhone 和 iPad 上显示 18+ 内容”。",
+    "matureContentAppLockedBody": "18+ 内容在 iPhone 和 iPad 上已关闭。如需在这里查看标记为 18+ 的社区和频道，请在网页版或桌面版上打开 Horizont，前往设置中的“隐私”，然后开启“允许在 iPhone 和 iPad 上显示 18+ 内容”。",
     "@matureContentAppLockedBody": {
         "description": "Body of the gate shown in place of an 18+ community or channel in the iOS app when the account has not allowed 18+ content on the web. The quoted labels must match the web app's Privacy tab and switch."
     },
@@ -18881,15 +18881,15 @@
     "@matureMessageHiddenPreview": {
         "description": "Shown instead of a message preview in the inbox, mentions, saved messages and the DM list when 18+ content is not available to the account or device."
     },
-    "ageRangeUnderMinimumTitle": "此账号无法使用 Fluxer",
+    "ageRangeUnderMinimumTitle": "此账号无法使用 Horizont",
     "@ageRangeUnderMinimumTitle": {
         "description": "Title of the full-screen page shown on iPhone and iPad when the age range shared by the Apple Account is under 13."
     },
-    "ageRangeUnderMinimumBody": "你的 Apple Account 共享的年龄范围低于 13 岁。Fluxer 仅面向 13 岁及以上的用户。",
+    "ageRangeUnderMinimumBody": "你的 Apple Account 共享的年龄范围低于 13 岁。Horizont 仅面向 13 岁及以上的用户。",
     "@ageRangeUnderMinimumBody": {
         "description": "Body of the full-screen page shown on iPhone and iPad when the age range shared by the Apple Account is under 13."
     },
-    "sensitiveContentAppLockedHint": "如需在这里选择“显示”，请在网页版或桌面版上打开 Fluxer，前往设置中的“隐私”，然后开启“允许在 iPhone 和 iPad 上显示 18+ 内容”。",
+    "sensitiveContentAppLockedHint": "如需在这里选择“显示”，请在网页版或桌面版上打开 Horizont，前往设置中的“隐私”，然后开启“允许在 iPhone 和 iPad 上显示 18+ 内容”。",
     "@sensitiveContentAppLockedHint": {
         "description": "Hint under the sensitive content settings in the iOS app when the account has not allowed 18+ content on the web. The quoted labels must match the web app's labels."
     },
@@ -19016,49 +19016,49 @@
     "storePlutoniumManageHeading": "你的订阅",
     "storePlutoniumAppleEula": "Apple 标准使用条款（EULA）",
     "@storePlutoniumAppleEula": {
-        "description": "Link under the iOS Plutonium buttons to Apple's standard end user licence agreement."
+        "description": "Link under the iOS Premium buttons to Apple's standard end user licence agreement."
     },
-    "storePlutoniumRestoreDone": "你的 Plutonium 订阅已恢复。",
+    "storePlutoniumRestoreDone": "你的 Premium 订阅已恢复。",
     "@storePlutoniumRestoreDone": {
-        "description": "Toast after \"Restore purchases\" on the iOS Plutonium page found and restored a subscription."
+        "description": "Toast after \"Restore purchases\" on the iOS Premium page found and restored a subscription."
     },
-    "storePlutoniumRestoreNothing": "此 Apple Account 没有可恢复的 Plutonium 订阅。",
+    "storePlutoniumRestoreNothing": "此 Apple Account 没有可恢复的 Premium 订阅。",
     "@storePlutoniumRestoreNothing": {
-        "description": "Toast after \"Restore purchases\" on the iOS Plutonium page found nothing to restore."
+        "description": "Toast after \"Restore purchases\" on the iOS Premium page found nothing to restore."
     },
     "storePlutoniumRestoreFailed": "无法恢复购买。请稍后重试。",
     "@storePlutoniumRestoreFailed": {
-        "description": "Toast when \"Restore purchases\" on the iOS Plutonium page failed."
+        "description": "Toast when \"Restore purchases\" on the iOS Premium page failed."
     },
-    "storePlutoniumOwnedByOtherAccount": "此设备上的 Apple Account 已在另一个 Fluxer 账号上为 Plutonium 付费。",
+    "storePlutoniumOwnedByOtherAccount": "此设备上的 Apple Account 已在另一个 Horizont 账号上为 Premium 付费。",
     "@storePlutoniumOwnedByOtherAccount": {
-        "description": "Shown on the iOS Plutonium page when the App Store subscription on this device belongs to another Fluxer account."
+        "description": "Shown on the iOS Premium page when the App Store subscription on this device belongs to another Horizont account."
     },
-    "storePlutoniumClaimFailedTitle": "未能添加 Plutonium",
+    "storePlutoniumClaimFailedTitle": "未能添加 Premium",
     "@storePlutoniumClaimFailedTitle": {
-        "description": "Title of the dialog shown when the App Store confirmed a purchase but the server refused to add Plutonium."
+        "description": "Title of the dialog shown when the App Store confirmed a purchase but the server refused to add Premium."
     },
-    "storePlutoniumClaimFailedBody": "App Store 已确认你的购买，但无法将 Plutonium 添加到此账号。请点按“恢复购买”重试，如果仍然无效，请联系支持团队。",
+    "storePlutoniumClaimFailedBody": "App Store 已确认你的购买，但无法将 Premium 添加到此账号。请点按“恢复购买”重试，如果仍然无效，请联系支持团队。",
     "@storePlutoniumClaimFailedBody": {
-        "description": "Body of the dialog shown when the App Store confirmed a purchase but the server refused to add Plutonium."
+        "description": "Body of the dialog shown when the App Store confirmed a purchase but the server refused to add Premium."
     },
-    "storePlutoniumApprovalPending": "你的购买正在等待批准。批准后，Plutonium 将添加到你的账号。",
+    "storePlutoniumApprovalPending": "你的购买正在等待批准。批准后，Premium 将添加到你的账号。",
     "@storePlutoniumApprovalPending": {
-        "description": "Status line on the Plutonium page while a purchase waits for approval, for example Ask to Buy."
+        "description": "Status line on the Premium page while a purchase waits for approval, for example Ask to Buy."
     },
-    "storePlutoniumLoadFailed": "无法加载 Plutonium 方案。请检查你的网络连接，然后重试。",
+    "storePlutoniumLoadFailed": "无法加载 Premium 方案。请检查你的网络连接，然后重试。",
     "@storePlutoniumLoadFailed": {
-        "description": "Message on the Plutonium page when the plans failed to load."
+        "description": "Message on the Premium page when the plans failed to load."
     },
     "storePlutoniumRetry": "重试",
     "@storePlutoniumRetry": {
-        "description": "Button on the Plutonium page that loads the plans again after a failure."
+        "description": "Button on the Premium page that loads the plans again after a failure."
     },
-    "observabilityReportingConsentSubtitle": "Fluxer 意外关闭。发送崩溃报告可以帮助我们更快地找到并修复问题。",
+    "observabilityReportingConsentSubtitle": "Horizont 意外关闭。发送崩溃报告可以帮助我们更快地找到并修复问题。",
     "@observabilityReportingConsentSubtitle": {
-        "description": "Subtitle on the post-crash crash reporting opt-in sheet. Keep the name Fluxer as is."
+        "description": "Subtitle on the post-crash crash reporting opt-in sheet. Keep the name Horizont as is."
     },
-    "observabilityReportingConsentBody": "报告包含崩溃日志、错误、性能数据、网络请求耗时，以及导致问题的界面和点按操作，并关联到此次安装的随机 ID。报告绝不包含消息内容，且只会发送到 Fluxer 自己的错误追踪系统。你可以随时关闭此功能。",
+    "observabilityReportingConsentBody": "报告包含崩溃日志、错误、性能数据、网络请求耗时，以及导致问题的界面和点按操作，并关联到此次安装的随机 ID。报告绝不包含消息内容，且只会发送到 Horizont 自己的错误追踪系统。你可以随时关闭此功能。",
     "@observabilityReportingConsentBody": {
         "description": "Body copy on the post-crash crash reporting opt-in sheet explaining what is collected."
     },
@@ -19109,7 +19109,7 @@
     "@userSettingsNavHelp": {
         "description": "User settings navigation item that opens the help center on the official instance."
     },
-    "instanceInsecureConnection": "{domain} 未使用安全连接（https）。Fluxer 仅通过 http 连接你本地网络中的实例。",
+    "instanceInsecureConnection": "{domain} 未使用安全连接（https）。Horizont 仅通过 http 连接你本地网络中的实例。",
     "@instanceInsecureConnection": {
         "description": "Error when adding an instance whose address uses http on the public internet. domain is the instance address.",
         "placeholders": {
@@ -19418,7 +19418,7 @@
     },
     "notificationChannelDescription": "消息和提醒",
     "@notificationChannelDescription": {
-        "description": "Description shown for Fluxer notification channels in Android settings."
+        "description": "Description shown for Horizont notification channels in Android settings."
     },
     "notificationNewMessageFallback": "新消息",
     "@notificationNewMessageFallback": {

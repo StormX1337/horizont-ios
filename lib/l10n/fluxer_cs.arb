@@ -1449,7 +1449,7 @@
     "@emojiCategoryFlags": {
         "description": "Flags category."
     },
-    "emojiPlutoniumUpsellText": "Odemkněte {emojiCount} z {communityCount} s Plutonium.",
+    "emojiPlutoniumUpsellText": "Odemkněte {emojiCount} z {communityCount} s Premium.",
     "@emojiPlutoniumUpsellText": {
         "description": "Upsell banner text in emoji picker for non-premium users.",
         "placeholders": {
@@ -1463,7 +1463,7 @@
     },
     "emojiPlutoniumUpsellDismiss": "Už nezobrazovat",
     "@emojiPlutoniumUpsellDismiss": {
-        "description": "Dismiss link on the Plutonium upsell banner."
+        "description": "Dismiss link on the Premium upsell banner."
     },
     "emojiPlutoniumUpsellCustomEmoji": "{count, plural, =1{1 vlastní emoji} other{{count} vlastních emodži}}",
     "@emojiPlutoniumUpsellCustomEmoji": {
@@ -1581,11 +1581,11 @@
     "@imageFileTooLarge": {
         "description": "Error when a selected image exceeds the maximum file size."
     },
-    "animatedAvatarsRequirePlutonium": "Animované avatary vyžadují Plutonium",
+    "animatedAvatarsRequirePlutonium": "Animované avatary vyžadují Premium",
     "@animatedAvatarsRequirePlutonium": {
         "description": "Toast shown when non-premium user tries uploading animated avatar."
     },
-    "animatedBannersRequirePlutonium": "Animované bannery vyžadují Plutonium",
+    "animatedBannersRequirePlutonium": "Animované bannery vyžadují Premium",
     "@animatedBannersRequirePlutonium": {
         "description": "Toast shown when non-premium user tries uploading animated banner."
     },
@@ -1684,7 +1684,7 @@
             }
         }
     },
-    "customTagTemporaryBody": "Váš vlastní 4místný tag je k dispozici pouze po dobu aktivního předplatného Plutonium. Když vaše předplatné vyprší, váš tag se po 3denní lhůtě vrátí na náhodně přiřazené číslo.",
+    "customTagTemporaryBody": "Váš vlastní 4místný tag je k dispozici pouze po dobu aktivního předplatného Premium. Když vaše předplatné vyprší, váš tag se po 3denní lhůtě vrátí na náhodně přiřazené číslo.",
     "@customTagTemporaryBody": {
         "description": "Warning body when premium subscription expiry date is unknown."
     },
@@ -1692,11 +1692,11 @@
     "@iUnderstandContinue": {
         "description": "Button to acknowledge a warning and proceed."
     },
-    "premiumWarningPendingDiscriminator": "Pokud uložíte tento Uživatelské jméno, váš vlastní 4místný tag se po skončení předplatného Plutonium vrátí na náhodné číslo. Pokud se vaše předplatné neobnoví, budete mít 3denní lhůtu, než se tag změní.",
+    "premiumWarningPendingDiscriminator": "Pokud uložíte tento Uživatelské jméno, váš vlastní 4místný tag se po skončení předplatného Premium vrátí na náhodné číslo. Pokud se vaše předplatné neobnoví, budete mít 3denní lhůtu, než se tag změní.",
     "@premiumWarningPendingDiscriminator": {
         "description": "Warning shown when premium user is about to change their discriminator."
     },
-    "premiumWarningActiveDiscriminator": "Váš vlastní 4místný tag (#{discriminator}) je aktivní po dobu aktivního předplatného Plutonium. Pokud vaše předplatné skončí nebo se po 3denní lhůtě neobnoví, váš tag se vrátí na náhodné číslo.",
+    "premiumWarningActiveDiscriminator": "Váš vlastní 4místný tag (#{discriminator}) je aktivní po dobu aktivního předplatného Premium. Pokud vaše předplatné skončí nebo se po 3denní lhůtě neobnoví, váš tag se vrátí na náhodné číslo.",
     "@premiumWarningActiveDiscriminator": {
         "description": "Warning shown when premium user already has a custom discriminator.",
         "placeholders": {
@@ -1707,7 +1707,7 @@
     },
     "premiumUpsellCustomizeTag": "Upravte si svůj 4místný tag nebo si ho ponechte při změně uživatelského jména",
     "@premiumUpsellCustomizeTag": {
-        "description": "Upsell text encouraging non-premium users to get Plutonium for tag customization."
+        "description": "Upsell text encouraging non-premium users to get Premium for tag customization."
     },
     "fluxerTagUpdated": "Uživatelské jméno aktualizováno",
     "@fluxerTagUpdated": {
@@ -1743,7 +1743,7 @@
     },
     "customizeTagWithPlutoniumTooltip": "Přizpůsobte si svůj 4místný tag (#{discriminator}) podle svého gusta s Plutoniem",
     "@customizeTagWithPlutoniumTooltip": {
-        "description": "Tooltip on the Plutonium upsell button next to the username button.",
+        "description": "Tooltip on the Premium upsell button next to the username button.",
         "placeholders": {
             "discriminator": {
                 "type": "String"
@@ -1833,19 +1833,19 @@
     },
     "hidePlutoniumBadgeLabel": "Skrýt odznak Plutonia úplně",
     "@hidePlutoniumBadgeLabel": {
-        "description": "Label for the toggle to hide the Plutonium badge."
+        "description": "Label for the toggle to hide the Premium badge."
     },
     "hidePlutoniumBadgeDescription": "Úplně skryjte svůj odznak Plutonia před ostatními uživateli",
     "@hidePlutoniumBadgeDescription": {
-        "description": "Description for the toggle to hide the Plutonium badge."
+        "description": "Description for the toggle to hide the Premium badge."
     },
     "hidePlutoniumPurchaseDate": "Skrýt datum nákupu Plutonia",
     "@hidePlutoniumPurchaseDate": {
-        "description": "Label for the toggle to hide the Plutonium purchase date."
+        "description": "Label for the toggle to hide the Premium purchase date."
     },
     "hidePlutoniumPurchaseDateWithDate": "Skrýt datum nákupu Plutonia ({date})",
     "@hidePlutoniumPurchaseDateWithDate": {
-        "description": "Label for the toggle to hide the Plutonium purchase date, showing the actual date.",
+        "description": "Label for the toggle to hide the Premium purchase date, showing the actual date.",
         "placeholders": {
             "date": {
                 "type": "String"
@@ -1854,7 +1854,7 @@
     },
     "hidePurchaseDateDescription": "Odstraňte z odznaku datum prvního nákupu Plutonia",
     "@hidePurchaseDateDescription": {
-        "description": "Description for the toggle to hide the Plutonium purchase date."
+        "description": "Description for the toggle to hide the Premium purchase date."
     },
     "maskVisionaryAsSubscription": "Maskovat Visionary jako předplatné",
     "@maskVisionaryAsSubscription": {
@@ -1881,21 +1881,21 @@
     "@hideVisionaryIdDescription": {
         "description": "Description for the toggle to hide the Visionary ID badge."
     },
-    "avatarDescriptionNonPremium": "JPEG, PNG, WebP. Max 10 MB. Doporučeno: 512×512px. Animované avatary (GIF) vyžadují Plutonium.",
+    "avatarDescriptionNonPremium": "JPEG, PNG, WebP. Max 10 MB. Doporučeno: 512×512px. Animované avatary (GIF) vyžadují Premium.",
     "@avatarDescriptionNonPremium": {
-        "description": "Avatar helper text for non-premium users, mentioning Plutonium requirement for animated avatars."
+        "description": "Avatar helper text for non-premium users, mentioning Premium requirement for animated avatars."
     },
     "bannerPlutoniumUpsell": "Přizpůsobte si svůj profil statickým nebo animovaným obrázkem banneru, aby vynikl.",
     "@bannerPlutoniumUpsell": {
         "description": "Upsell text shown in place of banner upload for non-premium users."
     },
-    "getPlutonium": "Získat Plutonium",
+    "getPlutonium": "Získat Premium",
     "@getPlutonium": {
-        "description": "Button label for the Plutonium upsell call-to-action."
+        "description": "Button label for the Premium upsell call-to-action."
     },
-    "plutoniumNotAvailableTitle": "Plutonium",
+    "plutoniumNotAvailableTitle": "Premium",
     "@plutoniumNotAvailableTitle": {
-        "description": "Title for the Plutonium not-available-yet bottom sheet."
+        "description": "Title for the Premium not-available-yet bottom sheet."
     },
     "profilePreviewLabel": "Náhled",
     "@profilePreviewLabel": {
@@ -1942,7 +1942,7 @@
     "@communityNicknameLabel": {
         "description": "Label for the community nickname field"
     },
-    "perGuildPremiumUpsellText": "Úpravy banneru, barvy zvýraznění a popisu profilu pro jednotlivé komunity vyžadují Plutonium. Přezdívky, avatary a zájmena v komunitách jsou zdarma pro všechny. Animované avatary vyžadují Plutonium.",
+    "perGuildPremiumUpsellText": "Úpravy banneru, barvy zvýraznění a popisu profilu pro jednotlivé komunity vyžadují Premium. Přezdívky, avatary a zájmena v komunitách jsou zdarma pro všechny. Animované avatary vyžadují Premium.",
     "@perGuildPremiumUpsellText": {
         "description": "Upsell text for per-guild premium features"
     },
@@ -2708,7 +2708,7 @@
     },
     "userProfilePremiumSubscriberSinceTooltip": "Předplatitel {premiumProductFullName} od {date}",
     "@userProfilePremiumSubscriberSinceTooltip": {
-        "description": "Badge label with a date in the user profile badges popout. Preserve {premiumProductFullName} and {date}; they are inserted by code. premiumProductFullName is the instance product name followed by its premium product name, for example Fluxer Plutonium. In English, keep \"subscriber since\" lowercase. Other locales should use natural local capitalization.",
+        "description": "Badge label with a date in the user profile badges popout. Preserve {premiumProductFullName} and {date}; they are inserted by code. premiumProductFullName is the instance product name followed by its premium product name, for example Premium. In English, keep \"subscriber since\" lowercase. Other locales should use natural local capitalization.",
         "placeholders": {
             "premiumProductFullName": {
                 "type": "String"
@@ -3541,7 +3541,7 @@
     },
     "systemDmComposerBarrier": "Systémová oznámení od zaměstnanců {productName}. Zde nelze odpovídat.",
     "@systemDmComposerBarrier": {
-        "description": "Read-only system DM barrier message. productName is the Fluxer product name.",
+        "description": "Read-only system DM barrier message. productName is the Horizont product name.",
         "placeholders": {
             "productName": {
                 "type": "String"
@@ -4265,7 +4265,7 @@
     },
     "lookAndFeelCollapseDMsLabel": "Sbalit DM do složky",
     "@lookAndFeelCollapseDMsLabel": {
-        "description": "Toggle label — collapse unread DMs into the Fluxer button folder."
+        "description": "Toggle label — collapse unread DMs into the Horizont button folder."
     },
     "lookAndFeelCollapseDMsDescription": "Když je povoleno, nepřečtené DM v postranním panelu komunity jsou sbaleny do složky na tlačítku {productName}. Kliknutím na tlačítko {productName} na stránce DM složku rozbalíte nebo sbalíte.",
     "@lookAndFeelCollapseDMsDescription": {
@@ -5089,7 +5089,7 @@
     },
     "characterCounterRemainingPlutoniumUpsell": "{remaining} znaků zbývá. Získejte {productName} a pište až {premiumMaxLength} znaků.",
     "@characterCounterRemainingPlutoniumUpsell": {
-        "description": "Character counter tooltip with a Plutonium upsell when nearing the limit.",
+        "description": "Character counter tooltip with a Premium upsell when nearing the limit.",
         "placeholders": {
             "remaining": {
                 "type": "int"
@@ -5400,7 +5400,7 @@
         "placeholders": {
             "productName": {
                 "type": "String",
-                "example": "Fluxer"
+                "example": "Horizont"
             }
         }
     },
@@ -5888,9 +5888,9 @@
     "@userSettingsNavSecurityLogin": {
         "description": "User settings navigation item for security and login settings."
     },
-    "userSettingsNavFluxerPlutonium": "Fluxer Plutonium",
+    "userSettingsNavFluxerPlutonium": "Premium",
     "@userSettingsNavFluxerPlutonium": {
-        "description": "User settings navigation item for Fluxer Plutonium subscription settings."
+        "description": "User settings navigation item for Premium subscription settings."
     },
     "userSettingsNavGiftsAndCodes": "Dárky",
     "@userSettingsNavGiftsAndCodes": {
@@ -5956,7 +5956,7 @@
     "@userSettingsNavAppLogs": {
         "description": "User settings navigation item for in-app logs."
     },
-    "userSettingsNavFluxerAppPrivacyPolicy": "Zásady ochrany osobních údajů aplikace Fluxer",
+    "userSettingsNavFluxerAppPrivacyPolicy": "Zásady ochrany osobních údajů aplikace Horizont",
     "userSettingsNavDeveloperTools": "Nástroje pro vývojáře",
     "@userSettingsNavDeveloperTools": {
         "description": "User settings navigation item for staff developer tools."
@@ -6139,25 +6139,25 @@
     "@instanceUrlLabel": {
         "description": "Label for the self-hosted instance URL input on the login screen."
     },
-    "instanceUrlPlaceholder": "Zadejte URL instance (např. fluxer.com)",
+    "instanceUrlPlaceholder": "Zadejte URL instance (např. chat.horizontmc.eu)",
     "@instanceUrlPlaceholder": {
         "description": "Placeholder for the self-hosted instance URL input."
     },
-    "instanceUrlHelper": "Použijte fluxer.com pro oficiální instanci nebo přesnou URL instance hostované na vlastním serveru.",
+    "instanceUrlHelper": "Použijte chat.horizontmc.eu pro oficiální instanci nebo přesnou URL instance hostované na vlastním serveru.",
     "@instanceUrlHelper": {
         "description": "Helper text explaining official vs self-hosted instance URLs."
     },
-    "resetToDefaultInstance": "Obnovit na Fluxer",
+    "resetToDefaultInstance": "Obnovit na Horizont",
     "@resetToDefaultInstance": {
-        "description": "Tooltip for the button that resets the instance URL to the official Fluxer instance."
+        "description": "Tooltip for the button that resets the instance URL to the official Horizont instance."
     },
     "instanceConnect": "Připojit",
     "@instanceConnect": {
-        "description": "Button label to connect to a custom Fluxer instance."
+        "description": "Button label to connect to a custom Horizont instance."
     },
     "instanceConnecting": "Připojování…",
     "@instanceConnecting": {
-        "description": "Status text while discovering a custom Fluxer instance."
+        "description": "Status text while discovering a custom Horizont instance."
     },
     "instanceConnectFailed": "Nepodařilo se připojit k instanci",
     "@instanceConnectFailed": {
@@ -6182,7 +6182,7 @@
     },
     "changeInstance": "Změnit",
     "@changeInstance": {
-        "description": "Link to change the connected Fluxer instance."
+        "description": "Link to change the connected Horizont instance."
     },
     "instanceConnectionRequired": "Pro přihlášení se připojte k instanci",
     "@instanceConnectionRequired": {
@@ -9462,7 +9462,7 @@
         "placeholders": {
             "productName": {
                 "type": "String",
-                "example": "Fluxer"
+                "example": "Horizont"
             }
         }
     },
@@ -9488,7 +9488,7 @@
     },
     "notificationsPushRelaySectionTitle": "Přenos push oznámení",
     "@notificationsPushRelaySectionTitle": {
-        "description": "Notification settings section title for the Fluxer push relay."
+        "description": "Notification settings section title for the Horizont push relay."
     },
     "notificationsPushRelaySectionDescription": "{pushProvider} doručuje push oznámení jen přes vlastní službu, takže oznámení pro toto zařízení procházejí přes přenos Fluxeru.",
     "@notificationsPushRelaySectionDescription": {
@@ -9501,7 +9501,7 @@
     },
     "notificationsPushRelayConsentLabel": "Používat push přenos Fluxeru",
     "@notificationsPushRelayConsentLabel": {
-        "description": "Toggle label for agreeing to the Fluxer push relay on this device."
+        "description": "Toggle label for agreeing to the Horizont push relay on this device."
     },
     "notificationsPushRelayConsentDescription": "Vypnutím se odstraní registrace push pro toto zařízení a zařízení přestane dostávat push oznámení.",
     "@notificationsPushRelayConsentDescription": {
@@ -9509,7 +9509,7 @@
     },
     "pushRelayConsentTitle": "Přenos push oznámení",
     "@pushRelayConsentTitle": {
-        "description": "Title of the one-time Fluxer push relay consent sheet."
+        "description": "Title of the one-time Horizont push relay consent sheet."
     },
     "pushRelayConsentDescription": "{pushProvider} doručuje push oznámení jen přes vlastní službu, takže oznámení pro toto zařízení procházejí přes přenos Fluxeru.",
     "@pushRelayConsentDescription": {
@@ -10935,7 +10935,7 @@
         "placeholders": {
             "productName": {
                 "type": "String",
-                "example": "Fluxer"
+                "example": "Horizont"
             }
         }
     },
@@ -11555,7 +11555,7 @@
         "placeholders": {
             "productName": {
                 "type": "String",
-                "example": "Plutonium"
+                "example": "Premium"
             }
         }
     },
@@ -11568,7 +11568,7 @@
             },
             "productName": {
                 "type": "String",
-                "example": "Plutonium"
+                "example": "Premium"
             }
         }
     },
@@ -11581,7 +11581,7 @@
             },
             "productName": {
                 "type": "String",
-                "example": "Plutonium"
+                "example": "Premium"
             }
         }
     },
@@ -11594,7 +11594,7 @@
             },
             "productName": {
                 "type": "String",
-                "example": "Plutonium"
+                "example": "Premium"
             }
         }
     },
@@ -11607,7 +11607,7 @@
             },
             "productName": {
                 "type": "String",
-                "example": "Plutonium"
+                "example": "Premium"
             }
         }
     },
@@ -11654,7 +11654,7 @@
         "placeholders": {
             "productName": {
                 "type": "String",
-                "example": "Plutonium"
+                "example": "Premium"
             }
         }
     },
@@ -11704,11 +11704,11 @@
     },
     "giftVisionaryCannotRedeemTitle": "Tento dárek nelze uplatnit",
     "@giftVisionaryCannotRedeemTitle": {
-        "description": "Error modal title when a Visionary user cannot redeem Plutonium."
+        "description": "Error modal title when a Visionary user cannot redeem Premium."
     },
-    "giftVisionaryCannotRedeemMessage": "Účty Visionary nemohou uplatnit dárky Plutonium. Zkopírujte odkaz a sdílejte ho s přítelem.",
+    "giftVisionaryCannotRedeemMessage": "Účty Visionary nemohou uplatnit dárky Premium. Zkopírujte odkaz a sdílejte ho s přítelem.",
     "@giftVisionaryCannotRedeemMessage": {
-        "description": "Error modal body when a Visionary user cannot redeem Plutonium."
+        "description": "Error modal body when a Visionary user cannot redeem Premium."
     },
     "giftCopyLink": "Kopírovat odkaz na dárek",
     "@giftCopyLink": {
@@ -12403,7 +12403,7 @@
     },
     "accessibilityReducedMotionOverrideLabel": "Omezit pohyb",
     "@accessibilityReducedMotionOverrideLabel": {
-        "description": "Toggle label for reducing motion in Fluxer."
+        "description": "Toggle label for reducing motion in Horizont."
     },
     "accessibilityReducedMotionOverrideSyncedDescription": "Vypnout animace a přechody. Momentálně řízeno nastavením vašeho systému.",
     "@accessibilityReducedMotionOverrideSyncedDescription": {
@@ -13602,7 +13602,7 @@
     },
     "addGuildImportTemplateInvalid": "Data šablony komunity je neplatná nebo poškozená.",
     "@addGuildImportTemplateInvalid": {
-        "description": "API error when Fluxer rejects the imported community template payload."
+        "description": "API error when Horizont rejects the imported community template payload."
     },
     "memberListPermissionDeniedTitle": "Členy nelze zobrazit",
     "@memberListPermissionDeniedTitle": {
@@ -13990,17 +13990,17 @@
         "description": "Empty state shown when user settings search has no matches."
     },
     "giftSettingsClaimAccountTitle": "Dokončit registraci účtu",
-    "giftSettingsClaimAccountDescription": "Uplatněte svůj účet k získání nebo správě dárkových kódů Plutonium.",
+    "giftSettingsClaimAccountDescription": "Uplatněte svůj účet k získání nebo správě dárkových kódů Premium.",
     "giftSettingsRedeemTitle": "Uplatnit dárek",
-    "giftSettingsRedeemDescription": "Zadejte dárkový kód pro uplatnění Plutonium pro váš účet.",
+    "giftSettingsRedeemDescription": "Zadejte dárkový kód pro uplatnění Premium pro váš účet.",
     "giftSettingsRedeemPlaceholder": "Zadejte dárkový kód…",
     "giftSettingsRedeemButton": "Uplatnit",
-    "giftSettingsRedeemSuccess": "Dárek byl úspěšně uplatněn. Užijte si Plutonium.",
+    "giftSettingsRedeemSuccess": "Dárek byl úspěšně uplatněn. Užijte si Premium.",
     "giftSettingsPurchasedTitle": "Zakoupené dárky",
-    "giftSettingsPurchasedDescription": "Spravujte své zakoupené dárkové kódy Plutonium. Sdílejte URL dárku s někým výjimečným nebo si jej uplatněte sami!",
+    "giftSettingsPurchasedDescription": "Spravujte své zakoupené dárkové kódy Premium. Sdílejte URL dárku s někým výjimečným nebo si jej uplatněte sami!",
     "giftSettingsEmptyTitle": "Zatím žádné dárky",
-    "giftSettingsEmptyDescription": "Kupte dárek Plutonium v kartě Plutonium a sdílejte ho s přáteli.",
-    "giftSettingsGoToPlutonium": "Přejít na Plutonium",
+    "giftSettingsEmptyDescription": "Kupte dárek Premium v kartě Premium a sdílejte ho s přáteli.",
+    "giftSettingsGoToPlutonium": "Přejít na Premium",
     "giftSettingsLoadFailedTitle": "Nepodařilo se načíst inventář dárků",
     "giftSettingsLoadFailedDescription": "Zkuste to prosím později.",
     "giftSettingsTryAgain": "Zkusit znovu",
@@ -14037,8 +14037,8 @@
     "premiumMonthly": "Měsíčně",
     "premiumYearly": "Ročně",
     "premiumBuyGift": "Koupit dárek",
-    "premiumScrollPrompt": "Přejděte dolů a zobrazte všechny výhody zahrnuté v Plutonium",
-    "premiumFreeVsPlutonium": "Zdarma vs Plutonium",
+    "premiumScrollPrompt": "Přejděte dolů a zobrazte všechny výhody zahrnuté v Premium",
+    "premiumFreeVsPlutonium": "Zdarma vs Premium",
     "premiumFreeColumn": "Zdarma",
     "premiumGiftBannerOne": "Čeká na vás nový dárkový kód!",
     "premiumGiftBannerMany": "Čeká na vás {count} nových dárkových kódů!",
@@ -14091,13 +14091,13 @@
             }
         }
     },
-    "premiumGiftGraceEnded": "Čas vašeho dárku vypršel. Přihlaste se k odběru a zachovejte si Plutonium.",
+    "premiumGiftGraceEnded": "Čas vašeho dárku vypršel. Přihlaste se k odběru a zachovejte si Premium.",
     "@premiumGiftGraceEnded": {
-        "description": "Plutonium settings summary line shown during the grace period after gifted Plutonium time runs out."
+        "description": "Premium settings summary line shown during the grace period after gifted Premium time runs out."
     },
     "premiumGiftTimeAddedAfterSubscription": "Budeme vám účtovat ihned. Zbývající čas z dárku se přidá po placeném období, takže o nic nepřijdete.",
     "@premiumGiftTimeAddedAfterSubscription": {
-        "description": "Note next to the subscription plans when the user still has gifted Plutonium time left."
+        "description": "Note next to the subscription plans when the user still has gifted Premium time left."
     },
     "premiumComparisonFeatureColumn": "Funkce",
     "premiumDisclaimerRefund": "Samoobslužné vrácení peněz je k dispozici do 3 dnů od platby, jednou za 30 dní. Vrácením peněz za předplatné dojde k jeho zrušení. Kupující z EU/EHP se při placení vzdávají 14denního práva na odstoupení od smlouvy, aby získali okamžitý přístup k obsahu. Místo zpětného zúčtování použijte tlačítko pro vrácení peněz v aplikaci. Zpětné zúčtování může trvale omezit váš účet. Platby bezpečně zpracovává Stripe. Nikdy nevidíme celé číslo vaší karty.",
@@ -14108,11 +14108,11 @@
     "premiumPlanUnavailable": "Tento tarif není k dispozici. Kontaktujte podporu.",
     "premiumPlanUnavailableSelfHosted": "Tento tarif není k dispozici. Kontaktujte správce této instance.",
     "@premiumPlanUnavailableSelfHosted": {
-        "description": "Error shown on a self-hosted instance when the selected Plutonium plan is not available. Names no support mailbox."
+        "description": "Error shown on a self-hosted instance when the selected Premium plan is not available. Names no support mailbox."
     },
     "premiumDistributionPriceNote": "Ceny v této verzi aplikace jsou o něco vyšší, protože {percent} z každé platby jde na náklady na její distribuci.",
     "@premiumDistributionPriceNote": {
-        "description": "Note under the Plutonium plan prices in app builds whose prices include an extra charge for the place the app was installed from. percent is a formatted percentage such as 5%.",
+        "description": "Note under the Premium plan prices in app builds whose prices include an extra charge for the place the app was installed from. percent is a formatted percentage such as 5%.",
         "placeholders": {
             "percent": {
                 "type": "String"
@@ -14132,7 +14132,7 @@
     "premiumAlreadyVisionaryTitle": "Už máte Visionary",
     "premiumAlreadyVisionaryBody": "Visionary už zahrnuje trvalý přístup, takže opakované předplatné není potřeba. Stále můžete kupovat dárky pro ostatní.",
     "premiumExistingSubscriptionTitle": "Předplatné už existuje",
-    "premiumExistingSubscriptionBody": "Našli jsme existující předplatné Fluxer Plutonium pro tento účel. Spravujte ho v zabezpečeném platebním portálu pro aktualizaci platebních údajů nebo kontrolu stavu obnovení. Pokud jste právě zaplatili, počkejte minutu a znovu otevřete tuto stránku.",
+    "premiumExistingSubscriptionBody": "Našli jsme existující předplatné Premium pro tento účel. Spravujte ho v zabezpečeném platebním portálu pro aktualizaci platebních údajů nebo kontrolu stavu obnovení. Pokud jste právě zaplatili, počkejte minutu a znovu otevřete tuto stránku.",
     "premiumPurchasesDisabledTitle": "Nákupy nejsou k dispozici",
     "premiumPurchasesDisabledBody": "Nákupy jsou pro tento účet zakázány. Pokud se vám to nezdá, kontaktujte {supportEmail}.",
     "@premiumPurchasesDisabledBody": {
@@ -14147,8 +14147,8 @@
     "@premiumPurchasesDisabledBodySelfHosted": {
         "description": "Shown on a self-hosted instance when purchases are disabled for the account. Names no email address."
     },
-    "premiumClaimAccountToPurchase": "Získejte svůj účet a kupte si Fluxer Plutonium.",
-    "premiumVerifyEmailToPurchase": "Před nákupem Fluxer Plutonium si musíte ověřit svůj e-mail.",
+    "premiumClaimAccountToPurchase": "Získejte svůj účet a kupte si Premium.",
+    "premiumVerifyEmailToPurchase": "Před nákupem Premium si musíte ověřit svůj e-mail.",
     "premiumPerkCommunities": "Komunity",
     "premiumPerkMessageCharacterLimit": "Limit znaků zprávy",
     "premiumPerkFileUploadSize": "Velikost nahrávaného souboru",
@@ -14187,8 +14187,8 @@
     "storePlutoniumHighlightsMore": "A další",
     "storePlutoniumRenewsThroughPlay": "Automaticky se obnovuje přes Google Play, dokud předplatné nezrušíte.",
     "storePlutoniumRenewsThroughAppStore": "Automaticky se obnovuje přes App Store, dokud předplatné nezrušíte.",
-    "storePlutoniumAlreadySubscribed": "Už máte předplatné Fluxer Plutonium.",
-    "storePlutoniumWaiting": "Nákup přijat. Plutonium se zde zobrazí, jakmile se aktivuje.",
+    "storePlutoniumAlreadySubscribed": "Už máte předplatné Premium.",
+    "storePlutoniumWaiting": "Nákup přijat. Premium se zde zobrazí, jakmile se aktivuje.",
     "storePlutoniumVisionaryStatus": "Visionary již zahrnuje trvalý přístup, takže opakované předplatné není potřeba.",
     "userSettingsNavShortcuts": "Zkratky",
     "@userSettingsNavShortcuts": {
@@ -15282,7 +15282,7 @@
     "@homeQuickActionDms": {
         "description": "Home screen quick action that opens Direct Messages."
     },
-    "assistantNeedsLogin": "Nejprve otevřete Fluxer a přihlaste se.",
+    "assistantNeedsLogin": "Nejprve otevřete Horizont a přihlaste se.",
     "@assistantNeedsLogin": {
         "description": "Siri/Shortcuts result when the user is logged out."
     },
@@ -15290,7 +15290,7 @@
     "@assistantNotInVoice": {
         "description": "Siri/Shortcuts result when mute or leave runs with no live call."
     },
-    "assistantNotFound": "Fluxer to nenašel.",
+    "assistantNotFound": "Horizont to nenašel.",
     "@assistantNotFound": {
         "description": "Siri/Shortcuts result when a friend, channel, or community cannot be resolved."
     },
@@ -15298,7 +15298,7 @@
     "@assistantDmsDisabled": {
         "description": "Siri/Shortcuts result when DM actions are blocked by instance config."
     },
-    "assistantFailed": "Fluxer to nemohl dokončit.",
+    "assistantFailed": "Horizont to nemohl dokončit.",
     "@assistantFailed": {
         "description": "Siri/Shortcuts fallback when an assistant command fails."
     },
@@ -15315,7 +15315,7 @@
             }
         }
     },
-    "assistantOkOpened": "Otevírám Fluxer.",
+    "assistantOkOpened": "Otevírám Horizont.",
     "applicationsTitle": "Aplikace",
     "@applicationsTitle": {
         "description": "Title for the developer Applications settings tab."
@@ -16175,7 +16175,7 @@
     },
     "notificationsPushDeliveryRelayOff": "Vypnuto",
     "@notificationsPushDeliveryRelayOff": {
-        "description": "Fluxer relay is required but not enabled for this device."
+        "description": "Horizont relay is required but not enabled for this device."
     },
     "appIconAndroidChangeConfirm": "Změnit ikonu",
     "@appIconAndroidChangeConfirm": {
@@ -17639,7 +17639,7 @@
     },
     "storePlutoniumRestorePurchases": "Obnovit nákupy",
     "@storePlutoniumRestorePurchases": {
-        "description": "Button on the iOS Plutonium store page that restores App Store subscriptions bought with the same Apple ID."
+        "description": "Button on the iOS Premium store page that restores App Store subscriptions bought with the same Apple ID."
     },
     "notificationsPushDeliveryProviderLabel": "Poskytovatel push oznámení",
     "@notificationsPushDeliveryProviderLabel": {
@@ -17665,17 +17665,17 @@
     "@notificationsPushDeliveryGatewayLabel": {
         "description": "Label for the UnifiedPush gateway host on notification settings."
     },
-    "notificationsPushDeliveryRelayLabel": "Přenosový server Fluxer Push",
+    "notificationsPushDeliveryRelayLabel": "Přenosový server Horizont Push",
     "@notificationsPushDeliveryRelayLabel": {
-        "description": "Label for Fluxer Push relay status on notification settings."
+        "description": "Label for Horizont Push relay status on notification settings."
     },
     "notificationsPushDeliveryRelayInUse": "Používá se",
     "@notificationsPushDeliveryRelayInUse": {
-        "description": "Fluxer relay is active for this device."
+        "description": "Horizont relay is active for this device."
     },
     "notificationsPushDeliveryRelayNotUsed": "Nepoužívá se",
     "@notificationsPushDeliveryRelayNotUsed": {
-        "description": "This push provider does not use the Fluxer relay."
+        "description": "This push provider does not use the Horizont relay."
     },
     "appIconSectionDescriptionAndroid": "Vyberte, která ikona se zobrazí na domovské obrazovce. Změna ikony aplikaci restartuje.",
     "@appIconSectionDescriptionAndroid": {
@@ -17685,7 +17685,7 @@
     "@appIconAndroidChangeTitle": {
         "description": "Title for the confirmation sheet before changing the app icon on Android."
     },
-    "appIconAndroidChangeDescription": "Fluxer se restartuje, aby použil novou ikonu na domovské obrazovce.",
+    "appIconAndroidChangeDescription": "Horizont se restartuje, aby použil novou ikonu na domovské obrazovce.",
     "@appIconAndroidChangeDescription": {
         "description": "Body for the confirmation sheet before changing the app icon on Android."
     },
@@ -17715,11 +17715,11 @@
     },
     "advancedCrashReportingSectionDescription": "Pomozte Fluxeru opravovat chyby v této aplikaci sdílením dat o pádech a výkonu. Ve výchozím nastavení je to vypnuté.",
     "@advancedCrashReportingSectionDescription": {
-        "description": "Advanced settings section description for opt-in crash and performance reporting, which is off until the user turns it on. Keep the name Fluxer as is. Fluxer is the company that runs the error tracker."
+        "description": "Advanced settings section description for opt-in crash and performance reporting, which is off until the user turns it on. Keep the name Horizont as is. Horizont is the company that runs the error tracker."
     },
     "advancedCrashReportingDescription": "Zprávy se odesílají do systému sledování chyb Fluxeru, i když jste přihlášeni k jiné instanci. Jsou propojené s náhodným ID této instalace a neobsahují ID vašeho účtu, názvy instancí ani obsah zpráv.",
     "@advancedCrashReportingDescription": {
-        "description": "Toggle description for crash and performance reporting. Reports always go to the error tracker run by Fluxer, the company, never to the instance the user is signed in to, and leave out instance names, IDs and message content. Keep the name Fluxer as is."
+        "description": "Toggle description for crash and performance reporting. Reports always go to the error tracker run by Horizont, the company, never to the instance the user is signed in to, and leave out instance names, IDs and message content. Keep the name Horizont as is."
     },
     "observabilityReportingConsentTitle": "Pomozte opravit pády",
     "@observabilityReportingConsentTitle": {
@@ -17741,13 +17741,13 @@
     },
     "userSettingsGiveFeedback": "Poslat zpětnou vazbu",
     "@userSettingsGiveFeedback": {
-        "description": "User settings navigation action to open the Fluxer feedback site."
+        "description": "User settings navigation action to open the Horizont feedback site."
     },
     "instanceInvalidDiscoveryResponse": "Konfiguraci této instance se nepodařilo načíst. Zkontrolujte adresu a zkuste to znovu.",
     "@instanceInvalidDiscoveryResponse": {
         "description": "Error when the instance discovery document cannot be parsed."
     },
-    "instanceOutdatedForClient": "Tato instance je pro tuto aplikaci zastaralá. Požádejte správce {domain}, aby Fluxer aktualizoval.",
+    "instanceOutdatedForClient": "Tato instance je pro tuto aplikaci zastaralá. Požádejte správce {domain}, aby Horizont aktualizoval.",
     "@instanceOutdatedForClient": {
         "description": "Error when the instance api_code_version is below what this client requires.",
         "placeholders": {
@@ -18421,7 +18421,7 @@
     "@animatedImageUseStatic": {
         "description": "Body of the dialog shown when an animated image can't be used on this account."
     },
-    "gatewayOfflineToast": "Jste offline. Fluxer se znovu připojí, jakmile budete zase online.",
+    "gatewayOfflineToast": "Jste offline. Horizont se znovu připojí, jakmile budete zase online.",
     "@gatewayOfflineToast": {
         "description": "Banner shown instead of the reconnecting message when the device has no network connection. The app keeps showing cached content and reconnects on its own."
     },
@@ -18643,9 +18643,9 @@
     "@stickerPickerNoResultsBody": {
         "description": "Body shown in the sticker picker when the search matches nothing."
     },
-    "stickerPlutoniumUpsellText": "Odemkněte {stickerCount} z {communityCount} s Plutonium.",
+    "stickerPlutoniumUpsellText": "Odemkněte {stickerCount} z {communityCount} s Premium.",
     "@stickerPlutoniumUpsellText": {
-        "description": "Upsell banner text in the sticker picker for users without Plutonium. {stickerCount} is a sticker count label and {communityCount} is a community count label.",
+        "description": "Upsell banner text in the sticker picker for users without Premium. {stickerCount} is a sticker count label and {communityCount} is a community count label.",
         "placeholders": {
             "stickerCount": {
                 "type": "String"
@@ -18745,9 +18745,9 @@
     "@operatorPassHideCount": {
         "description": "Switch to hide Operator Pass count on the badge."
     },
-    "plutoniumNotSoldHere": "Plutonium nelze v této verzi aplikace koupit.",
+    "plutoniumNotSoldHere": "Premium nelze v této verzi aplikace koupit.",
     "@plutoniumNotSoldHere": {
-        "description": "Body of the sheet shown when someone taps a Plutonium upsell in a build that does not sell Plutonium, and the message on the Plutonium page when purchases are off in this build."
+        "description": "Body of the sheet shown when someone taps a Premium upsell in a build that does not sell Premium, and the message on the Premium page when purchases are off in this build."
     },
     "sudoEmailCodeSend": "Poslat mi kód e-mailem",
     "@sudoEmailCodeSend": {
@@ -18845,13 +18845,13 @@
     "@dangerZoneDeleteNowConfirmBody": {
         "description": "Body of the confirmation sheet after tapping \"Delete now\"."
     },
-    "dangerZoneDeleteAppStoreBilling": "Vaše předplatné Plutonium účtuje Apple. Smazáním účtu se předplatné nezruší, proto ho nejprve zrušte v App Store.",
+    "dangerZoneDeleteAppStoreBilling": "Vaše předplatné Premium účtuje Apple. Smazáním účtu se předplatné nezruší, proto ho nejprve zrušte v App Store.",
     "@dangerZoneDeleteAppStoreBilling": {
-        "description": "Notice in the delete account sheet when the Plutonium subscription was bought in the App Store."
+        "description": "Notice in the delete account sheet when the Premium subscription was bought in the App Store."
     },
-    "dangerZoneDeleteGooglePlayBilling": "Vaše předplatné Plutonium účtuje Google Play. Smazáním účtu se předplatné nezruší, proto ho nejprve zrušte v Google Play.",
+    "dangerZoneDeleteGooglePlayBilling": "Vaše předplatné Premium účtuje Google Play. Smazáním účtu se předplatné nezruší, proto ho nejprve zrušte v Google Play.",
     "@dangerZoneDeleteGooglePlayBilling": {
-        "description": "Notice in the delete account sheet when the Plutonium subscription was bought in Google Play."
+        "description": "Notice in the delete account sheet when the Premium subscription was bought in Google Play."
     },
     "dangerZoneDeleteOwnsCommunitiesList": "Vlastníte tyto komunity. Než smažete svůj účet, každou z nich smažte nebo ji předejte jinému členovi.",
     "@dangerZoneDeleteOwnsCommunitiesList": {
@@ -18873,7 +18873,7 @@
     "@matureMediaMinorLockedLabel": {
         "description": "Shown on blurred sensitive media when the account belongs to a minor, in place of the reveal button."
     },
-    "matureContentAppLockedBody": "Obsah 18+ je na iPhonu a iPadu vypnutý. Pokud zde chcete zobrazovat komunity a kanály označené 18+, otevřete Fluxer na webu nebo v aplikaci pro počítač, v nastavení přejděte do „Soukromí“ a zapněte „Povolit obsah 18+ na iPhonu a iPadu“.",
+    "matureContentAppLockedBody": "Obsah 18+ je na iPhonu a iPadu vypnutý. Pokud zde chcete zobrazovat komunity a kanály označené 18+, otevřete Horizont na webu nebo v aplikaci pro počítač, v nastavení přejděte do „Soukromí“ a zapněte „Povolit obsah 18+ na iPhonu a iPadu“.",
     "@matureContentAppLockedBody": {
         "description": "Body of the gate shown in place of an 18+ community or channel in the iOS app when the account has not allowed 18+ content on the web. The quoted labels must match the web app's Privacy tab and switch."
     },
@@ -18881,15 +18881,15 @@
     "@matureMessageHiddenPreview": {
         "description": "Shown instead of a message preview in the inbox, mentions, saved messages and the DM list when 18+ content is not available to the account or device."
     },
-    "ageRangeUnderMinimumTitle": "Fluxer není pro tento účet dostupný",
+    "ageRangeUnderMinimumTitle": "Horizont není pro tento účet dostupný",
     "@ageRangeUnderMinimumTitle": {
         "description": "Title of the full-screen page shown on iPhone and iPad when the age range shared by the Apple Account is under 13."
     },
-    "ageRangeUnderMinimumBody": "Věkové rozmezí sdílené vaším Apple Account je pod 13 let. Fluxer je určen jen lidem ve věku 13 let a starším.",
+    "ageRangeUnderMinimumBody": "Věkové rozmezí sdílené vaším Apple Account je pod 13 let. Horizont je určen jen lidem ve věku 13 let a starším.",
     "@ageRangeUnderMinimumBody": {
         "description": "Body of the full-screen page shown on iPhone and iPad when the age range shared by the Apple Account is under 13."
     },
-    "sensitiveContentAppLockedHint": "Pokud zde chcete vybrat „Zobrazit“, otevřete Fluxer na webu nebo v aplikaci pro počítač, v nastavení přejděte do „Soukromí“ a zapněte „Povolit obsah 18+ na iPhonu a iPadu“.",
+    "sensitiveContentAppLockedHint": "Pokud zde chcete vybrat „Zobrazit“, otevřete Horizont na webu nebo v aplikaci pro počítač, v nastavení přejděte do „Soukromí“ a zapněte „Povolit obsah 18+ na iPhonu a iPadu“.",
     "@sensitiveContentAppLockedHint": {
         "description": "Hint under the sensitive content settings in the iOS app when the account has not allowed 18+ content on the web. The quoted labels must match the web app's labels."
     },
@@ -19016,47 +19016,47 @@
     "storePlutoniumManageHeading": "Vaše předplatné",
     "storePlutoniumAppleEula": "Standardní podmínky použití Apple (EULA)",
     "@storePlutoniumAppleEula": {
-        "description": "Link under the iOS Plutonium buttons to Apple's standard end user licence agreement."
+        "description": "Link under the iOS Premium buttons to Apple's standard end user licence agreement."
     },
-    "storePlutoniumRestoreDone": "Vaše předplatné Plutonium bylo obnoveno.",
+    "storePlutoniumRestoreDone": "Vaše předplatné Premium bylo obnoveno.",
     "@storePlutoniumRestoreDone": {
-        "description": "Toast after \"Restore purchases\" on the iOS Plutonium page found and restored a subscription."
+        "description": "Toast after \"Restore purchases\" on the iOS Premium page found and restored a subscription."
     },
-    "storePlutoniumRestoreNothing": "Pro tento Apple Account není k obnovení žádné předplatné Plutonium.",
+    "storePlutoniumRestoreNothing": "Pro tento Apple Account není k obnovení žádné předplatné Premium.",
     "@storePlutoniumRestoreNothing": {
-        "description": "Toast after \"Restore purchases\" on the iOS Plutonium page found nothing to restore."
+        "description": "Toast after \"Restore purchases\" on the iOS Premium page found nothing to restore."
     },
     "storePlutoniumRestoreFailed": "Nákupy se nepodařilo obnovit. Zkuste to za chvíli znovu.",
     "@storePlutoniumRestoreFailed": {
-        "description": "Toast when \"Restore purchases\" on the iOS Plutonium page failed."
+        "description": "Toast when \"Restore purchases\" on the iOS Premium page failed."
     },
-    "storePlutoniumOwnedByOtherAccount": "Apple Account na tomto zařízení už platí za Plutonium pro jiný účet Fluxer.",
+    "storePlutoniumOwnedByOtherAccount": "Apple Account na tomto zařízení už platí za Premium pro jiný účet Horizont.",
     "@storePlutoniumOwnedByOtherAccount": {
-        "description": "Shown on the iOS Plutonium page when the App Store subscription on this device belongs to another Fluxer account."
+        "description": "Shown on the iOS Premium page when the App Store subscription on this device belongs to another Horizont account."
     },
-    "storePlutoniumClaimFailedTitle": "Plutonium nebylo přidáno",
+    "storePlutoniumClaimFailedTitle": "Premium nebylo přidáno",
     "@storePlutoniumClaimFailedTitle": {
-        "description": "Title of the dialog shown when the App Store confirmed a purchase but the server refused to add Plutonium."
+        "description": "Title of the dialog shown when the App Store confirmed a purchase but the server refused to add Premium."
     },
-    "storePlutoniumClaimFailedBody": "App Store váš nákup potvrdil, ale Plutonium se k tomuto účtu nepodařilo přidat. Klepnutím na „Obnovit nákupy“ to zkuste znovu, a pokud to ani pak nebude fungovat, kontaktujte podporu.",
+    "storePlutoniumClaimFailedBody": "App Store váš nákup potvrdil, ale Premium se k tomuto účtu nepodařilo přidat. Klepnutím na „Obnovit nákupy“ to zkuste znovu, a pokud to ani pak nebude fungovat, kontaktujte podporu.",
     "@storePlutoniumClaimFailedBody": {
-        "description": "Body of the dialog shown when the App Store confirmed a purchase but the server refused to add Plutonium."
+        "description": "Body of the dialog shown when the App Store confirmed a purchase but the server refused to add Premium."
     },
-    "storePlutoniumApprovalPending": "Váš nákup čeká na schválení. Plutonium bude přidáno k vašemu účtu, jakmile bude schválen.",
+    "storePlutoniumApprovalPending": "Váš nákup čeká na schválení. Premium bude přidáno k vašemu účtu, jakmile bude schválen.",
     "@storePlutoniumApprovalPending": {
-        "description": "Status line on the Plutonium page while a purchase waits for approval, for example Ask to Buy."
+        "description": "Status line on the Premium page while a purchase waits for approval, for example Ask to Buy."
     },
-    "storePlutoniumLoadFailed": "Plány Plutonium se nepodařilo načíst. Zkontrolujte připojení a zkuste to znovu.",
+    "storePlutoniumLoadFailed": "Plány Premium se nepodařilo načíst. Zkontrolujte připojení a zkuste to znovu.",
     "@storePlutoniumLoadFailed": {
-        "description": "Message on the Plutonium page when the plans failed to load."
+        "description": "Message on the Premium page when the plans failed to load."
     },
     "storePlutoniumRetry": "Zkusit znovu",
     "@storePlutoniumRetry": {
-        "description": "Button on the Plutonium page that loads the plans again after a failure."
+        "description": "Button on the Premium page that loads the plans again after a failure."
     },
-    "observabilityReportingConsentSubtitle": "Fluxer se neočekávaně ukončil. Odesláním hlášení o pádu nám pomůžete problém rychleji najít a opravit.",
+    "observabilityReportingConsentSubtitle": "Horizont se neočekávaně ukončil. Odesláním hlášení o pádu nám pomůžete problém rychleji najít a opravit.",
     "@observabilityReportingConsentSubtitle": {
-        "description": "Subtitle on the post-crash crash reporting opt-in sheet. Keep the name Fluxer as is."
+        "description": "Subtitle on the post-crash crash reporting opt-in sheet. Keep the name Horizont as is."
     },
     "observabilityReportingConsentBody": "Hlášení obsahují protokoly pádů, chyby, údaje o výkonu, časování síťových požadavků a obrazovky a klepnutí, které k problému vedly, propojené s náhodným ID této instalace. Nikdy neobsahují obsah zpráv a odesílají se jen do vlastního systému sledování chyb Fluxeru. Kdykoli to můžete vypnout.",
     "@observabilityReportingConsentBody": {
@@ -19109,7 +19109,7 @@
     "@userSettingsNavHelp": {
         "description": "User settings navigation item that opens the help center on the official instance."
     },
-    "instanceInsecureConnection": "{domain} nepoužívá zabezpečené připojení (https). Fluxer se přes http připojuje jen k instancím ve vaší místní síti.",
+    "instanceInsecureConnection": "{domain} nepoužívá zabezpečené připojení (https). Horizont se přes http připojuje jen k instancím ve vaší místní síti.",
     "@instanceInsecureConnection": {
         "description": "Error when adding an instance whose address uses http on the public internet. domain is the instance address.",
         "placeholders": {
@@ -19418,7 +19418,7 @@
     },
     "notificationChannelDescription": "Zprávy a upozornění",
     "@notificationChannelDescription": {
-        "description": "Description shown for Fluxer notification channels in Android settings."
+        "description": "Description shown for Horizont notification channels in Android settings."
     },
     "notificationNewMessageFallback": "Nová zpráva",
     "@notificationNewMessageFallback": {

@@ -1449,7 +1449,7 @@
     "@emojiCategoryFlags": {
         "description": "Flags category."
     },
-    "emojiPlutoniumUpsellText": "Atrakinkite {emojiCount} iš {communityCount} su Plutonium.",
+    "emojiPlutoniumUpsellText": "Atrakinkite {emojiCount} iš {communityCount} su Premium.",
     "@emojiPlutoniumUpsellText": {
         "description": "Upsell banner text in emoji picker for non-premium users.",
         "placeholders": {
@@ -1463,7 +1463,7 @@
     },
     "emojiPlutoniumUpsellDismiss": "Daugiau nerodyti",
     "@emojiPlutoniumUpsellDismiss": {
-        "description": "Dismiss link on the Plutonium upsell banner."
+        "description": "Dismiss link on the Premium upsell banner."
     },
     "emojiPlutoniumUpsellCustomEmoji": "{count, plural, =1{1 pasirinktinis jaustukas} other{{count} pasirinktiniai jaustukai}}",
     "@emojiPlutoniumUpsellCustomEmoji": {
@@ -1581,11 +1581,11 @@
     "@imageFileTooLarge": {
         "description": "Error when a selected image exceeds the maximum file size."
     },
-    "animatedAvatarsRequirePlutonium": "Animuoti avatarai reikalauja Plutonium",
+    "animatedAvatarsRequirePlutonium": "Animuoti avatarai reikalauja Premium",
     "@animatedAvatarsRequirePlutonium": {
         "description": "Toast shown when non-premium user tries uploading animated avatar."
     },
-    "animatedBannersRequirePlutonium": "Animuoti baneriai reikalauja Plutonium",
+    "animatedBannersRequirePlutonium": "Animuoti baneriai reikalauja Premium",
     "@animatedBannersRequirePlutonium": {
         "description": "Toast shown when non-premium user tries uploading animated banner."
     },
@@ -1675,7 +1675,7 @@
     "@customTagIsTemporary": {
         "description": "Title for the temporary tag warning sheet."
     },
-    "customTagTemporaryBodyWithDate": "Jūsų pasirinktinė 4 skaitmenų žyma yra prieinama tik tol, kol aktyvi jūsų Plutonium prenumerata. Kai jūsų prenumerata baigsis {date}, jūsų žyma po 3 dienų malonės periodo grįš prie atsitiktinai priskirto numerio.",
+    "customTagTemporaryBodyWithDate": "Jūsų pasirinktinė 4 skaitmenų žyma yra prieinama tik tol, kol aktyvi jūsų Premium prenumerata. Kai jūsų prenumerata baigsis {date}, jūsų žyma po 3 dienų malonės periodo grįš prie atsitiktinai priskirto numerio.",
     "@customTagTemporaryBodyWithDate": {
         "description": "Warning body when premium subscription has a known expiry date.",
         "placeholders": {
@@ -1684,7 +1684,7 @@
             }
         }
     },
-    "customTagTemporaryBody": "Jūsų pasirinktinė 4 skaitmenų žyma yra prieinama tik tol, kol aktyvi jūsų Plutonium prenumerata. Kai jūsų prenumerata baigsis, jūsų žyma po 3 dienų malonės periodo grįš prie atsitiktinai priskirto numerio.",
+    "customTagTemporaryBody": "Jūsų pasirinktinė 4 skaitmenų žyma yra prieinama tik tol, kol aktyvi jūsų Premium prenumerata. Kai jūsų prenumerata baigsis, jūsų žyma po 3 dienų malonės periodo grįš prie atsitiktinai priskirto numerio.",
     "@customTagTemporaryBody": {
         "description": "Warning body when premium subscription expiry date is unknown."
     },
@@ -1692,11 +1692,11 @@
     "@iUnderstandContinue": {
         "description": "Button to acknowledge a warning and proceed."
     },
-    "premiumWarningPendingDiscriminator": "Jei išsaugosite šį Vartotojo vardas, jūsų pasirinktinė 4 skaitmenų žyma grįš prie atsitiktinio numerio pasibaigus jūsų Plutonium prenumeratai. Jei jūsų prenumerata nebus atnaujinta, turėsite 3 dienų malonės periodą prieš žymos pakeitimą.",
+    "premiumWarningPendingDiscriminator": "Jei išsaugosite šį Vartotojo vardas, jūsų pasirinktinė 4 skaitmenų žyma grįš prie atsitiktinio numerio pasibaigus jūsų Premium prenumeratai. Jei jūsų prenumerata nebus atnaujinta, turėsite 3 dienų malonės periodą prieš žymos pakeitimą.",
     "@premiumWarningPendingDiscriminator": {
         "description": "Warning shown when premium user is about to change their discriminator."
     },
-    "premiumWarningActiveDiscriminator": "Jūsų pasirinktinė 4 skaitmenų žyma (#{discriminator}) yra aktyvi, kol aktyvi jūsų Plutonium prenumerata. Jei jūsų prenumerata baigsis arba nebus atnaujinta po 3 dienų malonės periodo, jūsų žyma grįš prie atsitiktinio numerio.",
+    "premiumWarningActiveDiscriminator": "Jūsų pasirinktinė 4 skaitmenų žyma (#{discriminator}) yra aktyvi, kol aktyvi jūsų Premium prenumerata. Jei jūsų prenumerata baigsis arba nebus atnaujinta po 3 dienų malonės periodo, jūsų žyma grįš prie atsitiktinio numerio.",
     "@premiumWarningActiveDiscriminator": {
         "description": "Warning shown when premium user already has a custom discriminator.",
         "placeholders": {
@@ -1707,7 +1707,7 @@
     },
     "premiumUpsellCustomizeTag": "Pritaikykite savo 4 skaitmenų žymą arba išlaikykite ją keisdami vartotojo vardą",
     "@premiumUpsellCustomizeTag": {
-        "description": "Upsell text encouraging non-premium users to get Plutonium for tag customization."
+        "description": "Upsell text encouraging non-premium users to get Premium for tag customization."
     },
     "fluxerTagUpdated": "Naudotojo vardas atnaujintas",
     "@fluxerTagUpdated": {
@@ -1741,9 +1741,9 @@
     "@changeFluxerTag": {
         "description": "Button label to open the username change flow."
     },
-    "customizeTagWithPlutoniumTooltip": "Tinkinkite savo 4 skaitmenų žymą (#{discriminator}) su Plutonium",
+    "customizeTagWithPlutoniumTooltip": "Tinkinkite savo 4 skaitmenų žymą (#{discriminator}) su Premium",
     "@customizeTagWithPlutoniumTooltip": {
-        "description": "Tooltip on the Plutonium upsell button next to the username button.",
+        "description": "Tooltip on the Premium upsell button next to the username button.",
         "placeholders": {
             "discriminator": {
                 "type": "String"
@@ -1754,7 +1754,7 @@
     "@changeUsernameAndTagHint": {
         "description": "Hint text below the username buttons."
     },
-    "customTagSubscriptionWarning": "Jūsų pasirinktinė žyma (#{discriminator}) yra susieta su jūsų Plutonium prenumerata ir grįš prie atsitiktinės žymos, jei ji baigsis.",
+    "customTagSubscriptionWarning": "Jūsų pasirinktinė žyma (#{discriminator}) yra susieta su jūsų Premium prenumerata ir grįš prie atsitiktinės žymos, jei ji baigsis.",
     "@customTagSubscriptionWarning": {
         "description": "Warning shown when user has a premium discriminator that is not lifetime.",
         "placeholders": {
@@ -1823,38 +1823,38 @@
     "@emojiPickerTitle": {
         "description": "Title for the emoji picker sheet."
     },
-    "plutoniumBadgePrivacyTitle": "Plutonium ženkliuko privatumas",
+    "plutoniumBadgePrivacyTitle": "Premium ženkliuko privatumas",
     "@plutoniumBadgePrivacyTitle": {
         "description": "Heading for the premium badge privacy settings section."
     },
-    "plutoniumBadgePrivacyDescription": "Valdykite, kaip jūsų Plutonium ženkliukas rodomas kitiems",
+    "plutoniumBadgePrivacyDescription": "Valdykite, kaip jūsų Premium ženkliukas rodomas kitiems",
     "@plutoniumBadgePrivacyDescription": {
         "description": "Subheading for the premium badge privacy settings section."
     },
-    "hidePlutoniumBadgeLabel": "Visai paslėpti Plutonium ženkliuką",
+    "hidePlutoniumBadgeLabel": "Visai paslėpti Premium ženkliuką",
     "@hidePlutoniumBadgeLabel": {
-        "description": "Label for the toggle to hide the Plutonium badge."
+        "description": "Label for the toggle to hide the Premium badge."
     },
-    "hidePlutoniumBadgeDescription": "Visiškai paslėpkite savo Plutonium ženkliuką nuo kitų vartotojų",
+    "hidePlutoniumBadgeDescription": "Visiškai paslėpkite savo Premium ženkliuką nuo kitų vartotojų",
     "@hidePlutoniumBadgeDescription": {
-        "description": "Description for the toggle to hide the Plutonium badge."
+        "description": "Description for the toggle to hide the Premium badge."
     },
-    "hidePlutoniumPurchaseDate": "Paslėpti Plutonium pirkimo datą",
+    "hidePlutoniumPurchaseDate": "Paslėpti Premium pirkimo datą",
     "@hidePlutoniumPurchaseDate": {
-        "description": "Label for the toggle to hide the Plutonium purchase date."
+        "description": "Label for the toggle to hide the Premium purchase date."
     },
-    "hidePlutoniumPurchaseDateWithDate": "Paslėpti Plutonium pirkimo datą ({date})",
+    "hidePlutoniumPurchaseDateWithDate": "Paslėpti Premium pirkimo datą ({date})",
     "@hidePlutoniumPurchaseDateWithDate": {
-        "description": "Label for the toggle to hide the Plutonium purchase date, showing the actual date.",
+        "description": "Label for the toggle to hide the Premium purchase date, showing the actual date.",
         "placeholders": {
             "date": {
                 "type": "String"
             }
         }
     },
-    "hidePurchaseDateDescription": "Pašalinkite savo Plutonium pirkimo datą iš ženkliuko",
+    "hidePurchaseDateDescription": "Pašalinkite savo Premium pirkimo datą iš ženkliuko",
     "@hidePurchaseDateDescription": {
-        "description": "Description for the toggle to hide the Plutonium purchase date."
+        "description": "Description for the toggle to hide the Premium purchase date."
     },
     "maskVisionaryAsSubscription": "Rodyti „Visionary“ kaip prenumeratą",
     "@maskVisionaryAsSubscription": {
@@ -1881,21 +1881,21 @@
     "@hideVisionaryIdDescription": {
         "description": "Description for the toggle to hide the Visionary ID badge."
     },
-    "avatarDescriptionNonPremium": "JPEG, PNG, WebP. Daugiausiai 10MB. Rekomenduojama: 512×512px. Animaciniams avatarams (GIF) reikia Plutonium.",
+    "avatarDescriptionNonPremium": "JPEG, PNG, WebP. Daugiausiai 10MB. Rekomenduojama: 512×512px. Animaciniams avatarams (GIF) reikia Premium.",
     "@avatarDescriptionNonPremium": {
-        "description": "Avatar helper text for non-premium users, mentioning Plutonium requirement for animated avatars."
+        "description": "Avatar helper text for non-premium users, mentioning Premium requirement for animated avatars."
     },
     "bannerPlutoniumUpsell": "Tinkinkite savo profilį su statiniu arba animuotu banerio paveikslėliu, kad jis išsiskirtų.",
     "@bannerPlutoniumUpsell": {
         "description": "Upsell text shown in place of banner upload for non-premium users."
     },
-    "getPlutonium": "Gauti Plutonium",
+    "getPlutonium": "Gauti Premium",
     "@getPlutonium": {
-        "description": "Button label for the Plutonium upsell call-to-action."
+        "description": "Button label for the Premium upsell call-to-action."
     },
-    "plutoniumNotAvailableTitle": "Plutonium",
+    "plutoniumNotAvailableTitle": "Premium",
     "@plutoniumNotAvailableTitle": {
-        "description": "Title for the Plutonium not-available-yet bottom sheet."
+        "description": "Title for the Premium not-available-yet bottom sheet."
     },
     "profilePreviewLabel": "Peržiūra",
     "@profilePreviewLabel": {
@@ -1942,7 +1942,7 @@
     "@communityNicknameLabel": {
         "description": "Label for the community nickname field"
     },
-    "perGuildPremiumUpsellText": "Norint tinkinti reklamjuostę, akcento spalvą ir skiltį „Apie mane“ atskiroms bendruomenėms, reikalinga Plutonium prenumerata. Bendruomenės slapyvardis, avataras ir įvardžiai nemokami visiems. Animuotiems avatarams reikalinga Plutonium prenumerata.",
+    "perGuildPremiumUpsellText": "Norint tinkinti reklamjuostę, akcento spalvą ir skiltį „Apie mane“ atskiroms bendruomenėms, reikalinga Premium prenumerata. Bendruomenės slapyvardis, avataras ir įvardžiai nemokami visiems. Animuotiems avatarams reikalinga Premium prenumerata.",
     "@perGuildPremiumUpsellText": {
         "description": "Upsell text for per-guild premium features"
     },
@@ -2708,7 +2708,7 @@
     },
     "userProfilePremiumSubscriberSinceTooltip": "{premiumProductFullName} prenumeratorius nuo {date}",
     "@userProfilePremiumSubscriberSinceTooltip": {
-        "description": "Badge label with a date in the user profile badges popout. Preserve {premiumProductFullName} and {date}; they are inserted by code. premiumProductFullName is the instance product name followed by its premium product name, for example Fluxer Plutonium. In English, keep \"subscriber since\" lowercase. Other locales should use natural local capitalization.",
+        "description": "Badge label with a date in the user profile badges popout. Preserve {premiumProductFullName} and {date}; they are inserted by code. premiumProductFullName is the instance product name followed by its premium product name, for example Premium. In English, keep \"subscriber since\" lowercase. Other locales should use natural local capitalization.",
         "placeholders": {
             "premiumProductFullName": {
                 "type": "String"
@@ -3541,7 +3541,7 @@
     },
     "systemDmComposerBarrier": "Sistemos pranešimai iš „{productName}“ darbuotojų. Čia negalite atsakyti.",
     "@systemDmComposerBarrier": {
-        "description": "Read-only system DM barrier message. productName is the Fluxer product name.",
+        "description": "Read-only system DM barrier message. productName is the Horizont product name.",
         "placeholders": {
             "productName": {
                 "type": "String"
@@ -4122,7 +4122,7 @@
     "@connectionRemoveFailed": {
         "description": "Toast shown when the delete request fails."
     },
-    "connectionTokenSavedToast": "Fluxer-verification įrašytas",
+    "connectionTokenSavedToast": "Horizont-verification įrašytas",
     "@connectionTokenSavedToast": {
         "description": "Toast shown after the token file is saved successfully."
     },
@@ -4265,7 +4265,7 @@
     },
     "lookAndFeelCollapseDMsLabel": "Suskleisti DM į aplanką",
     "@lookAndFeelCollapseDMsLabel": {
-        "description": "Toggle label — collapse unread DMs into the Fluxer button folder."
+        "description": "Toggle label — collapse unread DMs into the Horizont button folder."
     },
     "lookAndFeelCollapseDMsDescription": "Kai įjungta, neskaityti DM bendruomenės šoninėje juostoje suskleidžiami į aplanką „{productName}“ mygtuke. Spustelėkite „{productName}“ mygtuką, kai esate DM puslapyje, kad išskleistumėte arba suskleistumėte aplanką.",
     "@lookAndFeelCollapseDMsDescription": {
@@ -5089,7 +5089,7 @@
     },
     "characterCounterRemainingPlutoniumUpsell": "{remaining} simbolių liko. Gaukite „{productName}“, kad galėtumėte rašyti iki {premiumMaxLength} simbolių.",
     "@characterCounterRemainingPlutoniumUpsell": {
-        "description": "Character counter tooltip with a Plutonium upsell when nearing the limit.",
+        "description": "Character counter tooltip with a Premium upsell when nearing the limit.",
         "placeholders": {
             "remaining": {
                 "type": "int"
@@ -5400,7 +5400,7 @@
         "placeholders": {
             "productName": {
                 "type": "String",
-                "example": "Fluxer"
+                "example": "Horizont"
             }
         }
     },
@@ -5888,9 +5888,9 @@
     "@userSettingsNavSecurityLogin": {
         "description": "User settings navigation item for security and login settings."
     },
-    "userSettingsNavFluxerPlutonium": "Fluxer Plutonium",
+    "userSettingsNavFluxerPlutonium": "Premium",
     "@userSettingsNavFluxerPlutonium": {
-        "description": "User settings navigation item for Fluxer Plutonium subscription settings."
+        "description": "User settings navigation item for Premium subscription settings."
     },
     "userSettingsNavGiftsAndCodes": "Dovanos",
     "@userSettingsNavGiftsAndCodes": {
@@ -5956,7 +5956,7 @@
     "@userSettingsNavAppLogs": {
         "description": "User settings navigation item for in-app logs."
     },
-    "userSettingsNavFluxerAppPrivacyPolicy": "Fluxer programėlės privatumo politika",
+    "userSettingsNavFluxerAppPrivacyPolicy": "Horizont programėlės privatumo politika",
     "userSettingsNavDeveloperTools": "Kūrėjo įrankiai",
     "@userSettingsNavDeveloperTools": {
         "description": "User settings navigation item for staff developer tools."
@@ -6139,25 +6139,25 @@
     "@instanceUrlLabel": {
         "description": "Label for the self-hosted instance URL input on the login screen."
     },
-    "instanceUrlPlaceholder": "Įveskite instance URL (pvz., fluxer.com)",
+    "instanceUrlPlaceholder": "Įveskite instance URL (pvz., chat.horizontmc.eu)",
     "@instanceUrlPlaceholder": {
         "description": "Placeholder for the self-hosted instance URL input."
     },
-    "instanceUrlHelper": "Naudokite fluxer.com oficialiam egzemplioriui arba tikslų savarankiškai priglobto egzemplioriaus URL.",
+    "instanceUrlHelper": "Naudokite chat.horizontmc.eu oficialiam egzemplioriui arba tikslų savarankiškai priglobto egzemplioriaus URL.",
     "@instanceUrlHelper": {
         "description": "Helper text explaining official vs self-hosted instance URLs."
     },
-    "resetToDefaultInstance": "Atstatyti į Fluxer",
+    "resetToDefaultInstance": "Atstatyti į Horizont",
     "@resetToDefaultInstance": {
-        "description": "Tooltip for the button that resets the instance URL to the official Fluxer instance."
+        "description": "Tooltip for the button that resets the instance URL to the official Horizont instance."
     },
     "instanceConnect": "Prisijungti",
     "@instanceConnect": {
-        "description": "Button label to connect to a custom Fluxer instance."
+        "description": "Button label to connect to a custom Horizont instance."
     },
     "instanceConnecting": "Jungiamasi…",
     "@instanceConnecting": {
-        "description": "Status text while discovering a custom Fluxer instance."
+        "description": "Status text while discovering a custom Horizont instance."
     },
     "instanceConnectFailed": "Nepavyko prisijungti prie serverio",
     "@instanceConnectFailed": {
@@ -6182,7 +6182,7 @@
     },
     "changeInstance": "Keisti",
     "@changeInstance": {
-        "description": "Link to change the connected Fluxer instance."
+        "description": "Link to change the connected Horizont instance."
     },
     "instanceConnectionRequired": "Norint prisijungti, reikia prisijungti prie serverio",
     "@instanceConnectionRequired": {
@@ -9032,7 +9032,7 @@
         "placeholders": {
             "productName": {
                 "type": "String",
-                "example": "Fluxer"
+                "example": "Horizont"
             }
         }
     },
@@ -9134,9 +9134,9 @@
     },
     "notificationsPushRelaySectionTitle": "Tiesioginių pranešimų perdavimas",
     "@notificationsPushRelaySectionTitle": {
-        "description": "Notification settings section title for the Fluxer push relay."
+        "description": "Notification settings section title for the Horizont push relay."
     },
-    "notificationsPushRelaySectionDescription": "{pushProvider} pristato tiesioginius pranešimus tik per savo paslaugą, todėl šio įrenginio pranešimai keliauja per Fluxer perdavimą.",
+    "notificationsPushRelaySectionDescription": "{pushProvider} pristato tiesioginius pranešimus tik per savo paslaugą, todėl šio įrenginio pranešimai keliauja per Horizont perdavimą.",
     "@notificationsPushRelaySectionDescription": {
         "description": "Notification settings section description explaining why the push relay exists.",
         "placeholders": {
@@ -9145,9 +9145,9 @@
             }
         }
     },
-    "notificationsPushRelayConsentLabel": "Naudoti Fluxer pranešimų perdavimą",
+    "notificationsPushRelayConsentLabel": "Naudoti Horizont pranešimų perdavimą",
     "@notificationsPushRelayConsentLabel": {
-        "description": "Toggle label for agreeing to the Fluxer push relay on this device."
+        "description": "Toggle label for agreeing to the Horizont push relay on this device."
     },
     "notificationsPushRelayConsentDescription": "Išjungus tai, šio įrenginio pranešimų registracija pašalinama ir įrenginys nebegauna tiesioginių pranešimų.",
     "@notificationsPushRelayConsentDescription": {
@@ -9155,9 +9155,9 @@
     },
     "pushRelayConsentTitle": "Tiesioginių pranešimų perdavimas",
     "@pushRelayConsentTitle": {
-        "description": "Title of the one-time Fluxer push relay consent sheet."
+        "description": "Title of the one-time Horizont push relay consent sheet."
     },
-    "pushRelayConsentDescription": "{pushProvider} pristato tiesioginius pranešimus tik per savo paslaugą, todėl šio įrenginio pranešimai keliauja per Fluxer perdavimą.",
+    "pushRelayConsentDescription": "{pushProvider} pristato tiesioginius pranešimus tik per savo paslaugą, todėl šio įrenginio pranešimai keliauja per Horizont perdavimą.",
     "@pushRelayConsentDescription": {
         "description": "Subtitle of the push relay consent sheet explaining why the relay exists.",
         "placeholders": {
@@ -10154,7 +10154,7 @@
         "placeholders": {
             "productName": {
                 "type": "String",
-                "example": "Fluxer"
+                "example": "Horizont"
             }
         }
     },
@@ -11555,7 +11555,7 @@
         "placeholders": {
             "productName": {
                 "type": "String",
-                "example": "Plutonium"
+                "example": "Premium"
             }
         }
     },
@@ -11568,7 +11568,7 @@
             },
             "productName": {
                 "type": "String",
-                "example": "Plutonium"
+                "example": "Premium"
             }
         }
     },
@@ -11581,7 +11581,7 @@
             },
             "productName": {
                 "type": "String",
-                "example": "Plutonium"
+                "example": "Premium"
             }
         }
     },
@@ -11594,7 +11594,7 @@
             },
             "productName": {
                 "type": "String",
-                "example": "Plutonium"
+                "example": "Premium"
             }
         }
     },
@@ -11607,7 +11607,7 @@
             },
             "productName": {
                 "type": "String",
-                "example": "Plutonium"
+                "example": "Premium"
             }
         }
     },
@@ -11654,7 +11654,7 @@
         "placeholders": {
             "productName": {
                 "type": "String",
-                "example": "Plutonium"
+                "example": "Premium"
             }
         }
     },
@@ -11704,11 +11704,11 @@
     },
     "giftVisionaryCannotRedeemTitle": "Nepavyksta panaudoti šios dovanos",
     "@giftVisionaryCannotRedeemTitle": {
-        "description": "Error modal title when a Visionary user cannot redeem Plutonium."
+        "description": "Error modal title when a Visionary user cannot redeem Premium."
     },
-    "giftVisionaryCannotRedeemMessage": "„Visionary“ paskyros negali išpirkti „Plutonium“ dovanų. Vietoj to nukopijuokite nuorodą, kad pasidalintumėte ją su draugu.",
+    "giftVisionaryCannotRedeemMessage": "„Visionary“ paskyros negali išpirkti „Premium“ dovanų. Vietoj to nukopijuokite nuorodą, kad pasidalintumėte ją su draugu.",
     "@giftVisionaryCannotRedeemMessage": {
-        "description": "Error modal body when a Visionary user cannot redeem Plutonium."
+        "description": "Error modal body when a Visionary user cannot redeem Premium."
     },
     "giftCopyLink": "Kopijuoti dovanos nuorodą",
     "@giftCopyLink": {
@@ -12403,7 +12403,7 @@
     },
     "accessibilityReducedMotionOverrideLabel": "Sumažinti judesį",
     "@accessibilityReducedMotionOverrideLabel": {
-        "description": "Toggle label for reducing motion in Fluxer."
+        "description": "Toggle label for reducing motion in Horizont."
     },
     "accessibilityReducedMotionOverrideSyncedDescription": "Išjungti animacijas ir perėjimus. Šiuo metu valdoma jūsų sistemos nustatymų.",
     "@accessibilityReducedMotionOverrideSyncedDescription": {
@@ -13602,7 +13602,7 @@
     },
     "addGuildImportTemplateInvalid": "Bendruomenės šablono duomenys neteisingi arba sugadinti.",
     "@addGuildImportTemplateInvalid": {
-        "description": "API error when Fluxer rejects the imported community template payload."
+        "description": "API error when Horizont rejects the imported community template payload."
     },
     "memberListPermissionDeniedTitle": "Negalite peržiūrėti narių",
     "@memberListPermissionDeniedTitle": {
@@ -13990,17 +13990,17 @@
         "description": "Empty state shown when user settings search has no matches."
     },
     "giftSettingsClaimAccountTitle": "Užregistruokite paskyrą",
-    "giftSettingsClaimAccountDescription": "Susiekite savo paskyrą, kad galėtumėte išpirkti arba tvarkyti „Plutonium“ dovanų kodus.",
+    "giftSettingsClaimAccountDescription": "Susiekite savo paskyrą, kad galėtumėte išpirkti arba tvarkyti „Premium“ dovanų kodus.",
     "giftSettingsRedeemTitle": "Išpirkti dovaną",
-    "giftSettingsRedeemDescription": "Įveskite dovanos kodą, kad aktyvuotumėte „Plutonium“ savo paskyroje.",
+    "giftSettingsRedeemDescription": "Įveskite dovanos kodą, kad aktyvuotumėte „Premium“ savo paskyroje.",
     "giftSettingsRedeemPlaceholder": "Įveskite dovanos kodą…",
     "giftSettingsRedeemButton": "Išpirkti",
-    "giftSettingsRedeemSuccess": "Dovaną pavyko panaudoti. Mėgaukitės „Plutonium“.",
+    "giftSettingsRedeemSuccess": "Dovaną pavyko panaudoti. Mėgaukitės „Premium“.",
     "giftSettingsPurchasedTitle": "Įsigytos dovanos",
-    "giftSettingsPurchasedDescription": "Tvarkykite įsigytus „Plutonium“ dovanų kodus. Pasidalinkite dovanos URL su ypatingu žmogumi arba išpirkite jį sau!",
+    "giftSettingsPurchasedDescription": "Tvarkykite įsigytus „Premium“ dovanų kodus. Pasidalinkite dovanos URL su ypatingu žmogumi arba išpirkite jį sau!",
     "giftSettingsEmptyTitle": "Dar nėra dovanų",
-    "giftSettingsEmptyDescription": "Pirkite „Plutonium“ dovaną iš „Plutonium“ skirtuko, kad pasidalintumėte su draugais.",
-    "giftSettingsGoToPlutonium": "Eiti į Plutonium",
+    "giftSettingsEmptyDescription": "Pirkite „Premium“ dovaną iš „Premium“ skirtuko, kad pasidalintumėte su draugais.",
+    "giftSettingsGoToPlutonium": "Eiti į Premium",
     "giftSettingsLoadFailedTitle": "Nepavyko įkelti dovanų inventoriaus",
     "giftSettingsLoadFailedDescription": "Bandyti dar kartą vėliau.",
     "giftSettingsTryAgain": "Bandyti dar kartą",
@@ -14037,8 +14037,8 @@
     "premiumMonthly": "Mėnesinis",
     "premiumYearly": "Metinis",
     "premiumBuyGift": "Pirkti dovaną",
-    "premiumScrollPrompt": "Slinkite žemyn, kad pamatytumėte visas „Plutonium“ teikiamas privilegijas",
-    "premiumFreeVsPlutonium": "Nemokama ir Plutonium",
+    "premiumScrollPrompt": "Slinkite žemyn, kad pamatytumėte visas „Premium“ teikiamas privilegijas",
+    "premiumFreeVsPlutonium": "Nemokama ir Premium",
     "premiumFreeColumn": "Nemokama",
     "premiumGiftBannerOne": "Jūsų laukia naujas dovanų kodas!",
     "premiumGiftBannerMany": "Jūs turite {count} naujų dovanų kodų!",
@@ -14091,13 +14091,13 @@
             }
         }
     },
-    "premiumGiftGraceEnded": "Jūsų dovanos laikas baigėsi. Prenumeruokite, kad išsaugotumėte Plutonium.",
+    "premiumGiftGraceEnded": "Jūsų dovanos laikas baigėsi. Prenumeruokite, kad išsaugotumėte Premium.",
     "@premiumGiftGraceEnded": {
-        "description": "Plutonium settings summary line shown during the grace period after gifted Plutonium time runs out."
+        "description": "Premium settings summary line shown during the grace period after gifted Premium time runs out."
     },
     "premiumGiftTimeAddedAfterSubscription": "Jums bus apmokestinta dabar. Jūsų likęs dovanų laikas bus pridėtas po apmokėto laikotarpio, todėl niekas nebus prarasta.",
     "@premiumGiftTimeAddedAfterSubscription": {
-        "description": "Note next to the subscription plans when the user still has gifted Plutonium time left."
+        "description": "Note next to the subscription plans when the user still has gifted Premium time left."
     },
     "premiumComparisonFeatureColumn": "Funkcija",
     "premiumDisclaimerRefund": "Pinigų grąžinimas savitarnos būdu galimas per 3 dienas nuo apmokėjimo, kartą per 30 dienų. Grąžinus pinigus už prenumeratą, ji atšaukiama. Pirkėjai iš ES / EEE atsiskaitydami atsisako 14 dienų teisės atsisakyti sutarties, kad turinį galėtų pasiekti iš karto. Naudokite programėlės pinigų grąžinimo mygtuką, o ne mokėjimo ginčijimą banke. Ginčijimai banke gali visam laikui apriboti jūsų paskyrą. „Stripe“ saugiai tvarko mokėjimus. Mes niekada nematome viso jūsų kortelės numerio.",
@@ -14108,11 +14108,11 @@
     "premiumPlanUnavailable": "Šis planas nepasiekiamas. Susisiekite su palaikymo komanda.",
     "premiumPlanUnavailableSelfHosted": "Šis planas nepasiekiamas. Susisiekite su šios instancijos administratoriais.",
     "@premiumPlanUnavailableSelfHosted": {
-        "description": "Error shown on a self-hosted instance when the selected Plutonium plan is not available. Names no support mailbox."
+        "description": "Error shown on a self-hosted instance when the selected Premium plan is not available. Names no support mailbox."
     },
     "premiumDistributionPriceNote": "Šios programėlės versijos kainos šiek tiek didesnės, nes {percent} kiekvieno mokėjimo skiriama jos platinimo išlaidoms.",
     "@premiumDistributionPriceNote": {
-        "description": "Note under the Plutonium plan prices in app builds whose prices include an extra charge for the place the app was installed from. percent is a formatted percentage such as 5%.",
+        "description": "Note under the Premium plan prices in app builds whose prices include an extra charge for the place the app was installed from. percent is a formatted percentage such as 5%.",
         "placeholders": {
             "percent": {
                 "type": "String"
@@ -14120,7 +14120,7 @@
         }
     },
     "premiumCompletePaymentTitle": "Užbaigti mokėjimą",
-    "premiumCompletePaymentBody": "Dabar būsite nukreipti į „Stripe“, kad užbaigtumėte mokėjimą. Grįžkite į „Fluxer“, kai baigsite.",
+    "premiumCompletePaymentBody": "Dabar būsite nukreipti į „Stripe“, kad užbaigtumėte mokėjimą. Grįžkite į „Horizont“, kai baigsite.",
     "premiumChoosePaymentMethodTitle": "Pasirinkite mokėjimo būdą",
     "premiumPixPaymentPromptDescription": "Mokėkite „Pix automático“, kad tiesiogiai įgaliotumėte pasikartojančius mokesčius iš savo Brazilijos banko. Arba pasirinkite „naudoti kortelę“, kad kitame „Stripe“ ekrane įvestumėte kredito kortelę.",
     "premiumUsePix": "Naudoti „Pix“",
@@ -14132,7 +14132,7 @@
     "premiumAlreadyVisionaryTitle": "Jau esate Visionary",
     "premiumAlreadyVisionaryBody": "„Visionary“ jau apima nuolatinę prieigą, todėl pasikartojanti prenumerata nereikalinga. Vis tiek galite pirkti dovanų kitiems.",
     "premiumExistingSubscriptionTitle": "Prenumerata jau yra",
-    "premiumExistingSubscriptionBody": "Jūsų paskyrai radome galiojančią „Fluxer Plutonium“ prenumeratą. Tvarkykite ją saugiame atsiskaitymo portale, kad atnaujintumėte mokėjimo duomenis arba patikrintumėte atnaujinimo būseną. Jei ką tik sumokėjote, palaukite minutę ir iš naujo atidarykite šį puslapį.",
+    "premiumExistingSubscriptionBody": "Jūsų paskyrai radome galiojančią „Premium“ prenumeratą. Tvarkykite ją saugiame atsiskaitymo portale, kad atnaujintumėte mokėjimo duomenis arba patikrintumėte atnaujinimo būseną. Jei ką tik sumokėjote, palaukite minutę ir iš naujo atidarykite šį puslapį.",
     "premiumPurchasesDisabledTitle": "Pirkimai negalimi",
     "premiumPurchasesDisabledBody": "Pirkimai šiai paskyrai yra išjungti. Jei manote, kad tai klaida, susisiekite su {supportEmail}.",
     "@premiumPurchasesDisabledBody": {
@@ -14147,8 +14147,8 @@
     "@premiumPurchasesDisabledBodySelfHosted": {
         "description": "Shown on a self-hosted instance when purchases are disabled for the account. Names no email address."
     },
-    "premiumClaimAccountToPurchase": "Prisijunkite prie savo paskyros, kad įsigytumėte Fluxer Plutonium.",
-    "premiumVerifyEmailToPurchase": "Norėdami įsigyti „Fluxer Plutonium“, turite patvirtinti savo el. paštą.",
+    "premiumClaimAccountToPurchase": "Prisijunkite prie savo paskyros, kad įsigytumėte Premium.",
+    "premiumVerifyEmailToPurchase": "Norėdami įsigyti „Premium“, turite patvirtinti savo el. paštą.",
     "premiumPerkCommunities": "Bendruomenės",
     "premiumPerkMessageCharacterLimit": "Žinučių simbolių limitas",
     "premiumPerkFileUploadSize": "Įkeliamo failo dydis",
@@ -14187,8 +14187,8 @@
     "storePlutoniumHighlightsMore": "Ir dar daugiau",
     "storePlutoniumRenewsThroughPlay": "Automatiškai atnaujinama per Google Play, kol neatšauksite.",
     "storePlutoniumRenewsThroughAppStore": "Automatiškai atnaujinama per App Store, kol neatšauksite.",
-    "storePlutoniumAlreadySubscribed": "Jau turite Fluxer Plutonium prenumeratą.",
-    "storePlutoniumWaiting": "Pirkinys gautas. Plutonium čia atsiras, kai tik bus aktyvuotas.",
+    "storePlutoniumAlreadySubscribed": "Jau turite Premium prenumeratą.",
+    "storePlutoniumWaiting": "Pirkinys gautas. Premium čia atsiras, kai tik bus aktyvuotas.",
     "storePlutoniumVisionaryStatus": "Visionary jau apima nuolatinę prieigą, todėl pasikartojanti prenumerata nereikalinga.",
     "userSettingsNavShortcuts": "Spartieji klavišai",
     "@userSettingsNavShortcuts": {
@@ -15282,7 +15282,7 @@
     "@homeQuickActionDms": {
         "description": "Home screen quick action that opens Direct Messages."
     },
-    "assistantNeedsLogin": "Pirmiausia atidarykite Fluxer ir prisijunkite.",
+    "assistantNeedsLogin": "Pirmiausia atidarykite Horizont ir prisijunkite.",
     "@assistantNeedsLogin": {
         "description": "Siri/Shortcuts result when the user is logged out."
     },
@@ -15290,7 +15290,7 @@
     "@assistantNotInVoice": {
         "description": "Siri/Shortcuts result when mute or leave runs with no live call."
     },
-    "assistantNotFound": "Fluxer to nerado.",
+    "assistantNotFound": "Horizont to nerado.",
     "@assistantNotFound": {
         "description": "Siri/Shortcuts result when a friend, channel, or community cannot be resolved."
     },
@@ -15298,7 +15298,7 @@
     "@assistantDmsDisabled": {
         "description": "Siri/Shortcuts result when DM actions are blocked by instance config."
     },
-    "assistantFailed": "Fluxer negalėjo to atlikti.",
+    "assistantFailed": "Horizont negalėjo to atlikti.",
     "@assistantFailed": {
         "description": "Siri/Shortcuts fallback when an assistant command fails."
     },
@@ -15315,7 +15315,7 @@
             }
         }
     },
-    "assistantOkOpened": "Atidaromas Fluxer.",
+    "assistantOkOpened": "Atidaromas Horizont.",
     "applicationsTitle": "Programos",
     "@applicationsTitle": {
         "description": "Title for the developer Applications settings tab."
@@ -16176,7 +16176,7 @@
     },
     "notificationsPushDeliveryRelayOff": "Išjungta",
     "@notificationsPushDeliveryRelayOff": {
-        "description": "Fluxer relay is required but not enabled for this device."
+        "description": "Horizont relay is required but not enabled for this device."
     },
     "appIconAndroidChangeConfirm": "Keisti piktogramą",
     "@appIconAndroidChangeConfirm": {
@@ -17647,7 +17647,7 @@
     },
     "storePlutoniumRestorePurchases": "Atkurti pirkinius",
     "@storePlutoniumRestorePurchases": {
-        "description": "Button on the iOS Plutonium store page that restores App Store subscriptions bought with the same Apple ID."
+        "description": "Button on the iOS Premium store page that restores App Store subscriptions bought with the same Apple ID."
     },
     "notificationsPushDeliveryProviderLabel": "Tiesioginių pranešimų teikėjas",
     "@notificationsPushDeliveryProviderLabel": {
@@ -17673,17 +17673,17 @@
     "@notificationsPushDeliveryGatewayLabel": {
         "description": "Label for the UnifiedPush gateway host on notification settings."
     },
-    "notificationsPushDeliveryRelayLabel": "Fluxer Push perdavimas",
+    "notificationsPushDeliveryRelayLabel": "Horizont Push perdavimas",
     "@notificationsPushDeliveryRelayLabel": {
-        "description": "Label for Fluxer Push relay status on notification settings."
+        "description": "Label for Horizont Push relay status on notification settings."
     },
     "notificationsPushDeliveryRelayInUse": "Naudojamas",
     "@notificationsPushDeliveryRelayInUse": {
-        "description": "Fluxer relay is active for this device."
+        "description": "Horizont relay is active for this device."
     },
     "notificationsPushDeliveryRelayNotUsed": "Nenaudojamas",
     "@notificationsPushDeliveryRelayNotUsed": {
-        "description": "This push provider does not use the Fluxer relay."
+        "description": "This push provider does not use the Horizont relay."
     },
     "appIconSectionDescriptionAndroid": "Pasirinkite, kuri piktograma rodoma pagrindiniame ekrane. Pakeitus piktogramą, programėlė paleidžiama iš naujo.",
     "@appIconSectionDescriptionAndroid": {
@@ -17693,7 +17693,7 @@
     "@appIconAndroidChangeTitle": {
         "description": "Title for the confirmation sheet before changing the app icon on Android."
     },
-    "appIconAndroidChangeDescription": "Fluxer bus paleista iš naujo, kad būtų pritaikyta nauja pagrindinio ekrano piktograma.",
+    "appIconAndroidChangeDescription": "Horizont bus paleista iš naujo, kad būtų pritaikyta nauja pagrindinio ekrano piktograma.",
     "@appIconAndroidChangeDescription": {
         "description": "Body for the confirmation sheet before changing the app icon on Android."
     },
@@ -17721,13 +17721,13 @@
     "@appIconOptionGreyscaleBrutalist": {
         "description": "App icon option for the greyscale brutalist alternate icon."
     },
-    "advancedCrashReportingSectionDescription": "Padėkite Fluxer taisyti šios programėlės klaidas bendrindami gedimų ir našumo duomenis. Pagal numatytuosius nustatymus tai išjungta.",
+    "advancedCrashReportingSectionDescription": "Padėkite Horizont taisyti šios programėlės klaidas bendrindami gedimų ir našumo duomenis. Pagal numatytuosius nustatymus tai išjungta.",
     "@advancedCrashReportingSectionDescription": {
-        "description": "Advanced settings section description for opt-in crash and performance reporting, which is off until the user turns it on. Keep the name Fluxer as is. Fluxer is the company that runs the error tracker."
+        "description": "Advanced settings section description for opt-in crash and performance reporting, which is off until the user turns it on. Keep the name Horizont as is. Horizont is the company that runs the error tracker."
     },
-    "advancedCrashReportingDescription": "Ataskaitos siunčiamos į Fluxer klaidų sekimo sistemą, net jei esate prisijungę prie kito egzemplioriaus. Jos susietos su atsitiktiniu šio įdiegimo ID, ir jose nėra jūsų paskyros ID, egzempliorių pavadinimų ar žinučių turinio.",
+    "advancedCrashReportingDescription": "Ataskaitos siunčiamos į Horizont klaidų sekimo sistemą, net jei esate prisijungę prie kito egzemplioriaus. Jos susietos su atsitiktiniu šio įdiegimo ID, ir jose nėra jūsų paskyros ID, egzempliorių pavadinimų ar žinučių turinio.",
     "@advancedCrashReportingDescription": {
-        "description": "Toggle description for crash and performance reporting. Reports always go to the error tracker run by Fluxer, the company, never to the instance the user is signed in to, and leave out instance names, IDs and message content. Keep the name Fluxer as is."
+        "description": "Toggle description for crash and performance reporting. Reports always go to the error tracker run by Horizont, the company, never to the instance the user is signed in to, and leave out instance names, IDs and message content. Keep the name Horizont as is."
     },
     "observabilityReportingConsentTitle": "Padėkite taisyti gedimus",
     "@observabilityReportingConsentTitle": {
@@ -17749,13 +17749,13 @@
     },
     "userSettingsGiveFeedback": "Pateikti atsiliepimą",
     "@userSettingsGiveFeedback": {
-        "description": "User settings navigation action to open the Fluxer feedback site."
+        "description": "User settings navigation action to open the Horizont feedback site."
     },
     "instanceInvalidDiscoveryResponse": "Nepavyko nuskaityti šio egzemplioriaus konfigūracijos. Patikrinkite adresą ir bandykite dar kartą.",
     "@instanceInvalidDiscoveryResponse": {
         "description": "Error when the instance discovery document cannot be parsed."
     },
-    "instanceOutdatedForClient": "Šis egzempliorius per senas šiai programėlei. Paprašykite {domain} administratoriaus atnaujinti Fluxer.",
+    "instanceOutdatedForClient": "Šis egzempliorius per senas šiai programėlei. Paprašykite {domain} administratoriaus atnaujinti Horizont.",
     "@instanceOutdatedForClient": {
         "description": "Error when the instance api_code_version is below what this client requires.",
         "placeholders": {
@@ -17764,7 +17764,7 @@
             }
         }
     },
-    "instanceRequiresNewerClient": "{domain} naudoja naujesnę Fluxer versiją nei ši programėlė. Atnaujinkite programėlę ir bandykite dar kartą.",
+    "instanceRequiresNewerClient": "{domain} naudoja naujesnę Horizont versiją nei ši programėlė. Atnaujinkite programėlę ir bandykite dar kartą.",
     "@instanceRequiresNewerClient": {
         "description": "Error when the instance speaks a protocol generation this client does not support.",
         "placeholders": {
@@ -18421,7 +18421,7 @@
     "@animatedImageUseStatic": {
         "description": "Body of the dialog shown when an animated image can't be used on this account."
     },
-    "gatewayOfflineToast": "Esate neprisijungę prie interneto. Fluxer vėl prisijungs, kai ryšys atsiras.",
+    "gatewayOfflineToast": "Esate neprisijungę prie interneto. Horizont vėl prisijungs, kai ryšys atsiras.",
     "@gatewayOfflineToast": {
         "description": "Banner shown instead of the reconnecting message when the device has no network connection. The app keeps showing cached content and reconnects on its own."
     },
@@ -18643,9 +18643,9 @@
     "@stickerPickerNoResultsBody": {
         "description": "Body shown in the sticker picker when the search matches nothing."
     },
-    "stickerPlutoniumUpsellText": "Atrakinkite {stickerCount} iš {communityCount} su Plutonium.",
+    "stickerPlutoniumUpsellText": "Atrakinkite {stickerCount} iš {communityCount} su Premium.",
     "@stickerPlutoniumUpsellText": {
-        "description": "Upsell banner text in the sticker picker for users without Plutonium. {stickerCount} is a sticker count label and {communityCount} is a community count label.",
+        "description": "Upsell banner text in the sticker picker for users without Premium. {stickerCount} is a sticker count label and {communityCount} is a community count label.",
         "placeholders": {
             "stickerCount": {
                 "type": "String"
@@ -18745,9 +18745,9 @@
     "@operatorPassHideCount": {
         "description": "Switch to hide Operator Pass count on the badge."
     },
-    "plutoniumNotSoldHere": "Šioje programėlės versijoje Plutonium įsigyti negalima.",
+    "plutoniumNotSoldHere": "Šioje programėlės versijoje Premium įsigyti negalima.",
     "@plutoniumNotSoldHere": {
-        "description": "Body of the sheet shown when someone taps a Plutonium upsell in a build that does not sell Plutonium, and the message on the Plutonium page when purchases are off in this build."
+        "description": "Body of the sheet shown when someone taps a Premium upsell in a build that does not sell Premium, and the message on the Premium page when purchases are off in this build."
     },
     "sudoEmailCodeSend": "Atsiųsti kodą el. paštu",
     "@sudoEmailCodeSend": {
@@ -18845,13 +18845,13 @@
     "@dangerZoneDeleteNowConfirmBody": {
         "description": "Body of the confirmation sheet after tapping \"Delete now\"."
     },
-    "dangerZoneDeleteAppStoreBilling": "Jūsų Plutonium prenumeratą apmokestina Apple. Ištrynus paskyrą, ji neatšaukiama, todėl pirmiausia ją atšaukite App Store.",
+    "dangerZoneDeleteAppStoreBilling": "Jūsų Premium prenumeratą apmokestina Apple. Ištrynus paskyrą, ji neatšaukiama, todėl pirmiausia ją atšaukite App Store.",
     "@dangerZoneDeleteAppStoreBilling": {
-        "description": "Notice in the delete account sheet when the Plutonium subscription was bought in the App Store."
+        "description": "Notice in the delete account sheet when the Premium subscription was bought in the App Store."
     },
-    "dangerZoneDeleteGooglePlayBilling": "Jūsų Plutonium prenumeratą apmokestina Google Play. Ištrynus paskyrą, ji neatšaukiama, todėl pirmiausia ją atšaukite Google Play.",
+    "dangerZoneDeleteGooglePlayBilling": "Jūsų Premium prenumeratą apmokestina Google Play. Ištrynus paskyrą, ji neatšaukiama, todėl pirmiausia ją atšaukite Google Play.",
     "@dangerZoneDeleteGooglePlayBilling": {
-        "description": "Notice in the delete account sheet when the Plutonium subscription was bought in Google Play."
+        "description": "Notice in the delete account sheet when the Premium subscription was bought in Google Play."
     },
     "dangerZoneDeleteOwnsCommunitiesList": "Esate šių bendruomenių savininkas. Prieš ištrindami paskyrą, kiekvieną jų ištrinkite arba perduokite kitam nariui.",
     "@dangerZoneDeleteOwnsCommunitiesList": {
@@ -18873,7 +18873,7 @@
     "@matureMediaMinorLockedLabel": {
         "description": "Shown on blurred sensitive media when the account belongs to a minor, in place of the reveal button."
     },
-    "matureContentAppLockedBody": "18+ turinys iPhone ir iPad įrenginiuose išjungtas. Norėdami čia peržiūrėti 18+ pažymėtas bendruomenes ir kanalus, atidarykite Fluxer žiniatinklyje arba kompiuteryje, nustatymuose eikite į „Privatumas“ ir įjunkite „Leisti 18+ turinį iPhone ir iPad įrenginiuose“.",
+    "matureContentAppLockedBody": "18+ turinys iPhone ir iPad įrenginiuose išjungtas. Norėdami čia peržiūrėti 18+ pažymėtas bendruomenes ir kanalus, atidarykite Horizont žiniatinklyje arba kompiuteryje, nustatymuose eikite į „Privatumas“ ir įjunkite „Leisti 18+ turinį iPhone ir iPad įrenginiuose“.",
     "@matureContentAppLockedBody": {
         "description": "Body of the gate shown in place of an 18+ community or channel in the iOS app when the account has not allowed 18+ content on the web. The quoted labels must match the web app's Privacy tab and switch."
     },
@@ -18881,15 +18881,15 @@
     "@matureMessageHiddenPreview": {
         "description": "Shown instead of a message preview in the inbox, mentions, saved messages and the DM list when 18+ content is not available to the account or device."
     },
-    "ageRangeUnderMinimumTitle": "Fluxer šiai paskyrai nepasiekiamas",
+    "ageRangeUnderMinimumTitle": "Horizont šiai paskyrai nepasiekiamas",
     "@ageRangeUnderMinimumTitle": {
         "description": "Title of the full-screen page shown on iPhone and iPad when the age range shared by the Apple Account is under 13."
     },
-    "ageRangeUnderMinimumBody": "Jūsų Apple Account bendrinamas amžiaus intervalas yra mažesnis nei 13 metų. Fluxer skirtas tik 13 metų ir vyresniems asmenims.",
+    "ageRangeUnderMinimumBody": "Jūsų Apple Account bendrinamas amžiaus intervalas yra mažesnis nei 13 metų. Horizont skirtas tik 13 metų ir vyresniems asmenims.",
     "@ageRangeUnderMinimumBody": {
         "description": "Body of the full-screen page shown on iPhone and iPad when the age range shared by the Apple Account is under 13."
     },
-    "sensitiveContentAppLockedHint": "Norėdami čia pasirinkti „Rodyti“, atidarykite Fluxer žiniatinklyje arba kompiuteryje, nustatymuose eikite į „Privatumas“ ir įjunkite „Leisti 18+ turinį iPhone ir iPad įrenginiuose“.",
+    "sensitiveContentAppLockedHint": "Norėdami čia pasirinkti „Rodyti“, atidarykite Horizont žiniatinklyje arba kompiuteryje, nustatymuose eikite į „Privatumas“ ir įjunkite „Leisti 18+ turinį iPhone ir iPad įrenginiuose“.",
     "@sensitiveContentAppLockedHint": {
         "description": "Hint under the sensitive content settings in the iOS app when the account has not allowed 18+ content on the web. The quoted labels must match the web app's labels."
     },
@@ -19016,49 +19016,49 @@
     "storePlutoniumManageHeading": "Jūsų prenumerata",
     "storePlutoniumAppleEula": "Standartinės Apple naudojimo sąlygos (EULA)",
     "@storePlutoniumAppleEula": {
-        "description": "Link under the iOS Plutonium buttons to Apple's standard end user licence agreement."
+        "description": "Link under the iOS Premium buttons to Apple's standard end user licence agreement."
     },
-    "storePlutoniumRestoreDone": "Jūsų Plutonium prenumerata atkurta.",
+    "storePlutoniumRestoreDone": "Jūsų Premium prenumerata atkurta.",
     "@storePlutoniumRestoreDone": {
-        "description": "Toast after \"Restore purchases\" on the iOS Plutonium page found and restored a subscription."
+        "description": "Toast after \"Restore purchases\" on the iOS Premium page found and restored a subscription."
     },
-    "storePlutoniumRestoreNothing": "Šiai Apple Account nėra Plutonium prenumeratos, kurią būtų galima atkurti.",
+    "storePlutoniumRestoreNothing": "Šiai Apple Account nėra Premium prenumeratos, kurią būtų galima atkurti.",
     "@storePlutoniumRestoreNothing": {
-        "description": "Toast after \"Restore purchases\" on the iOS Plutonium page found nothing to restore."
+        "description": "Toast after \"Restore purchases\" on the iOS Premium page found nothing to restore."
     },
     "storePlutoniumRestoreFailed": "Nepavyko atkurti pirkinių. Bandykite dar kartą po akimirkos.",
     "@storePlutoniumRestoreFailed": {
-        "description": "Toast when \"Restore purchases\" on the iOS Plutonium page failed."
+        "description": "Toast when \"Restore purchases\" on the iOS Premium page failed."
     },
-    "storePlutoniumOwnedByOtherAccount": "Šiame įrenginyje naudojama Apple Account jau moka už Plutonium kitai Fluxer paskyrai.",
+    "storePlutoniumOwnedByOtherAccount": "Šiame įrenginyje naudojama Apple Account jau moka už Premium kitai Horizont paskyrai.",
     "@storePlutoniumOwnedByOtherAccount": {
-        "description": "Shown on the iOS Plutonium page when the App Store subscription on this device belongs to another Fluxer account."
+        "description": "Shown on the iOS Premium page when the App Store subscription on this device belongs to another Horizont account."
     },
-    "storePlutoniumClaimFailedTitle": "Plutonium nepridėtas",
+    "storePlutoniumClaimFailedTitle": "Premium nepridėtas",
     "@storePlutoniumClaimFailedTitle": {
-        "description": "Title of the dialog shown when the App Store confirmed a purchase but the server refused to add Plutonium."
+        "description": "Title of the dialog shown when the App Store confirmed a purchase but the server refused to add Premium."
     },
-    "storePlutoniumClaimFailedBody": "App Store patvirtino jūsų pirkinį, bet Plutonium nepavyko pridėti prie šios paskyros. Bakstelėkite „Atkurti pirkinius“, kad bandytumėte dar kartą, arba susisiekite su pagalbos tarnyba, jei vis tiek neveikia.",
+    "storePlutoniumClaimFailedBody": "App Store patvirtino jūsų pirkinį, bet Premium nepavyko pridėti prie šios paskyros. Bakstelėkite „Atkurti pirkinius“, kad bandytumėte dar kartą, arba susisiekite su pagalbos tarnyba, jei vis tiek neveikia.",
     "@storePlutoniumClaimFailedBody": {
-        "description": "Body of the dialog shown when the App Store confirmed a purchase but the server refused to add Plutonium."
+        "description": "Body of the dialog shown when the App Store confirmed a purchase but the server refused to add Premium."
     },
-    "storePlutoniumApprovalPending": "Jūsų pirkinys laukia patvirtinimo. Plutonium bus pridėtas prie jūsų paskyros, kai pirkinys bus patvirtintas.",
+    "storePlutoniumApprovalPending": "Jūsų pirkinys laukia patvirtinimo. Premium bus pridėtas prie jūsų paskyros, kai pirkinys bus patvirtintas.",
     "@storePlutoniumApprovalPending": {
-        "description": "Status line on the Plutonium page while a purchase waits for approval, for example Ask to Buy."
+        "description": "Status line on the Premium page while a purchase waits for approval, for example Ask to Buy."
     },
-    "storePlutoniumLoadFailed": "Nepavyko įkelti Plutonium planų. Patikrinkite ryšį ir bandykite dar kartą.",
+    "storePlutoniumLoadFailed": "Nepavyko įkelti Premium planų. Patikrinkite ryšį ir bandykite dar kartą.",
     "@storePlutoniumLoadFailed": {
-        "description": "Message on the Plutonium page when the plans failed to load."
+        "description": "Message on the Premium page when the plans failed to load."
     },
     "storePlutoniumRetry": "Bandyti dar kartą",
     "@storePlutoniumRetry": {
-        "description": "Button on the Plutonium page that loads the plans again after a failure."
+        "description": "Button on the Premium page that loads the plans again after a failure."
     },
-    "observabilityReportingConsentSubtitle": "Fluxer netikėtai užsidarė. Išsiuntę gedimo ataskaitą padėsite mums greičiau rasti ir ištaisyti problemą.",
+    "observabilityReportingConsentSubtitle": "Horizont netikėtai užsidarė. Išsiuntę gedimo ataskaitą padėsite mums greičiau rasti ir ištaisyti problemą.",
     "@observabilityReportingConsentSubtitle": {
-        "description": "Subtitle on the post-crash crash reporting opt-in sheet. Keep the name Fluxer as is."
+        "description": "Subtitle on the post-crash crash reporting opt-in sheet. Keep the name Horizont as is."
     },
-    "observabilityReportingConsentBody": "Ataskaitose yra gedimų žurnalai, klaidos, našumo duomenys, tinklo užklausų trukmės ir ekranai bei bakstelėjimai, po kurių kilo problema. Jie susiejami su atsitiktiniu šio įdiegimo ID. Ataskaitose niekada nebūna žinučių turinio, ir jos siunčiamos tik į paties Fluxer klaidų sekimo sistemą. Tai galite bet kada išjungti.",
+    "observabilityReportingConsentBody": "Ataskaitose yra gedimų žurnalai, klaidos, našumo duomenys, tinklo užklausų trukmės ir ekranai bei bakstelėjimai, po kurių kilo problema. Jie susiejami su atsitiktiniu šio įdiegimo ID. Ataskaitose niekada nebūna žinučių turinio, ir jos siunčiamos tik į paties Horizont klaidų sekimo sistemą. Tai galite bet kada išjungti.",
     "@observabilityReportingConsentBody": {
         "description": "Body copy on the post-crash crash reporting opt-in sheet explaining what is collected."
     },
@@ -19109,7 +19109,7 @@
     "@userSettingsNavHelp": {
         "description": "User settings navigation item that opens the help center on the official instance."
     },
-    "instanceInsecureConnection": "{domain} nenaudoja saugaus ryšio (https). Fluxer per http jungiasi tik prie instancijų jūsų vietiniame tinkle.",
+    "instanceInsecureConnection": "{domain} nenaudoja saugaus ryšio (https). Horizont per http jungiasi tik prie instancijų jūsų vietiniame tinkle.",
     "@instanceInsecureConnection": {
         "description": "Error when adding an instance whose address uses http on the public internet. domain is the instance address.",
         "placeholders": {
@@ -19418,7 +19418,7 @@
     },
     "notificationChannelDescription": "Žinutės ir įspėjimai",
     "@notificationChannelDescription": {
-        "description": "Description shown for Fluxer notification channels in Android settings."
+        "description": "Description shown for Horizont notification channels in Android settings."
     },
     "notificationNewMessageFallback": "Nauja žinutė",
     "@notificationNewMessageFallback": {

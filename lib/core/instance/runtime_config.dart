@@ -73,8 +73,8 @@ class InstanceRuntimeConfig {
 
   static const InstanceRuntimeConfig defaults = InstanceRuntimeConfig(
     productName: InstanceConstants.defaultProductName,
-    selfHosted: false,
-    stripeEnabled: true,
+    selfHosted: true,
+    stripeEnabled: false,
     emailsEnabled: true,
     voiceEnabled: true,
     presignedAttachmentUploads: true,

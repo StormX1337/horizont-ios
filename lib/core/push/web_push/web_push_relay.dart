@@ -1,4 +1,4 @@
-const String kPushRelayOrigin = 'https://push.fluxer.com';
+const String kPushRelayOrigin = 'https://chat.horizontmc.eu';
 
 const String kPushRelayNoticeUrl = 'https://fluxer.com/push-relay';
 

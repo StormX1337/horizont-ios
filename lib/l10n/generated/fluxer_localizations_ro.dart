@@ -90,14 +90,14 @@ class FluxerLocalizationsRo extends FluxerLocalizations {
 
   @override
   String get instanceUnavailableBody =>
-      'Fluxer keeps trying to reconnect. In the meantime, you can switch to an account on another instance.';
+      'Horizont keeps trying to reconnect. In the meantime, you can switch to an account on another instance.';
 
   @override
   String get instanceMaintenanceTitle => 'Down for maintenance';
 
   @override
   String instanceMaintenanceBody(String domain) {
-    return '$domain is undergoing maintenance. Fluxer reconnects on its own once it\'s back.';
+    return '$domain is undergoing maintenance. Horizont reconnects on its own once it\'s back.';
   }
 
   @override
@@ -119,7 +119,7 @@ class FluxerLocalizationsRo extends FluxerLocalizations {
 
   @override
   String get gatewayOfflineToast =>
-      'Ești offline. Fluxer se reconectează când revii online.';
+      'Ești offline. Horizont se reconectează când revii online.';
 
   @override
   String get sessionExpiredToast =>
@@ -1382,7 +1382,7 @@ class FluxerLocalizationsRo extends FluxerLocalizations {
 
   @override
   String get giftVisionaryCannotRedeemMessage =>
-      'Conturile Visionary nu pot revendica cadouri Plutonium. Copiază linkul pentru a-l trimite unui prieten.';
+      'Conturile Visionary nu pot revendica cadouri Premium. Copiază linkul pentru a-l trimite unui prieten.';
 
   @override
   String get giftCopyLink => 'Copiază linkul cadoului';
@@ -1956,7 +1956,7 @@ class FluxerLocalizationsRo extends FluxerLocalizations {
 
   @override
   String emojiPlutoniumUpsellText(String emojiCount, String communityCount) {
-    return 'Deblochează $emojiCount din $communityCount cu Plutonium.';
+    return 'Deblochează $emojiCount din $communityCount cu Premium.';
   }
 
   @override
@@ -2013,7 +2013,7 @@ class FluxerLocalizationsRo extends FluxerLocalizations {
     String stickerCount,
     String communityCount,
   ) {
-    return 'Deblochează $stickerCount din $communityCount cu Plutonium.';
+    return 'Deblochează $stickerCount din $communityCount cu Premium.';
   }
 
   @override
@@ -2114,11 +2114,11 @@ class FluxerLocalizationsRo extends FluxerLocalizations {
 
   @override
   String get animatedAvatarsRequirePlutonium =>
-      'Avatarurile animate necesită Plutonium';
+      'Avatarurile animate necesită Premium';
 
   @override
   String get animatedBannersRequirePlutonium =>
-      'Banner-ele animate necesită Plutonium';
+      'Banner-ele animate necesită Premium';
 
   @override
   String get animatedAvifNotSupported => 'AVIF animat nu este acceptat';
@@ -2191,23 +2191,23 @@ class FluxerLocalizationsRo extends FluxerLocalizations {
 
   @override
   String customTagTemporaryBodyWithDate(String date) {
-    return 'Eticheta personalizată de 4 cifre este disponibilă doar cât timp abonamentul tău Plutonium este activ. Când abonamentul tău expiră pe $date, eticheta ta va reveni la un număr atribuit aleatoriu, după o perioadă de grație de 3 zile.';
+    return 'Eticheta personalizată de 4 cifre este disponibilă doar cât timp abonamentul tău Premium este activ. Când abonamentul tău expiră pe $date, eticheta ta va reveni la un număr atribuit aleatoriu, după o perioadă de grație de 3 zile.';
   }
 
   @override
   String get customTagTemporaryBody =>
-      'Eticheta ta personalizată de 4 cifre este disponibilă doar cât timp abonamentul tău Plutonium este activ. Când abonamentul tău expiră, eticheta ta va reveni la un număr atribuit aleatoriu după o perioadă de grație de 3 zile.';
+      'Eticheta ta personalizată de 4 cifre este disponibilă doar cât timp abonamentul tău Premium este activ. Când abonamentul tău expiră, eticheta ta va reveni la un număr atribuit aleatoriu după o perioadă de grație de 3 zile.';
 
   @override
   String get iUnderstandContinue => 'Am înțeles, continuă';
 
   @override
   String get premiumWarningPendingDiscriminator =>
-      'Dacă salvezi acest nume de utilizator, eticheta ta personalizată de 4 cifre va reveni la un număr aleatoriu când abonamentul tău Plutonium se va încheia. Dacă abonamentul tău nu se reînnoiește, vei avea o perioadă de grație de 3 zile înainte ca eticheta să se schimbe.';
+      'Dacă salvezi acest nume de utilizator, eticheta ta personalizată de 4 cifre va reveni la un număr aleatoriu când abonamentul tău Premium se va încheia. Dacă abonamentul tău nu se reînnoiește, vei avea o perioadă de grație de 3 zile înainte ca eticheta să se schimbe.';
 
   @override
   String premiumWarningActiveDiscriminator(String discriminator) {
-    return 'Eticheta ta personalizată de 4 cifre (#$discriminator) este activă cât timp abonamentul tău Plutonium este activ. Dacă abonamentul tău se încheie sau nu se reînnoiește după o perioadă de grație de 3 zile, eticheta ta va reveni la un număr aleatoriu.';
+    return 'Eticheta ta personalizată de 4 cifre (#$discriminator) este activă cât timp abonamentul tău Premium este activ. Dacă abonamentul tău se încheie sau nu se reînnoiește după o perioadă de grație de 3 zile, eticheta ta va reveni la un număr aleatoriu.';
   }
 
   @override
@@ -2243,7 +2243,7 @@ class FluxerLocalizationsRo extends FluxerLocalizations {
 
   @override
   String customizeTagWithPlutoniumTooltip(String discriminator) {
-    return 'Personalizează-ți eticheta cu 4 cifre (#$discriminator) după bunul plac cu Plutonium';
+    return 'Personalizează-ți eticheta cu 4 cifre (#$discriminator) după bunul plac cu Premium';
   }
 
   @override
@@ -2252,7 +2252,7 @@ class FluxerLocalizationsRo extends FluxerLocalizations {
 
   @override
   String customTagSubscriptionWarning(String discriminator) {
-    return 'Eticheta ta personalizată (#$discriminator) este legată de abonamentul tău Plutonium și va reveni la o etichetă aleatorie dacă expiră.';
+    return 'Eticheta ta personalizată (#$discriminator) este legată de abonamentul tău Premium și va reveni la o etichetă aleatorie dacă expiră.';
   }
 
   @override
@@ -2351,31 +2351,30 @@ class FluxerLocalizationsRo extends FluxerLocalizations {
       'Apare doar când insigna ta Visionary este vizibilă și nu este mascată ca abonament.';
 
   @override
-  String get plutoniumBadgePrivacyTitle =>
-      'Confidențialitate insignă Plutonium';
+  String get plutoniumBadgePrivacyTitle => 'Confidențialitate insignă Premium';
 
   @override
   String get plutoniumBadgePrivacyDescription =>
-      'Controlează cum este afișată insigna ta Plutonium altora';
+      'Controlează cum este afișată insigna ta Premium altora';
 
   @override
-  String get hidePlutoniumBadgeLabel => 'Ascunde complet insigna Plutonium';
+  String get hidePlutoniumBadgeLabel => 'Ascunde complet insigna Premium';
 
   @override
   String get hidePlutoniumBadgeDescription =>
-      'Ascunde complet insigna ta Plutonium de alți utilizatori';
+      'Ascunde complet insigna ta Premium de alți utilizatori';
 
   @override
-  String get hidePlutoniumPurchaseDate => 'Ascunde data achiziției Plutonium';
+  String get hidePlutoniumPurchaseDate => 'Ascunde data achiziției Premium';
 
   @override
   String hidePlutoniumPurchaseDateWithDate(String date) {
-    return 'Ascunde data achiziției Plutonium ($date)';
+    return 'Ascunde data achiziției Premium ($date)';
   }
 
   @override
   String get hidePurchaseDateDescription =>
-      'Elimină data primei achiziții de Plutonium de pe ecusonul tău';
+      'Elimină data primei achiziții de Premium de pe ecusonul tău';
 
   @override
   String get maskVisionaryAsSubscription => 'Maschează Visionary ca abonament';
@@ -2417,21 +2416,21 @@ class FluxerLocalizationsRo extends FluxerLocalizations {
 
   @override
   String get avatarDescriptionNonPremium =>
-      'JPEG, PNG, WebP. Maxim 10 MB. Recomandat: 512×512 px. Avatarele animate (GIF) necesită Plutonium.';
+      'JPEG, PNG, WebP. Maxim 10 MB. Recomandat: 512×512 px. Avatarele animate (GIF) necesită Premium.';
 
   @override
   String get bannerPlutoniumUpsell =>
       'Personalizează-ți profilul cu o imagine statică sau animată pentru banner, ca să iasă în evidență.';
 
   @override
-  String get getPlutonium => 'Obține Plutonium';
+  String get getPlutonium => 'Obține Premium';
 
   @override
-  String get plutoniumNotAvailableTitle => 'Plutonium';
+  String get plutoniumNotAvailableTitle => 'Premium';
 
   @override
   String get plutoniumNotSoldHere =>
-      'Plutonium nu poate fi cumpărat în această versiune a aplicației.';
+      'Premium nu poate fi cumpărat în această versiune a aplicației.';
 
   @override
   String get profilePreviewLabel => 'Previzualizare';
@@ -2469,7 +2468,7 @@ class FluxerLocalizationsRo extends FluxerLocalizations {
 
   @override
   String get perGuildPremiumUpsellText =>
-      'Personalizarea bannerului, culorii de accent și a biografiei pentru comunități individuale necesită Plutonium. Pseudonimul, avatarul și pronumele din comunitate sunt gratuite pentru toată lumea. Avatarurile animate necesită Plutonium.';
+      'Personalizarea bannerului, culorii de accent și a biografiei pentru comunități individuale necesită Premium. Pseudonimul, avatarul și pronumele din comunitate sunt gratuite pentru toată lumea. Avatarurile animate necesită Premium.';
 
   @override
   String get avatarModeInherit => 'Folosește profilul global';
@@ -2939,11 +2938,11 @@ class FluxerLocalizationsRo extends FluxerLocalizations {
 
   @override
   String get dangerZoneDeleteAppStoreBilling =>
-      'Abonamentul tău Plutonium este facturat de Apple. Ștergerea contului nu îl anulează, așa că anulează-l mai întâi în App Store.';
+      'Abonamentul tău Premium este facturat de Apple. Ștergerea contului nu îl anulează, așa că anulează-l mai întâi în App Store.';
 
   @override
   String get dangerZoneDeleteGooglePlayBilling =>
-      'Abonamentul tău Plutonium este facturat de Google Play. Ștergerea contului nu îl anulează, așa că anulează-l mai întâi în Google Play.';
+      'Abonamentul tău Premium este facturat de Google Play. Ștergerea contului nu îl anulează, așa că anulează-l mai întâi în Google Play.';
 
   @override
   String get dangerZoneDisableConfirmDescription =>
@@ -4742,30 +4741,30 @@ class FluxerLocalizationsRo extends FluxerLocalizations {
 
   @override
   String get matureContentAppLockedBody =>
-      'Conținutul 18+ este dezactivat pe iPhone și iPad. Pentru a vedea aici comunitățile și canalele marcate 18+, deschide Fluxer pe web sau pe desktop, mergi la „Confidențialitate” în setări și activează „Permite conținut 18+ pe iPhone și iPad”.';
+      'Conținutul 18+ este dezactivat pe iPhone și iPad. Pentru a vedea aici comunitățile și canalele marcate 18+, deschide Horizont pe web sau pe desktop, mergi la „Confidențialitate” în setări și activează „Permite conținut 18+ pe iPhone și iPad”.';
 
   @override
   String get matureMessageHiddenPreview => 'Mesaj într-un canal 18+';
 
   @override
   String get ageRangeUnderMinimumTitle =>
-      'Fluxer nu este disponibil pentru acest cont';
+      'Horizont nu este disponibil pentru acest cont';
 
   @override
   String get ageRangeUnderMinimumBody =>
-      'Intervalul de vârstă partajat de Apple Account este sub 13 ani. Fluxer este doar pentru persoane de 13 ani sau mai mult.';
+      'Intervalul de vârstă partajat de Apple Account este sub 13 ani. Horizont este doar pentru persoane de 13 ani sau mai mult.';
 
   @override
   String get ageRangeUnderMinimumBodyGoogle =>
-      'The age range shared by your Google Account is under 13. Fluxer is only for people aged 13 and over.';
+      'The age range shared by your Google Account is under 13. Horizont is only for people aged 13 and over.';
 
   @override
   String get ageRangeUnlockUnderAdult =>
-      'Mature content stays off because the age range on your Apple Account is under 18. The age range stays on this device and isn\'t sent to Fluxer.';
+      'Mature content stays off because the age range on your Apple Account is under 18. The age range stays on this device and isn\'t sent to Horizont.';
 
   @override
   String get ageRangeUnlockUnderAdultGoogle =>
-      'Mature content stays off because the age range on your Google Account is under 18. The age range stays on this device and isn\'t sent to Fluxer.';
+      'Mature content stays off because the age range on your Google Account is under 18. The age range stays on this device and isn\'t sent to Horizont.';
 
   @override
   String get matureMediaBlurSkipTitle =>
@@ -4773,11 +4772,11 @@ class FluxerLocalizationsRo extends FluxerLocalizations {
 
   @override
   String get matureMediaBlurSkipBody =>
-      'In some countries, images and videos in 18+ channels start blurred and you tap each one to show it. To skip the tapping, you can share the age range on your Apple Account. Fluxer only gets the age range if it\'s 18 or over. An age range under 18 stays on this device.';
+      'In some countries, images and videos in 18+ channels start blurred and you tap each one to show it. To skip the tapping, you can share the age range on your Apple Account. Horizont only gets the age range if it\'s 18 or over. An age range under 18 stays on this device.';
 
   @override
   String get matureMediaBlurSkipBodyGoogle =>
-      'In some countries, images and videos in 18+ channels start blurred and you tap each one to show it. To skip the tapping, you can share the age range on your Google Account. Fluxer only gets the age range if it\'s 18 or over. An age range under 18 stays on this device.';
+      'In some countries, images and videos in 18+ channels start blurred and you tap each one to show it. To skip the tapping, you can share the age range on your Google Account. Horizont only gets the age range if it\'s 18 or over. An age range under 18 stays on this device.';
 
   @override
   String get matureMediaBlurSkipHelpLink => 'Learn more about 18+ content';
@@ -4787,15 +4786,15 @@ class FluxerLocalizationsRo extends FluxerLocalizations {
 
   @override
   String get matureMediaBlurSkipFailed =>
-      'Fluxer couldn\'t use your age range. Please try again later.';
+      'Horizont couldn\'t use your age range. Please try again later.';
 
   @override
   String get matureMediaBlurSkipSourceNotVerified =>
-      'Google hasn\'t verified the age on your Google Account, so Fluxer can\'t use it to skip the blur. You can still tap each image or video to show it.';
+      'Google hasn\'t verified the age on your Google Account, so Horizont can\'t use it to skip the blur. You can still tap each image or video to show it.';
 
   @override
   String get matureMediaBlurSkipInstallFromPlayHint =>
-      'Sharing the age range on your Google Account needs the copy of Fluxer from Google Play.';
+      'Sharing the age range on your Google Account needs the copy of Horizont from Google Play.';
 
   @override
   String get matureMediaBlurSkipFinishInPlayHint =>
@@ -4818,11 +4817,11 @@ class FluxerLocalizationsRo extends FluxerLocalizations {
 
   @override
   String get ageRangeUnlockDeviceNotTrusted =>
-      'Google Play couldn\'t confirm this device, so Fluxer can\'t use an age range from it. This can happen on devices that aren\'t Play Protect certified.';
+      'Google Play couldn\'t confirm this device, so Horizont can\'t use an age range from it. This can happen on devices that aren\'t Play Protect certified.';
 
   @override
   String get ageRangeUnlockDateOfBirthRequired =>
-      'Your account needs a date of birth before Fluxer can use your age range.';
+      'Your account needs a date of birth before Horizont can use your age range.';
 
   @override
   String get matureContentProceedButton => 'Continuă';
@@ -4859,7 +4858,7 @@ class FluxerLocalizationsRo extends FluxerLocalizations {
 
   @override
   String get sensitiveContentAppLockedHint =>
-      'Pentru a alege „Afișare” aici, deschide Fluxer pe web sau pe desktop, mergi la „Confidențialitate” în setări și activează „Permite conținut 18+ pe iPhone și iPad”.';
+      'Pentru a alege „Afișare” aici, deschide Horizont pe web sau pe desktop, mergi la „Confidențialitate” în setări și activează „Permite conținut 18+ pe iPhone și iPad”.';
 
   @override
   String chatUploadingAttachmentsSummary(int count) {
@@ -5065,7 +5064,7 @@ class FluxerLocalizationsRo extends FluxerLocalizations {
   String get connectionRemoveFailed => 'Nu am putut elimina conexiunea';
 
   @override
-  String get connectionTokenSavedToast => 'Fluxer-verification salvat';
+  String get connectionTokenSavedToast => 'Horizont-verification salvat';
 
   @override
   String get connectionTokenSaveFailedToast => 'Nu am putut salva fișierul';
@@ -10314,7 +10313,7 @@ class FluxerLocalizationsRo extends FluxerLocalizations {
   String get userSettingsNavSecurityLogin => 'Securitate și autentificare';
 
   @override
-  String get userSettingsNavFluxerPlutonium => 'Fluxer Plutonium';
+  String get userSettingsNavFluxerPlutonium => 'Premium';
 
   @override
   String get userSettingsNavGiftsAndCodes => 'Cadouri';
@@ -10324,14 +10323,14 @@ class FluxerLocalizationsRo extends FluxerLocalizations {
 
   @override
   String get giftSettingsClaimAccountDescription =>
-      'Revendică-ți contul pentru a răscumpăra sau gestiona codurile cadou Plutonium.';
+      'Revendică-ți contul pentru a răscumpăra sau gestiona codurile cadou Premium.';
 
   @override
   String get giftSettingsRedeemTitle => 'Valorifică un cadou';
 
   @override
   String get giftSettingsRedeemDescription =>
-      'Introdu un cod cadou pentru a răscumpăra Plutonium pentru contul tău.';
+      'Introdu un cod cadou pentru a răscumpăra Premium pentru contul tău.';
 
   @override
   String get giftSettingsRedeemPlaceholder => 'Introdu codul cadou…';
@@ -10341,24 +10340,24 @@ class FluxerLocalizationsRo extends FluxerLocalizations {
 
   @override
   String get giftSettingsRedeemSuccess =>
-      'Cadou răscumpărat cu succes. Bucură-te de Plutonium.';
+      'Cadou răscumpărat cu succes. Bucură-te de Premium.';
 
   @override
   String get giftSettingsPurchasedTitle => 'Cadouri cumpărate';
 
   @override
   String get giftSettingsPurchasedDescription =>
-      'Gestionează codurile cadou Plutonium pe care le-ai achiziționat. Distribuie URL-ul cadoului cu cineva drag sau valorifică-l pentru tine!';
+      'Gestionează codurile cadou Premium pe care le-ai achiziționat. Distribuie URL-ul cadoului cu cineva drag sau valorifică-l pentru tine!';
 
   @override
   String get giftSettingsEmptyTitle => 'Încă niciun cadou';
 
   @override
   String get giftSettingsEmptyDescription =>
-      'Cumpără un cadou Plutonium din fila Plutonium pentru a-l împărtăși cu prietenii.';
+      'Cumpără un cadou Premium din fila Premium pentru a-l împărtăși cu prietenii.';
 
   @override
-  String get giftSettingsGoToPlutonium => 'Mergi la Plutonium';
+  String get giftSettingsGoToPlutonium => 'Mergi la Premium';
 
   @override
   String get giftSettingsLoadFailedTitle =>
@@ -10924,10 +10923,10 @@ class FluxerLocalizationsRo extends FluxerLocalizations {
 
   @override
   String get premiumScrollPrompt =>
-      'Derulează în jos pentru a vedea toate beneficiile incluse cu Plutonium';
+      'Derulează în jos pentru a vedea toate beneficiile incluse cu Premium';
 
   @override
-  String get premiumFreeVsPlutonium => 'Gratuit vs Plutonium';
+  String get premiumFreeVsPlutonium => 'Gratuit vs Premium';
 
   @override
   String get premiumFreeColumn => 'Gratuit';
@@ -11041,7 +11040,7 @@ class FluxerLocalizationsRo extends FluxerLocalizations {
 
   @override
   String get premiumGiftGraceEnded =>
-      'Timpul tău cadou s-a încheiat. Abonează-te pentru a păstra Plutonium.';
+      'Timpul tău cadou s-a încheiat. Abonează-te pentru a păstra Premium.';
 
   @override
   String get premiumGiftTimeAddedAfterSubscription =>
@@ -11085,7 +11084,7 @@ class FluxerLocalizationsRo extends FluxerLocalizations {
 
   @override
   String get premiumCompletePaymentBody =>
-      'Acum vei fi redirecționat către Stripe pentru a finaliza plata. Revino la Fluxer după ce ai terminat.';
+      'Acum vei fi redirecționat către Stripe pentru a finaliza plata. Revino la Horizont după ce ai terminat.';
 
   @override
   String get premiumChoosePaymentMethodTitle => 'Alege metoda de plată';
@@ -11127,7 +11126,7 @@ class FluxerLocalizationsRo extends FluxerLocalizations {
 
   @override
   String get premiumExistingSubscriptionBody =>
-      'Am găsit un abonament Fluxer Plutonium existent pentru acest cont. Gestionați-l în portalul de facturare securizat pentru a actualiza detaliile de plată sau pentru a verifica starea reînnoirii. Dacă tocmai ați plătit, așteptați un minut și redeschideți această pagină.';
+      'Am găsit un abonament Premium existent pentru acest cont. Gestionați-l în portalul de facturare securizat pentru a actualiza detaliile de plată sau pentru a verifica starea reînnoirii. Dacă tocmai ați plătit, așteptați un minut și redeschideți această pagină.';
 
   @override
   String get premiumPurchasesDisabledTitle => 'Achizițiile nu sunt disponibile';
@@ -11143,11 +11142,11 @@ class FluxerLocalizationsRo extends FluxerLocalizations {
 
   @override
   String get premiumClaimAccountToPurchase =>
-      'Revendică-ți contul pentru a cumpăra Fluxer Plutonium.';
+      'Revendică-ți contul pentru a cumpăra Premium.';
 
   @override
   String get premiumVerifyEmailToPurchase =>
-      'Trebuie să îți verifici emailul înainte de a putea achiziționa Fluxer Plutonium.';
+      'Trebuie să îți verifici emailul înainte de a putea achiziționa Premium.';
 
   @override
   String get premiumPerkCommunities => 'Comunități';
@@ -11291,42 +11290,41 @@ class FluxerLocalizationsRo extends FluxerLocalizations {
 
   @override
   String get storePlutoniumRestoreDone =>
-      'Abonamentul tău Plutonium a fost restaurat.';
+      'Abonamentul tău Premium a fost restaurat.';
 
   @override
   String get storePlutoniumRestoreNothing =>
-      'Nu există niciun abonament Plutonium de restaurat pentru acest Apple Account.';
+      'Nu există niciun abonament Premium de restaurat pentru acest Apple Account.';
 
   @override
   String get storePlutoniumRestoreFailed =>
       'Nu am putut restaura achizițiile. Încearcă din nou peste o clipă.';
 
   @override
-  String get storePlutoniumAlreadySubscribed =>
-      'Ai deja un abonament Fluxer Plutonium.';
+  String get storePlutoniumAlreadySubscribed => 'Ai deja un abonament Premium.';
 
   @override
   String get storePlutoniumOwnedByOtherAccount =>
-      'Apple Account de pe acest dispozitiv plătește deja Plutonium pentru un alt cont Fluxer.';
+      'Apple Account de pe acest dispozitiv plătește deja Premium pentru un alt cont Horizont.';
 
   @override
-  String get storePlutoniumClaimFailedTitle => 'Plutonium nu a fost adăugat';
+  String get storePlutoniumClaimFailedTitle => 'Premium nu a fost adăugat';
 
   @override
   String get storePlutoniumClaimFailedBody =>
-      'App Store a confirmat achiziția, dar Plutonium nu a putut fi adăugat în acest cont. Atinge „Restaurează achizițiile” pentru a încerca din nou sau contactează asistența dacă tot nu funcționează.';
+      'App Store a confirmat achiziția, dar Premium nu a putut fi adăugat în acest cont. Atinge „Restaurează achizițiile” pentru a încerca din nou sau contactează asistența dacă tot nu funcționează.';
 
   @override
   String get storePlutoniumWaiting =>
-      'Achiziție primită. Plutonium va apărea aici odată ce se activează.';
+      'Achiziție primită. Premium va apărea aici odată ce se activează.';
 
   @override
   String get storePlutoniumApprovalPending =>
-      'Achiziția ta așteaptă aprobarea. Plutonium este adăugat în contul tău după ce este aprobată.';
+      'Achiziția ta așteaptă aprobarea. Premium este adăugat în contul tău după ce este aprobată.';
 
   @override
   String get storePlutoniumLoadFailed =>
-      'Nu am putut încărca planurile Plutonium. Verifică-ți conexiunea și încearcă din nou.';
+      'Nu am putut încărca planurile Premium. Verifică-ți conexiunea și încearcă din nou.';
 
   @override
   String get storePlutoniumRetry => 'Încearcă din nou';
@@ -11756,7 +11754,7 @@ class FluxerLocalizationsRo extends FluxerLocalizations {
 
   @override
   String audioAndVideoExternalProcessorWarning(String processor) {
-    return 'Looks like you\'re using $processor. Stacking Fluxer\'s processing on top can cause pumping or distortion. Direct input passes your audio through untouched.';
+    return 'Looks like you\'re using $processor. Stacking Horizont\'s processing on top can cause pumping or distortion. Direct input passes your audio through untouched.';
   }
 
   @override
@@ -12258,10 +12256,10 @@ class FluxerLocalizationsRo extends FluxerLocalizations {
 
   @override
   String get notificationsPushDeliveryBackgroundAllowAccessibility =>
-      'Background delivery restricted. Allow Fluxer to run in the background so notifications arrive on time';
+      'Background delivery restricted. Allow Horizont to run in the background so notifications arrive on time';
 
   @override
-  String get notificationsPushDeliveryRelayLabel => 'Releu Fluxer Push';
+  String get notificationsPushDeliveryRelayLabel => 'Releu Horizont Push';
 
   @override
   String get notificationsPushDeliveryRelayInUse => 'În uz';
@@ -12277,12 +12275,12 @@ class FluxerLocalizationsRo extends FluxerLocalizations {
 
   @override
   String notificationsPushRelaySectionDescription(String pushProvider) {
-    return '$pushProvider livrează notificări push doar prin propriul serviciu, așa că notificările pentru acest dispozitiv trec prin releul Fluxer.';
+    return '$pushProvider livrează notificări push doar prin propriul serviciu, așa că notificările pentru acest dispozitiv trec prin releul Horizont.';
   }
 
   @override
   String get notificationsPushRelayConsentLabel =>
-      'Folosește releul push Fluxer';
+      'Folosește releul push Horizont';
 
   @override
   String get notificationsPushRelayConsentDescription =>
@@ -12293,7 +12291,7 @@ class FluxerLocalizationsRo extends FluxerLocalizations {
 
   @override
   String pushRelayConsentDescription(String pushProvider) {
-    return '$pushProvider livrează notificări push doar prin propriul serviciu, așa că notificările pentru acest dispozitiv trec prin releul Fluxer.';
+    return '$pushProvider livrează notificări push doar prin propriul serviciu, așa că notificările pentru acest dispozitiv trec prin releul Horizont.';
   }
 
   @override
@@ -12407,7 +12405,7 @@ class FluxerLocalizationsRo extends FluxerLocalizations {
 
   @override
   String get appIconAndroidChangeDescription =>
-      'Fluxer va reporni ca să aplice noua pictogramă de pe ecranul de pornire.';
+      'Horizont va reporni ca să aplice noua pictogramă de pe ecranul de pornire.';
 
   @override
   String get appIconAndroidChangeConfirm => 'Schimbă pictograma';
@@ -12451,7 +12449,7 @@ class FluxerLocalizationsRo extends FluxerLocalizations {
 
   @override
   String get advancedCrashReportingSectionDescription =>
-      'Ajută Fluxer să remedieze erorile din această aplicație partajând date despre blocări și performanță. Această opțiune este dezactivată în mod implicit.';
+      'Ajută Horizont să remedieze erorile din această aplicație partajând date despre blocări și performanță. Această opțiune este dezactivată în mod implicit.';
 
   @override
   String get advancedPerformanceReportingLabel =>
@@ -12459,7 +12457,7 @@ class FluxerLocalizationsRo extends FluxerLocalizations {
 
   @override
   String get advancedCrashReportingDescription =>
-      'Rapoartele ajung la sistemul de urmărire a erorilor al Fluxer, chiar dacă ești conectat la o altă instanță. Sunt asociate cu un ID aleatoriu al acestei instalări și nu includ ID-ul contului tău, nume de instanțe sau conținutul mesajelor.';
+      'Rapoartele ajung la sistemul de urmărire a erorilor al Horizont, chiar dacă ești conectat la o altă instanță. Sunt asociate cu un ID aleatoriu al acestei instalări și nu includ ID-ul contului tău, nume de instanțe sau conținutul mesajelor.';
 
   @override
   String get observabilityReportingConsentTitle =>
@@ -12467,11 +12465,11 @@ class FluxerLocalizationsRo extends FluxerLocalizations {
 
   @override
   String get observabilityReportingConsentSubtitle =>
-      'Fluxer s-a închis neașteptat. Trimiterea unui raport de blocare ne ajută să găsim și să remediem problema mai repede.';
+      'Horizont s-a închis neașteptat. Trimiterea unui raport de blocare ne ajută să găsim și să remediem problema mai repede.';
 
   @override
   String get observabilityReportingConsentBody =>
-      'Rapoartele includ jurnale de blocare, erori, date de performanță, durata cererilor de rețea și ecranele și atingerile care au dus la o problemă, asociate cu un ID aleatoriu pentru această instalare. Nu includ niciodată conținutul mesajelor și ajung doar la sistemul propriu de urmărire a erorilor al Fluxer. Poți dezactiva această opțiune oricând.';
+      'Rapoartele includ jurnale de blocare, erori, date de performanță, durata cererilor de rețea și ecranele și atingerile care au dus la o problemă, asociate cu un ID aleatoriu pentru această instalare. Nu includ niciodată conținutul mesajelor și ajung doar la sistemul propriu de urmărire a erorilor al Horizont. Poți dezactiva această opțiune oricând.';
 
   @override
   String observabilityReportingConsentEnableLater(String reportingToggle) {
@@ -13043,7 +13041,7 @@ class FluxerLocalizationsRo extends FluxerLocalizations {
 
   @override
   String get userSettingsNavFluxerAppPrivacyPolicy =>
-      'Politica de confidențialitate a aplicației Fluxer';
+      'Politica de confidențialitate a aplicației Horizont';
 
   @override
   String get userSettingsTitle => 'Setări';
@@ -13306,14 +13304,14 @@ class FluxerLocalizationsRo extends FluxerLocalizations {
 
   @override
   String get instanceUrlPlaceholder =>
-      'Introdu adresa URL a instanței (ex. fluxer.com)';
+      'Introdu adresa URL a instanței (ex. chat.horizontmc.eu)';
 
   @override
   String get instanceUrlHelper =>
-      'Folosește fluxer.com pentru instanța oficială sau URL-ul exact al unei instanțe auto-găzduite.';
+      'Folosește chat.horizontmc.eu pentru instanța oficială sau URL-ul exact al unei instanțe auto-găzduite.';
 
   @override
-  String get resetToDefaultInstance => 'Resetează la Fluxer';
+  String get resetToDefaultInstance => 'Resetează la Horizont';
 
   @override
   String get instanceConnect => 'Conectare';
@@ -13335,17 +13333,17 @@ class FluxerLocalizationsRo extends FluxerLocalizations {
 
   @override
   String instanceOutdatedForClient(String domain) {
-    return 'Această instanță este prea veche pentru această aplicație. Cere administratorului $domain să actualizeze Fluxer.';
+    return 'Această instanță este prea veche pentru această aplicație. Cere administratorului $domain să actualizeze Horizont.';
   }
 
   @override
   String instanceRequiresNewerClient(String domain) {
-    return '$domain rulează o versiune Fluxer mai nouă decât această aplicație. Actualizează aplicația, apoi încearcă din nou.';
+    return '$domain rulează o versiune Horizont mai nouă decât această aplicație. Actualizează aplicația, apoi încearcă din nou.';
   }
 
   @override
   String instanceInsecureConnection(String domain) {
-    return '$domain nu folosește o conexiune securizată (https). Fluxer se conectează prin http doar la instanțele din rețeaua ta locală.';
+    return '$domain nu folosește o conexiune securizată (https). Horizont se conectează prin http doar la instanțele din rețeaua ta locală.';
   }
 
   @override
@@ -17158,20 +17156,20 @@ class FluxerLocalizationsRo extends FluxerLocalizations {
 
   @override
   String get assistantNeedsLogin =>
-      'Deschide Fluxer și conectează-te mai întâi.';
+      'Deschide Horizont și conectează-te mai întâi.';
 
   @override
   String get assistantNotInVoice => 'Nu ești într-un apel.';
 
   @override
-  String get assistantNotFound => 'Fluxer nu a putut găsi asta.';
+  String get assistantNotFound => 'Horizont nu a putut găsi asta.';
 
   @override
   String get assistantDmsDisabled =>
       'Mesajele directe sunt dezactivate pe această instanță.';
 
   @override
-  String get assistantFailed => 'Fluxer nu a putut finaliza asta.';
+  String get assistantFailed => 'Horizont nu a putut finaliza asta.';
 
   @override
   String get assistantOkMuted => 'Microfon dezactivat.';
@@ -17194,7 +17192,7 @@ class FluxerLocalizationsRo extends FluxerLocalizations {
   }
 
   @override
-  String get assistantOkOpened => 'Deschid Fluxer.';
+  String get assistantOkOpened => 'Deschid Horizont.';
 
   @override
   String get assistantOkMessageSent => 'Mesaj trimis.';
@@ -18579,7 +18577,7 @@ class FluxerLocalizationsRo extends FluxerLocalizations {
 
   @override
   String get appLockSettingDescription =>
-      'Fluxer asks for your PIN after it has been in the background for the time you choose. App lock applies to every account on this device.';
+      'Horizont asks for your PIN after it has been in the background for the time you choose. App lock applies to every account on this device.';
 
   @override
   String get appLockTimeoutLabel => 'Lock after';
@@ -18610,7 +18608,7 @@ class FluxerLocalizationsRo extends FluxerLocalizations {
 
   @override
   String get appLockTurnOffConfirmBody =>
-      'Fluxer will open without asking for your PIN.';
+      'Horizont will open without asking for your PIN.';
 
   @override
   String get appLockEnterCurrentPinTitle => 'Enter your PIN';
@@ -18639,7 +18637,7 @@ class FluxerLocalizationsRo extends FluxerLocalizations {
       'Too many attempts. Wait before trying again.';
 
   @override
-  String get appLockUnlockTitle => 'Unlock Fluxer';
+  String get appLockUnlockTitle => 'Unlock Horizont';
 
   @override
   String appLockUnlockSubtitlePin(int digits) {
@@ -18665,7 +18663,7 @@ class FluxerLocalizationsRo extends FluxerLocalizations {
       'Every account on this device will be signed out and app lock will be turned off.';
 
   @override
-  String get appLockBiometricReason => 'Unlock Fluxer';
+  String get appLockBiometricReason => 'Unlock Horizont';
 
   @override
   String get appLockPinFieldLabel => 'PIN';
@@ -18710,7 +18708,7 @@ class FluxerLocalizationsRo extends FluxerLocalizations {
   String get appLockChangePinButton => 'Change PIN';
 
   @override
-  String get appLockRowDescription => 'Require a PIN to open Fluxer';
+  String get appLockRowDescription => 'Require a PIN to open Horizont';
 
   @override
   String appLockRowDescriptionEnabled(String duration) {
@@ -18719,11 +18717,11 @@ class FluxerLocalizationsRo extends FluxerLocalizations {
 
   @override
   String get appLockRowDescriptionEnabledImmediately =>
-      'On. Locks as soon as you leave Fluxer.';
+      'On. Locks as soon as you leave Horizont.';
 
   @override
   String appLockRowDescriptionWithBiometric(String method) {
-    return 'Require a PIN or $method to open Fluxer';
+    return 'Require a PIN or $method to open Horizont';
   }
 
   @override
@@ -20632,7 +20630,7 @@ class FluxerLocalizationsRo extends FluxerLocalizations {
 
   @override
   String get stageJoinClientUnsupported =>
-      'This stage can\'t be joined from this connection yet. Restart Fluxer and try again.';
+      'This stage can\'t be joined from this connection yet. Restart Horizont and try again.';
 
   @override
   String get channelTypeStage => 'Stage';
@@ -23568,11 +23566,11 @@ class FluxerLocalizationsRo extends FluxerLocalizations {
 
   @override
   String get favoriteItemsCopiesMissingFolder =>
-      'Fluxer can\'t find the folder. Reconnect the drive or choose another folder.';
+      'Horizont can\'t find the folder. Reconnect the drive or choose another folder.';
 
   @override
   String get favoriteItemsCopiesNoPermission =>
-      'Fluxer isn\'t allowed to write to this folder. Choose another folder or change its permissions.';
+      'Horizont isn\'t allowed to write to this folder. Choose another folder or change its permissions.';
 
   @override
   String get favoriteItemsCopiesOtherAccount =>
@@ -23609,7 +23607,7 @@ class FluxerLocalizationsRo extends FluxerLocalizations {
 
   @override
   String get favoriteItemsKeepCopiesTextPhone =>
-      'Fluxer saves every favorite as a file on this phone and updates the copies when you add or remove favorites. If the original file of a favorite is no longer available, you can restore it from this copy.';
+      'Horizont saves every favorite as a file on this phone and updates the copies when you add or remove favorites. If the original file of a favorite is no longer available, you can restore it from this copy.';
 
   @override
   String get favoriteItemsCopiesTurnedOffPhone =>
@@ -23625,7 +23623,7 @@ class FluxerLocalizationsRo extends FluxerLocalizations {
 
   @override
   String get favoriteItemsCopiesSaveFailedPhone =>
-      'Fluxer couldn\'t save copies on this phone. Try again.';
+      'Horizont couldn\'t save copies on this phone. Try again.';
 
   @override
   String favoriteItemsRestoreMismatchPhone(String name) {
@@ -23653,7 +23651,7 @@ class FluxerLocalizationsRo extends FluxerLocalizations {
 
   @override
   String get favoriteItemsKeepCopiesText =>
-      'Fluxer saves every favorite as a file in a folder you choose and updates the folder when you add or remove favorites. If the original file of a favorite is no longer available, you can restore it from this copy.';
+      'Horizont saves every favorite as a file in a folder you choose and updates the folder when you add or remove favorites. If the original file of a favorite is no longer available, you can restore it from this copy.';
 
   @override
   String get favoriteItemsCopiesTurnedOff =>
@@ -23906,11 +23904,11 @@ class FluxerLocalizationsRo extends FluxerLocalizations {
 
   @override
   String get favoriteItemsImportUnreadable =>
-      'That file can\'t be read. Choose a Fluxer favorites archive (.zip) or a list of links (.txt).';
+      'That file can\'t be read. Choose a Horizont favorites archive (.zip) or a list of links (.txt).';
 
   @override
   String get favoriteItemsImportNewer =>
-      'This archive was made by a newer version of Fluxer. Update the app and try again.';
+      'This archive was made by a newer version of Horizont. Update the app and try again.';
 
   @override
   String get favoriteItemsExportCancelled => 'Export cancelled';
@@ -24283,7 +24281,7 @@ class FluxerLocalizationsRo extends FluxerLocalizations {
 
   @override
   String get accountsSettingDescription =>
-      'Keep several accounts signed in at once, on Fluxer and on other instances, with an account bar, an account switcher and one inbox for all of them.';
+      'Keep several accounts signed in at once, on Horizont and on other instances, with an account bar, an account switcher and one inbox for all of them.';
 
   @override
   String get accountBarSettingLabel => 'Account bar shows';

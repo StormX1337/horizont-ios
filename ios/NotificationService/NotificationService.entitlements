@@ -6,12 +6,12 @@
 	<true/>
 	<key>com.apple.security.application-groups</key>
 	<array>
-		<string>group.com.fluxer</string>
+		<string>group.eu.horizontmc.chat</string>
 	</array>
 	<key>keychain-access-groups</key>
 	<array>
-		<string>$(AppIdentifierPrefix)com.fluxer</string>
-		<string>$(AppIdentifierPrefix)com.fluxer.canary</string>
+		<string>$(AppIdentifierPrefix)eu.horizontmc.chat</string>
+		<string>$(AppIdentifierPrefix)eu.horizontmc.chat.canary</string>
 	</array>
 </dict>
 </plist>

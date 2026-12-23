@@ -437,7 +437,7 @@
     "@recoverAccountDescription": {
         "description": "Description on the account recovery screen."
     },
-    "recoverAccountNoKit": "Kurtarma kitin yok mu? Şifre sıfırlama bağlantısı için bu Fluxer sunucusunun bir yöneticisine başvur.",
+    "recoverAccountNoKit": "Kurtarma kitin yok mu? Şifre sıfırlama bağlantısı için bu Horizont sunucusunun bir yöneticisine başvur.",
     "@recoverAccountNoKit": {
         "description": "Hint under the account recovery form for people without a recovery kit."
     },
@@ -1449,7 +1449,7 @@
     "@emojiCategoryFlags": {
         "description": "Flags category."
     },
-    "emojiPlutoniumUpsellText": "Plutonium ile {communityCount} içinden {emojiCount} kullanabilirsin.",
+    "emojiPlutoniumUpsellText": "Premium ile {communityCount} içinden {emojiCount} kullanabilirsin.",
     "@emojiPlutoniumUpsellText": {
         "description": "Upsell banner text in emoji picker for non-premium users.",
         "placeholders": {
@@ -1463,7 +1463,7 @@
     },
     "emojiPlutoniumUpsellDismiss": "Bunu bir daha gösterme",
     "@emojiPlutoniumUpsellDismiss": {
-        "description": "Dismiss link on the Plutonium upsell banner."
+        "description": "Dismiss link on the Premium upsell banner."
     },
     "emojiPlutoniumUpsellCustomEmoji": "{count, plural, =1{1 özel emoji} other{{count} özel emoji}}",
     "@emojiPlutoniumUpsellCustomEmoji": {
@@ -1581,11 +1581,11 @@
     "@imageFileTooLarge": {
         "description": "Error when a selected image exceeds the maximum file size."
     },
-    "animatedAvatarsRequirePlutonium": "Hareketli avatarlar Plutonium gerektirir",
+    "animatedAvatarsRequirePlutonium": "Hareketli avatarlar Premium gerektirir",
     "@animatedAvatarsRequirePlutonium": {
         "description": "Toast shown when non-premium user tries uploading animated avatar."
     },
-    "animatedBannersRequirePlutonium": "Hareketli afişler Plutonium gerektirir",
+    "animatedBannersRequirePlutonium": "Hareketli afişler Premium gerektirir",
     "@animatedBannersRequirePlutonium": {
         "description": "Toast shown when non-premium user tries uploading animated banner."
     },
@@ -1675,7 +1675,7 @@
     "@customTagIsTemporary": {
         "description": "Title for the temporary tag warning sheet."
     },
-    "customTagTemporaryBodyWithDate": "Özel 4 haneli etiketin yalnızca Plutonium aboneliğin aktif olduğu sürece kullanılabilir. Aboneliğinin süresi {date} tarihinde dolduğunda, 3 günlük ödemesiz dönemin ardından etiketin rastgele atanan bir numaraya geri döner.",
+    "customTagTemporaryBodyWithDate": "Özel 4 haneli etiketin yalnızca Premium aboneliğin aktif olduğu sürece kullanılabilir. Aboneliğinin süresi {date} tarihinde dolduğunda, 3 günlük ödemesiz dönemin ardından etiketin rastgele atanan bir numaraya geri döner.",
     "@customTagTemporaryBodyWithDate": {
         "description": "Warning body when premium subscription has a known expiry date.",
         "placeholders": {
@@ -1684,7 +1684,7 @@
             }
         }
     },
-    "customTagTemporaryBody": "Özel 4 haneli etiketin yalnızca Plutonium aboneliğin aktif olduğu sürece kullanılabilir. Aboneliğinin süresi dolduğunda, 3 günlük ödemesiz dönemin ardından etiketin rastgele atanan bir numaraya geri döner.",
+    "customTagTemporaryBody": "Özel 4 haneli etiketin yalnızca Premium aboneliğin aktif olduğu sürece kullanılabilir. Aboneliğinin süresi dolduğunda, 3 günlük ödemesiz dönemin ardından etiketin rastgele atanan bir numaraya geri döner.",
     "@customTagTemporaryBody": {
         "description": "Warning body when premium subscription expiry date is unknown."
     },
@@ -1692,11 +1692,11 @@
     "@iUnderstandContinue": {
         "description": "Button to acknowledge a warning and proceed."
     },
-    "premiumWarningPendingDiscriminator": "Bu kullanıcı adını kaydedersen Plutonium aboneliğin sona erdiğinde özel 4 haneli etiketin rastgele bir sayıya geri döner. Aboneliğin yenilenmezse etiket değişmeden önce 3 günlük ödemesiz dönemin olur.",
+    "premiumWarningPendingDiscriminator": "Bu kullanıcı adını kaydedersen Premium aboneliğin sona erdiğinde özel 4 haneli etiketin rastgele bir sayıya geri döner. Aboneliğin yenilenmezse etiket değişmeden önce 3 günlük ödemesiz dönemin olur.",
     "@premiumWarningPendingDiscriminator": {
         "description": "Warning shown when premium user is about to change their discriminator."
     },
-    "premiumWarningActiveDiscriminator": "Özel 4 haneli etiketin (#{discriminator}) Plutonium aboneliğin aktif olduğu sürece geçerlidir. Aboneliğin sona ererse veya yenilenmezse 3 günlük ödemesiz dönemin ardından etiketin rastgele bir sayıya geri döner.",
+    "premiumWarningActiveDiscriminator": "Özel 4 haneli etiketin (#{discriminator}) Premium aboneliğin aktif olduğu sürece geçerlidir. Aboneliğin sona ererse veya yenilenmezse 3 günlük ödemesiz dönemin ardından etiketin rastgele bir sayıya geri döner.",
     "@premiumWarningActiveDiscriminator": {
         "description": "Warning shown when premium user already has a custom discriminator.",
         "placeholders": {
@@ -1707,7 +1707,7 @@
     },
     "premiumUpsellCustomizeTag": "4 haneli etiketini özelleştir veya kullanıcı adını değiştirirken onu koru",
     "@premiumUpsellCustomizeTag": {
-        "description": "Upsell text encouraging non-premium users to get Plutonium for tag customization."
+        "description": "Upsell text encouraging non-premium users to get Premium for tag customization."
     },
     "fluxerTagUpdated": "Kullanıcı adı güncellendi",
     "@fluxerTagUpdated": {
@@ -1741,9 +1741,9 @@
     "@changeFluxerTag": {
         "description": "Button label to open the username change flow."
     },
-    "customizeTagWithPlutoniumTooltip": "4 haneli etiketini (#{discriminator}) Plutonium ile istediğin gibi özelleştir",
+    "customizeTagWithPlutoniumTooltip": "4 haneli etiketini (#{discriminator}) Premium ile istediğin gibi özelleştir",
     "@customizeTagWithPlutoniumTooltip": {
-        "description": "Tooltip on the Plutonium upsell button next to the username button.",
+        "description": "Tooltip on the Premium upsell button next to the username button.",
         "placeholders": {
             "discriminator": {
                 "type": "String"
@@ -1754,7 +1754,7 @@
     "@changeUsernameAndTagHint": {
         "description": "Hint text below the username buttons."
     },
-    "customTagSubscriptionWarning": "Özel etiketin (#{discriminator}) Plutonium aboneliğine bağlıdır ve abonelik sona ererse rastgele bir etikete geri döner.",
+    "customTagSubscriptionWarning": "Özel etiketin (#{discriminator}) Premium aboneliğine bağlıdır ve abonelik sona ererse rastgele bir etikete geri döner.",
     "@customTagSubscriptionWarning": {
         "description": "Warning shown when user has a premium discriminator that is not lifetime.",
         "placeholders": {
@@ -1823,38 +1823,38 @@
     "@emojiPickerTitle": {
         "description": "Title for the emoji picker sheet."
     },
-    "plutoniumBadgePrivacyTitle": "Plutonium rozeti gizliliği",
+    "plutoniumBadgePrivacyTitle": "Premium rozeti gizliliği",
     "@plutoniumBadgePrivacyTitle": {
         "description": "Heading for the premium badge privacy settings section."
     },
-    "plutoniumBadgePrivacyDescription": "Plutonium rozetinin başkalarına nasıl gösterileceğini kontrol et",
+    "plutoniumBadgePrivacyDescription": "Premium rozetinin başkalarına nasıl gösterileceğini kontrol et",
     "@plutoniumBadgePrivacyDescription": {
         "description": "Subheading for the premium badge privacy settings section."
     },
-    "hidePlutoniumBadgeLabel": "Plutonium rozetini tamamen gizle",
+    "hidePlutoniumBadgeLabel": "Premium rozetini tamamen gizle",
     "@hidePlutoniumBadgeLabel": {
-        "description": "Label for the toggle to hide the Plutonium badge."
+        "description": "Label for the toggle to hide the Premium badge."
     },
-    "hidePlutoniumBadgeDescription": "Plutonium rozetini diğer kullanıcılardan tamamen gizle",
+    "hidePlutoniumBadgeDescription": "Premium rozetini diğer kullanıcılardan tamamen gizle",
     "@hidePlutoniumBadgeDescription": {
-        "description": "Description for the toggle to hide the Plutonium badge."
+        "description": "Description for the toggle to hide the Premium badge."
     },
-    "hidePlutoniumPurchaseDate": "Plutonium satın alma tarihini gizle",
+    "hidePlutoniumPurchaseDate": "Premium satın alma tarihini gizle",
     "@hidePlutoniumPurchaseDate": {
-        "description": "Label for the toggle to hide the Plutonium purchase date."
+        "description": "Label for the toggle to hide the Premium purchase date."
     },
-    "hidePlutoniumPurchaseDateWithDate": "Plutonium satın alma tarihini gizle ({date})",
+    "hidePlutoniumPurchaseDateWithDate": "Premium satın alma tarihini gizle ({date})",
     "@hidePlutoniumPurchaseDateWithDate": {
-        "description": "Label for the toggle to hide the Plutonium purchase date, showing the actual date.",
+        "description": "Label for the toggle to hide the Premium purchase date, showing the actual date.",
         "placeholders": {
             "date": {
                 "type": "String"
             }
         }
     },
-    "hidePurchaseDateDescription": "Plutonium'u ilk satın aldığın tarihi rozetinden kaldır",
+    "hidePurchaseDateDescription": "Premium'u ilk satın aldığın tarihi rozetinden kaldır",
     "@hidePurchaseDateDescription": {
-        "description": "Description for the toggle to hide the Plutonium purchase date."
+        "description": "Description for the toggle to hide the Premium purchase date."
     },
     "maskVisionaryAsSubscription": "Visionary'yi abonelik olarak maskele",
     "@maskVisionaryAsSubscription": {
@@ -1881,21 +1881,21 @@
     "@hideVisionaryIdDescription": {
         "description": "Description for the toggle to hide the Visionary ID badge."
     },
-    "avatarDescriptionNonPremium": "JPEG, PNG, WebP. Maksimum 10MB. Önerilen: 512×512px. Hareketli avatarlar (GIF) Plutonium gerektirir.",
+    "avatarDescriptionNonPremium": "JPEG, PNG, WebP. Maksimum 10MB. Önerilen: 512×512px. Hareketli avatarlar (GIF) Premium gerektirir.",
     "@avatarDescriptionNonPremium": {
-        "description": "Avatar helper text for non-premium users, mentioning Plutonium requirement for animated avatars."
+        "description": "Avatar helper text for non-premium users, mentioning Premium requirement for animated avatars."
     },
     "bannerPlutoniumUpsell": "Profilini öne çıkarmak için statik veya hareketli bir afiş görseliyle özelleştir.",
     "@bannerPlutoniumUpsell": {
         "description": "Upsell text shown in place of banner upload for non-premium users."
     },
-    "getPlutonium": "Plutonium al",
+    "getPlutonium": "Premium al",
     "@getPlutonium": {
-        "description": "Button label for the Plutonium upsell call-to-action."
+        "description": "Button label for the Premium upsell call-to-action."
     },
-    "plutoniumNotAvailableTitle": "Plutonium",
+    "plutoniumNotAvailableTitle": "Premium",
     "@plutoniumNotAvailableTitle": {
-        "description": "Title for the Plutonium not-available-yet bottom sheet."
+        "description": "Title for the Premium not-available-yet bottom sheet."
     },
     "profilePreviewLabel": "Önizleme",
     "@profilePreviewLabel": {
@@ -1942,7 +1942,7 @@
     "@communityNicknameLabel": {
         "description": "Label for the community nickname field"
     },
-    "perGuildPremiumUpsellText": "Afişini, vurgu rengini ve biyografini topluluk bazında özelleştirmek için Plutonium gerekir. Topluluk takma adları, avatarlar ve zamirler herkes için ücretsizdir. Hareketli avatarlar için Plutonium gerekir.",
+    "perGuildPremiumUpsellText": "Afişini, vurgu rengini ve biyografini topluluk bazında özelleştirmek için Premium gerekir. Topluluk takma adları, avatarlar ve zamirler herkes için ücretsizdir. Hareketli avatarlar için Premium gerekir.",
     "@perGuildPremiumUpsellText": {
         "description": "Upsell text for per-guild premium features"
     },
@@ -2708,7 +2708,7 @@
     },
     "userProfilePremiumSubscriberSinceTooltip": "{premiumProductFullName} abonesi (başlangıç: {date})",
     "@userProfilePremiumSubscriberSinceTooltip": {
-        "description": "Badge label with a date in the user profile badges popout. Preserve {premiumProductFullName} and {date}; they are inserted by code. premiumProductFullName is the instance product name followed by its premium product name, for example Fluxer Plutonium. In English, keep \"subscriber since\" lowercase. Other locales should use natural local capitalization.",
+        "description": "Badge label with a date in the user profile badges popout. Preserve {premiumProductFullName} and {date}; they are inserted by code. premiumProductFullName is the instance product name followed by its premium product name, for example Premium. In English, keep \"subscriber since\" lowercase. Other locales should use natural local capitalization.",
         "placeholders": {
             "premiumProductFullName": {
                 "type": "String"
@@ -3541,7 +3541,7 @@
     },
     "systemDmComposerBarrier": "{productName} ekibinden sistem duyuruları. Buradan yanıt veremezsin.",
     "@systemDmComposerBarrier": {
-        "description": "Read-only system DM barrier message. productName is the Fluxer product name.",
+        "description": "Read-only system DM barrier message. productName is the Horizont product name.",
         "placeholders": {
             "productName": {
                 "type": "String"
@@ -4265,7 +4265,7 @@
     },
     "lookAndFeelCollapseDMsLabel": "DM'leri klasöre daralt",
     "@lookAndFeelCollapseDMsLabel": {
-        "description": "Toggle label — collapse unread DMs into the Fluxer button folder."
+        "description": "Toggle label — collapse unread DMs into the Horizont button folder."
     },
     "lookAndFeelCollapseDMsDescription": "Etkinleştirildiğinde, topluluk listesindeki okunmamış DM'ler {productName} düğmesindeki bir klasöre daraltılır. Klasörü genişletmek veya daraltmak için DM'ler sayfasındayken {productName} düğmesine tıkla.",
     "@lookAndFeelCollapseDMsDescription": {
@@ -5089,7 +5089,7 @@
     },
     "characterCounterRemainingPlutoniumUpsell": "{remaining} karakter kaldı. {productName} ile {premiumMaxLength} karaktere kadar yazabilirsin.",
     "@characterCounterRemainingPlutoniumUpsell": {
-        "description": "Character counter tooltip with a Plutonium upsell when nearing the limit.",
+        "description": "Character counter tooltip with a Premium upsell when nearing the limit.",
         "placeholders": {
             "remaining": {
                 "type": "int"
@@ -5131,7 +5131,7 @@
     "@chatSendFailureContentBlocked": {
         "description": "Fluxerbot system message when message content is blocked by safety systems."
     },
-    "chatSendFailureContentBlockedSelfHosted": "Mesajın güvenlik sistemlerimiz tarafından işaretlendiği için teslim edilemedi. Bunun bir hata olduğunu düşünüyorsan lütfen bu Fluxer sunucusunun yöneticileriyle iletişime geç.",
+    "chatSendFailureContentBlockedSelfHosted": "Mesajın güvenlik sistemlerimiz tarafından işaretlendiği için teslim edilemedi. Bunun bir hata olduğunu düşünüyorsan lütfen bu Horizont sunucusunun yöneticileriyle iletişime geç.",
     "@chatSendFailureContentBlockedSelfHosted": {
         "description": "Fluxerbot system message on a self-hosted instance when message content is blocked by safety systems. Names no support mailbox."
     },
@@ -5400,7 +5400,7 @@
         "placeholders": {
             "productName": {
                 "type": "String",
-                "example": "Fluxer"
+                "example": "Horizont"
             }
         }
     },
@@ -5888,9 +5888,9 @@
     "@userSettingsNavSecurityLogin": {
         "description": "User settings navigation item for security and login settings."
     },
-    "userSettingsNavFluxerPlutonium": "Fluxer Plutonium",
+    "userSettingsNavFluxerPlutonium": "Premium",
     "@userSettingsNavFluxerPlutonium": {
-        "description": "User settings navigation item for Fluxer Plutonium subscription settings."
+        "description": "User settings navigation item for Premium subscription settings."
     },
     "userSettingsNavGiftsAndCodes": "Hediyeler",
     "@userSettingsNavGiftsAndCodes": {
@@ -5956,7 +5956,7 @@
     "@userSettingsNavAppLogs": {
         "description": "User settings navigation item for in-app logs."
     },
-    "userSettingsNavFluxerAppPrivacyPolicy": "Fluxer uygulaması gizlilik politikası",
+    "userSettingsNavFluxerAppPrivacyPolicy": "Horizont uygulaması gizlilik politikası",
     "userSettingsNavDeveloperTools": "Geliştirici araçları",
     "@userSettingsNavDeveloperTools": {
         "description": "User settings navigation item for staff developer tools."
@@ -6139,25 +6139,25 @@
     "@instanceUrlLabel": {
         "description": "Label for the self-hosted instance URL input on the login screen."
     },
-    "instanceUrlPlaceholder": "fluxer.com",
+    "instanceUrlPlaceholder": "chat.horizontmc.eu",
     "@instanceUrlPlaceholder": {
         "description": "Placeholder for the self-hosted instance URL input."
     },
-    "instanceUrlHelper": "Resmi sunucu için fluxer.com'u veya kendi barındırdığın bir sunucunun tam URL'sini kullan.",
+    "instanceUrlHelper": "Resmi sunucu için chat.horizontmc.eu'u veya kendi barındırdığın bir sunucunun tam URL'sini kullan.",
     "@instanceUrlHelper": {
         "description": "Helper text explaining official vs self-hosted instance URLs."
     },
-    "resetToDefaultInstance": "Fluxer'a sıfırla",
+    "resetToDefaultInstance": "Horizont'a sıfırla",
     "@resetToDefaultInstance": {
-        "description": "Tooltip for the button that resets the instance URL to the official Fluxer instance."
+        "description": "Tooltip for the button that resets the instance URL to the official Horizont instance."
     },
     "instanceConnect": "Bağlan",
     "@instanceConnect": {
-        "description": "Button label to connect to a custom Fluxer instance."
+        "description": "Button label to connect to a custom Horizont instance."
     },
     "instanceConnecting": "Bağlanıyor…",
     "@instanceConnecting": {
-        "description": "Status text while discovering a custom Fluxer instance."
+        "description": "Status text while discovering a custom Horizont instance."
     },
     "instanceConnectFailed": "Sunucuya bağlanılamadı",
     "@instanceConnectFailed": {
@@ -6182,7 +6182,7 @@
     },
     "changeInstance": "Değiştir",
     "@changeInstance": {
-        "description": "Link to change the connected Fluxer instance."
+        "description": "Link to change the connected Horizont instance."
     },
     "instanceConnectionRequired": "Giriş yapmak için sunucuya bağlan",
     "@instanceConnectionRequired": {
@@ -8458,7 +8458,7 @@
             }
         }
     },
-    "addGuildCreateSingleCommunityBlocked": "Bu Fluxer sunucusu tek bir topluluktan oluşuyor. Bu nedenle başka topluluk oluşturulamaz.",
+    "addGuildCreateSingleCommunityBlocked": "Bu Horizont sunucusu tek bir topluluktan oluşuyor. Bu nedenle başka topluluk oluşturulamaz.",
     "@addGuildCreateSingleCommunityBlocked": {
         "description": "Error when creation is blocked because the instance only allows one community."
     },
@@ -10216,7 +10216,7 @@
         "placeholders": {
             "productName": {
                 "type": "String",
-                "example": "Fluxer"
+                "example": "Horizont"
             }
         }
     },
@@ -11315,7 +11315,7 @@
         "placeholders": {
             "productName": {
                 "type": "String",
-                "example": "Fluxer"
+                "example": "Horizont"
             }
         }
     },
@@ -11399,9 +11399,9 @@
     },
     "notificationsPushRelaySectionTitle": "Anlık bildirim aktarıcısı",
     "@notificationsPushRelaySectionTitle": {
-        "description": "Notification settings section title for the Fluxer push relay."
+        "description": "Notification settings section title for the Horizont push relay."
     },
-    "notificationsPushRelaySectionDescription": "{pushProvider} anlık bildirimleri yalnızca kendi hizmeti üzerinden iletir, bu yüzden bu cihazın bildirimleri Fluxer aktarıcısından geçer.",
+    "notificationsPushRelaySectionDescription": "{pushProvider} anlık bildirimleri yalnızca kendi hizmeti üzerinden iletir, bu yüzden bu cihazın bildirimleri Horizont aktarıcısından geçer.",
     "@notificationsPushRelaySectionDescription": {
         "description": "Notification settings section description explaining why the push relay exists.",
         "placeholders": {
@@ -11410,9 +11410,9 @@
             }
         }
     },
-    "notificationsPushRelayConsentLabel": "Fluxer anlık bildirim aktarıcısını kullan",
+    "notificationsPushRelayConsentLabel": "Horizont anlık bildirim aktarıcısını kullan",
     "@notificationsPushRelayConsentLabel": {
-        "description": "Toggle label for agreeing to the Fluxer push relay on this device."
+        "description": "Toggle label for agreeing to the Horizont push relay on this device."
     },
     "notificationsPushRelayConsentDescription": "Bunu kapatırsan bu cihazın bildirim kaydı silinir ve cihaz anlık bildirim almayı bırakır.",
     "@notificationsPushRelayConsentDescription": {
@@ -11420,9 +11420,9 @@
     },
     "pushRelayConsentTitle": "Anlık bildirim aktarıcısı",
     "@pushRelayConsentTitle": {
-        "description": "Title of the one-time Fluxer push relay consent sheet."
+        "description": "Title of the one-time Horizont push relay consent sheet."
     },
-    "pushRelayConsentDescription": "{pushProvider} anlık bildirimleri yalnızca kendi hizmeti üzerinden iletir, bu yüzden bu cihazın bildirimleri Fluxer aktarıcısından geçer.",
+    "pushRelayConsentDescription": "{pushProvider} anlık bildirimleri yalnızca kendi hizmeti üzerinden iletir, bu yüzden bu cihazın bildirimleri Horizont aktarıcısından geçer.",
     "@pushRelayConsentDescription": {
         "description": "Subtitle of the push relay consent sheet explaining why the relay exists.",
         "placeholders": {
@@ -11555,7 +11555,7 @@
         "placeholders": {
             "productName": {
                 "type": "String",
-                "example": "Plutonium"
+                "example": "Premium"
             }
         }
     },
@@ -11568,7 +11568,7 @@
             },
             "productName": {
                 "type": "String",
-                "example": "Plutonium"
+                "example": "Premium"
             }
         }
     },
@@ -11581,7 +11581,7 @@
             },
             "productName": {
                 "type": "String",
-                "example": "Plutonium"
+                "example": "Premium"
             }
         }
     },
@@ -11594,7 +11594,7 @@
             },
             "productName": {
                 "type": "String",
-                "example": "Plutonium"
+                "example": "Premium"
             }
         }
     },
@@ -11607,7 +11607,7 @@
             },
             "productName": {
                 "type": "String",
-                "example": "Plutonium"
+                "example": "Premium"
             }
         }
     },
@@ -11654,7 +11654,7 @@
         "placeholders": {
             "productName": {
                 "type": "String",
-                "example": "Plutonium"
+                "example": "Premium"
             }
         }
     },
@@ -11704,11 +11704,11 @@
     },
     "giftVisionaryCannotRedeemTitle": "Bu hediyeyi kullanamazsın",
     "@giftVisionaryCannotRedeemTitle": {
-        "description": "Error modal title when a Visionary user cannot redeem Plutonium."
+        "description": "Error modal title when a Visionary user cannot redeem Premium."
     },
-    "giftVisionaryCannotRedeemMessage": "Visionary hesapları Plutonium hediyelerini kullanamaz. Bunun yerine bağlantıyı kopyalayıp bir arkadaşınla paylaş.",
+    "giftVisionaryCannotRedeemMessage": "Visionary hesapları Premium hediyelerini kullanamaz. Bunun yerine bağlantıyı kopyalayıp bir arkadaşınla paylaş.",
     "@giftVisionaryCannotRedeemMessage": {
-        "description": "Error modal body when a Visionary user cannot redeem Plutonium."
+        "description": "Error modal body when a Visionary user cannot redeem Premium."
     },
     "giftCopyLink": "Hediye bağlantısını kopyala",
     "@giftCopyLink": {
@@ -12403,7 +12403,7 @@
     },
     "accessibilityReducedMotionOverrideLabel": "Hareketi azalt",
     "@accessibilityReducedMotionOverrideLabel": {
-        "description": "Toggle label for reducing motion in Fluxer."
+        "description": "Toggle label for reducing motion in Horizont."
     },
     "accessibilityReducedMotionOverrideSyncedDescription": "Animasyonları ve geçişleri devre dışı bırak. Şu anda sistem ayarın tarafından kontrol ediliyor.",
     "@accessibilityReducedMotionOverrideSyncedDescription": {
@@ -13602,7 +13602,7 @@
     },
     "addGuildImportTemplateInvalid": "Topluluk şablonu verileri geçersiz veya bozuk.",
     "@addGuildImportTemplateInvalid": {
-        "description": "API error when Fluxer rejects the imported community template payload."
+        "description": "API error when Horizont rejects the imported community template payload."
     },
     "memberListPermissionDeniedTitle": "Üyeleri görüntüleyemezsin",
     "@memberListPermissionDeniedTitle": {
@@ -13990,17 +13990,17 @@
         "description": "Empty state shown when user settings search has no matches."
     },
     "giftSettingsClaimAccountTitle": "Hesabını sahiplen",
-    "giftSettingsClaimAccountDescription": "Plutonium hediye kodlarını kullanmak veya yönetmek için hesabını sahiplen.",
+    "giftSettingsClaimAccountDescription": "Premium hediye kodlarını kullanmak veya yönetmek için hesabını sahiplen.",
     "giftSettingsRedeemTitle": "Hediye kullan",
-    "giftSettingsRedeemDescription": "Plutonium'u hesabında kullanmak için bir hediye kodu gir.",
+    "giftSettingsRedeemDescription": "Premium'u hesabında kullanmak için bir hediye kodu gir.",
     "giftSettingsRedeemPlaceholder": "Hediye kodunu gir…",
     "giftSettingsRedeemButton": "Kullan",
-    "giftSettingsRedeemSuccess": "Hediye başarıyla kullanıldı. Plutonium'un tadını çıkar.",
+    "giftSettingsRedeemSuccess": "Hediye başarıyla kullanıldı. Premium'un tadını çıkar.",
     "giftSettingsPurchasedTitle": "Satın alınan hediyeler",
-    "giftSettingsPurchasedDescription": "Satın aldığın Plutonium hediye kodlarını yönet. Hediye URL'sini özel biriyle paylaş veya kendin kullan!",
+    "giftSettingsPurchasedDescription": "Satın aldığın Premium hediye kodlarını yönet. Hediye URL'sini özel biriyle paylaş veya kendin kullan!",
     "giftSettingsEmptyTitle": "Henüz hediye yok",
-    "giftSettingsEmptyDescription": "Arkadaşlarınla paylaşmak için Plutonium sekmesinden bir Plutonium hediyesi satın al.",
-    "giftSettingsGoToPlutonium": "Plutonium'a git",
+    "giftSettingsEmptyDescription": "Arkadaşlarınla paylaşmak için Premium sekmesinden bir Premium hediyesi satın al.",
+    "giftSettingsGoToPlutonium": "Premium'a git",
     "giftSettingsLoadFailedTitle": "Hediye envanteri yüklenemedi",
     "giftSettingsLoadFailedDescription": "Daha sonra tekrar dene.",
     "giftSettingsTryAgain": "Tekrar dene",
@@ -14037,8 +14037,8 @@
     "premiumMonthly": "Aylık",
     "premiumYearly": "Yıllık",
     "premiumBuyGift": "Hediye satın al",
-    "premiumScrollPrompt": "Plutonium'un sunduğu tüm avantajları görmek için aşağı kaydır",
-    "premiumFreeVsPlutonium": "Ücretsiz ve Plutonium",
+    "premiumScrollPrompt": "Premium'un sunduğu tüm avantajları görmek için aşağı kaydır",
+    "premiumFreeVsPlutonium": "Ücretsiz ve Premium",
     "premiumFreeColumn": "Ücretsiz",
     "premiumGiftBannerOne": "Yeni bir hediye kodun seni bekliyor!",
     "premiumGiftBannerMany": "{count} yeni hediye kodun seni bekliyor!",
@@ -14091,13 +14091,13 @@
             }
         }
     },
-    "premiumGiftGraceEnded": "Hediye süren sona erdi. Plutonium'u korumak için abone ol.",
+    "premiumGiftGraceEnded": "Hediye süren sona erdi. Premium'u korumak için abone ol.",
     "@premiumGiftGraceEnded": {
-        "description": "Plutonium settings summary line shown during the grace period after gifted Plutonium time runs out."
+        "description": "Premium settings summary line shown during the grace period after gifted Premium time runs out."
     },
     "premiumGiftTimeAddedAfterSubscription": "Abone olursan ücret hemen alınır. Kalan hediye süren, ücretli dönemin bitiminden sonra eklenir.",
     "@premiumGiftTimeAddedAfterSubscription": {
-        "description": "Note next to the subscription plans when the user still has gifted Plutonium time left."
+        "description": "Note next to the subscription plans when the user still has gifted Premium time left."
     },
     "premiumComparisonFeatureColumn": "Özellik",
     "premiumDisclaimerRefund": "Ödemeden sonraki 3 gün içinde, 30 günde bir kez olmak üzere iadeyi kendin başlatabilirsin. Aboneliği iade etmek aboneliği iptal eder. AB/AEA alıcıları, içeriğe hemen erişmek için ödeme sırasında 14 günlük cayma hakkından feragat eder. Ödeme itirazı yerine uygulama içi iade düğmesini kullan. Ödeme itirazları hesabını kalıcı olarak kısıtlayabilir. Stripe ödemeyi güvenli bir şekilde işler. Kart numaranın tamamını asla görmeyiz.",
@@ -14106,13 +14106,13 @@
     "premiumCheckoutStartFailedTitle": "Ödeme başlatılamadı",
     "premiumCheckoutStartFailedBody": "Ödeme başlatılırken bir sorun oluştu. Lütfen birazdan tekrar dene.",
     "premiumPlanUnavailable": "Bu plan kullanılamıyor. Destekle iletişime geç.",
-    "premiumPlanUnavailableSelfHosted": "Bu plan kullanılamıyor. Bu Fluxer sunucusunun yöneticileriyle iletişime geç.",
+    "premiumPlanUnavailableSelfHosted": "Bu plan kullanılamıyor. Bu Horizont sunucusunun yöneticileriyle iletişime geç.",
     "@premiumPlanUnavailableSelfHosted": {
-        "description": "Error shown on a self-hosted instance when the selected Plutonium plan is not available. Names no support mailbox."
+        "description": "Error shown on a self-hosted instance when the selected Premium plan is not available. Names no support mailbox."
     },
     "premiumDistributionPriceNote": "Uygulamanın bu sürümünde fiyatlar biraz daha yüksektir, çünkü her ödemenin {percent} kadarı dağıtım maliyetine gider.",
     "@premiumDistributionPriceNote": {
-        "description": "Note under the Plutonium plan prices in app builds whose prices include an extra charge for the place the app was installed from. percent is a formatted percentage such as 5%.",
+        "description": "Note under the Premium plan prices in app builds whose prices include an extra charge for the place the app was installed from. percent is a formatted percentage such as 5%.",
         "placeholders": {
             "percent": {
                 "type": "String"
@@ -14120,7 +14120,7 @@
         }
     },
     "premiumCompletePaymentTitle": "Ödemeyi tamamla",
-    "premiumCompletePaymentBody": "Ödemeyi tamamlamak için şimdi Stripe'a yönlendiriliyorsun. Tamamladıktan sonra Fluxer'a geri dön.",
+    "premiumCompletePaymentBody": "Ödemeyi tamamlamak için şimdi Stripe'a yönlendiriliyorsun. Tamamladıktan sonra Horizont'a geri dön.",
     "premiumChoosePaymentMethodTitle": "Ödeme yöntemi seç",
     "premiumPixPaymentPromptDescription": "Brezilya'daki bankandan doğrudan yinelenen ödemeleri yetkilendirmek için Pix automático ile öde. Ya da Stripe'ın bir sonraki ekranında kredi kartı girmek için Kart kullan seçeneğini seç.",
     "premiumUsePix": "Pix kullan",
@@ -14132,7 +14132,7 @@
     "premiumAlreadyVisionaryTitle": "Zaten Visionary üyesisin",
     "premiumAlreadyVisionaryBody": "Visionary zaten kalıcı erişim içerir, bu yüzden yinelenen bir aboneliğe gerek yok. Yine de başkalarına hediye alabilirsin.",
     "premiumExistingSubscriptionTitle": "Abonelik zaten mevcut",
-    "premiumExistingSubscriptionBody": "Bu hesap için mevcut bir Fluxer Plutonium aboneliği bulduk. Ödeme ayrıntılarını güncellemek veya yenileme durumunu kontrol etmek için aboneliğini güvenli fatura portalından yönetebilirsin. Ödemeni az önce yaptıysan bir dakika bekleyip bu sayfayı yeniden aç.",
+    "premiumExistingSubscriptionBody": "Bu hesap için mevcut bir Premium aboneliği bulduk. Ödeme ayrıntılarını güncellemek veya yenileme durumunu kontrol etmek için aboneliğini güvenli fatura portalından yönetebilirsin. Ödemeni az önce yaptıysan bir dakika bekleyip bu sayfayı yeniden aç.",
     "premiumPurchasesDisabledTitle": "Satın alımlar kullanılamıyor",
     "premiumPurchasesDisabledBody": "Bu hesap için satın alımlar devre dışı bırakıldı. Yanlış görünüyorsa {supportEmail} ile iletişime geç.",
     "@premiumPurchasesDisabledBody": {
@@ -14143,12 +14143,12 @@
             }
         }
     },
-    "premiumPurchasesDisabledBodySelfHosted": "Bu hesap için satın alımlar devre dışı bırakıldı. Yanlış görünüyorsa bu Fluxer sunucusunun yöneticileriyle iletişime geç.",
+    "premiumPurchasesDisabledBodySelfHosted": "Bu hesap için satın alımlar devre dışı bırakıldı. Yanlış görünüyorsa bu Horizont sunucusunun yöneticileriyle iletişime geç.",
     "@premiumPurchasesDisabledBodySelfHosted": {
         "description": "Shown on a self-hosted instance when purchases are disabled for the account. Names no email address."
     },
-    "premiumClaimAccountToPurchase": "Fluxer Plutonium satın almak için hesabını sahiplen.",
-    "premiumVerifyEmailToPurchase": "Fluxer Plutonium satın almadan önce e-postanı doğrulaman gerekiyor.",
+    "premiumClaimAccountToPurchase": "Premium satın almak için hesabını sahiplen.",
+    "premiumVerifyEmailToPurchase": "Premium satın almadan önce e-postanı doğrulaman gerekiyor.",
     "premiumPerkCommunities": "Topluluklar",
     "premiumPerkMessageCharacterLimit": "Mesaj karakter sınırı",
     "premiumPerkFileUploadSize": "Dosya yükleme boyutu",
@@ -14187,8 +14187,8 @@
     "storePlutoniumHighlightsMore": "Ve daha fazlası",
     "storePlutoniumRenewsThroughPlay": "İptal edene kadar Google Play üzerinden otomatik olarak yenilenir.",
     "storePlutoniumRenewsThroughAppStore": "İptal edene kadar App Store üzerinden otomatik olarak yenilenir.",
-    "storePlutoniumAlreadySubscribed": "Zaten bir Fluxer Plutonium aboneliğin var.",
-    "storePlutoniumWaiting": "Satın alma alındı. Plutonium etkinleştiğinde burada görünecek.",
+    "storePlutoniumAlreadySubscribed": "Zaten bir Premium aboneliğin var.",
+    "storePlutoniumWaiting": "Satın alma alındı. Premium etkinleştiğinde burada görünecek.",
     "storePlutoniumVisionaryStatus": "Visionary zaten kalıcı erişim içerdiği için yinelenen bir aboneliğe gerek yok.",
     "userSettingsNavShortcuts": "Kısayollar",
     "@userSettingsNavShortcuts": {
@@ -15282,7 +15282,7 @@
     "@homeQuickActionDms": {
         "description": "Home screen quick action that opens Direct Messages."
     },
-    "assistantNeedsLogin": "Önce Fluxer'ı aç ve giriş yap.",
+    "assistantNeedsLogin": "Önce Horizont'ı aç ve giriş yap.",
     "@assistantNeedsLogin": {
         "description": "Siri/Shortcuts result when the user is logged out."
     },
@@ -15290,7 +15290,7 @@
     "@assistantNotInVoice": {
         "description": "Siri/Shortcuts result when mute or leave runs with no live call."
     },
-    "assistantNotFound": "Fluxer bunu bulamadı.",
+    "assistantNotFound": "Horizont bunu bulamadı.",
     "@assistantNotFound": {
         "description": "Siri/Shortcuts result when a friend, channel, or community cannot be resolved."
     },
@@ -15298,7 +15298,7 @@
     "@assistantDmsDisabled": {
         "description": "Siri/Shortcuts result when DM actions are blocked by instance config."
     },
-    "assistantFailed": "Fluxer bunu tamamlayamadı.",
+    "assistantFailed": "Horizont bunu tamamlayamadı.",
     "@assistantFailed": {
         "description": "Siri/Shortcuts fallback when an assistant command fails."
     },
@@ -15315,7 +15315,7 @@
             }
         }
     },
-    "assistantOkOpened": "Fluxer açılıyor.",
+    "assistantOkOpened": "Horizont açılıyor.",
     "applicationsTitle": "Uygulamalar",
     "@applicationsTitle": {
         "description": "Title for the developer Applications settings tab."
@@ -16176,7 +16176,7 @@
     },
     "notificationsPushDeliveryRelayOff": "Kapalı",
     "@notificationsPushDeliveryRelayOff": {
-        "description": "Fluxer relay is required but not enabled for this device."
+        "description": "Horizont relay is required but not enabled for this device."
     },
     "appIconAndroidChangeConfirm": "Simgeyi değiştir",
     "@appIconAndroidChangeConfirm": {
@@ -16964,7 +16964,7 @@
     "@errorContentBlockedMessage": {
         "description": "Body of the content blocked dialog on the official instance."
     },
-    "errorContentBlockedSelfHostedMessage": "İşlemin güvenlik sistemlerimiz tarafından işaretlendiği için tamamlanamadı. Bunun bir hata olduğunu düşünüyorsan lütfen bu Fluxer sunucusunun yöneticileriyle iletişime geç.",
+    "errorContentBlockedSelfHostedMessage": "İşlemin güvenlik sistemlerimiz tarafından işaretlendiği için tamamlanamadı. Bunun bir hata olduğunu düşünüyorsan lütfen bu Horizont sunucusunun yöneticileriyle iletişime geç.",
     "@errorContentBlockedSelfHostedMessage": {
         "description": "Body of the content blocked dialog on a self-hosted instance."
     },
@@ -17639,7 +17639,7 @@
     },
     "storePlutoniumRestorePurchases": "Satın alımları geri yükle",
     "@storePlutoniumRestorePurchases": {
-        "description": "Button on the iOS Plutonium store page that restores App Store subscriptions bought with the same Apple ID."
+        "description": "Button on the iOS Premium store page that restores App Store subscriptions bought with the same Apple ID."
     },
     "notificationsPushDeliveryProviderLabel": "Anlık bildirim sağlayıcısı",
     "@notificationsPushDeliveryProviderLabel": {
@@ -17665,17 +17665,17 @@
     "@notificationsPushDeliveryGatewayLabel": {
         "description": "Label for the UnifiedPush gateway host on notification settings."
     },
-    "notificationsPushDeliveryRelayLabel": "Fluxer Push aktarıcısı",
+    "notificationsPushDeliveryRelayLabel": "Horizont Push aktarıcısı",
     "@notificationsPushDeliveryRelayLabel": {
-        "description": "Label for Fluxer Push relay status on notification settings."
+        "description": "Label for Horizont Push relay status on notification settings."
     },
     "notificationsPushDeliveryRelayInUse": "Kullanımda",
     "@notificationsPushDeliveryRelayInUse": {
-        "description": "Fluxer relay is active for this device."
+        "description": "Horizont relay is active for this device."
     },
     "notificationsPushDeliveryRelayNotUsed": "Kullanılmıyor",
     "@notificationsPushDeliveryRelayNotUsed": {
-        "description": "This push provider does not use the Fluxer relay."
+        "description": "This push provider does not use the Horizont relay."
     },
     "appIconSectionDescriptionAndroid": "Ana ekranında hangi simgenin görüneceğini seç. Simgeyi değiştirmek uygulamayı yeniden başlatır.",
     "@appIconSectionDescriptionAndroid": {
@@ -17685,7 +17685,7 @@
     "@appIconAndroidChangeTitle": {
         "description": "Title for the confirmation sheet before changing the app icon on Android."
     },
-    "appIconAndroidChangeDescription": "Yeni ana ekran simgesini uygulamak için Fluxer yeniden başlatılacak.",
+    "appIconAndroidChangeDescription": "Yeni ana ekran simgesini uygulamak için Horizont yeniden başlatılacak.",
     "@appIconAndroidChangeDescription": {
         "description": "Body for the confirmation sheet before changing the app icon on Android."
     },
@@ -17713,13 +17713,13 @@
     "@appIconOptionGreyscaleBrutalist": {
         "description": "App icon option for the greyscale brutalist alternate icon."
     },
-    "advancedCrashReportingSectionDescription": "Çökme ve performans verilerini paylaşarak Fluxer'ın bu uygulamadaki hataları düzeltmesine yardımcı ol. Bu ayar varsayılan olarak kapalıdır.",
+    "advancedCrashReportingSectionDescription": "Çökme ve performans verilerini paylaşarak Horizont'ın bu uygulamadaki hataları düzeltmesine yardımcı ol. Bu ayar varsayılan olarak kapalıdır.",
     "@advancedCrashReportingSectionDescription": {
-        "description": "Advanced settings section description for opt-in crash and performance reporting, which is off until the user turns it on. Keep the name Fluxer as is. Fluxer is the company that runs the error tracker."
+        "description": "Advanced settings section description for opt-in crash and performance reporting, which is off until the user turns it on. Keep the name Horizont as is. Horizont is the company that runs the error tracker."
     },
-    "advancedCrashReportingDescription": "Raporlar, başka bir sunucuya giriş yapmış olsan bile Fluxer'ın hata izleyicisine gider. Bu yüklemeye ait rastgele bir kimlikle ilişkilendirilir ve hesap kimliğini, sunucu adlarını veya mesaj içeriğini içermez.",
+    "advancedCrashReportingDescription": "Raporlar, başka bir sunucuya giriş yapmış olsan bile Horizont'ın hata izleyicisine gider. Bu yüklemeye ait rastgele bir kimlikle ilişkilendirilir ve hesap kimliğini, sunucu adlarını veya mesaj içeriğini içermez.",
     "@advancedCrashReportingDescription": {
-        "description": "Toggle description for crash and performance reporting. Reports always go to the error tracker run by Fluxer, the company, never to the instance the user is signed in to, and leave out instance names, IDs and message content. Keep the name Fluxer as is."
+        "description": "Toggle description for crash and performance reporting. Reports always go to the error tracker run by Horizont, the company, never to the instance the user is signed in to, and leave out instance names, IDs and message content. Keep the name Horizont as is."
     },
     "observabilityReportingConsentTitle": "Çökmeleri düzeltmeye yardım et",
     "@observabilityReportingConsentTitle": {
@@ -17741,13 +17741,13 @@
     },
     "userSettingsGiveFeedback": "Geri bildirim ver",
     "@userSettingsGiveFeedback": {
-        "description": "User settings navigation action to open the Fluxer feedback site."
+        "description": "User settings navigation action to open the Horizont feedback site."
     },
     "instanceInvalidDiscoveryResponse": "Bu sunucunun yapılandırması okunamadı. Adresi kontrol edip tekrar dene.",
     "@instanceInvalidDiscoveryResponse": {
         "description": "Error when the instance discovery document cannot be parsed."
     },
-    "instanceOutdatedForClient": "Bu sunucudaki Fluxer sürümü bu uygulama için çok eski. {domain} yöneticisinden Fluxer'ı güncellemesini iste.",
+    "instanceOutdatedForClient": "Bu sunucudaki Horizont sürümü bu uygulama için çok eski. {domain} yöneticisinden Horizont'ı güncellemesini iste.",
     "@instanceOutdatedForClient": {
         "description": "Error when the instance api_code_version is below what this client requires.",
         "placeholders": {
@@ -17756,7 +17756,7 @@
             }
         }
     },
-    "instanceRequiresNewerClient": "{domain}, bu uygulamadan daha yeni bir Fluxer sürümü çalıştırıyor. Uygulamayı güncelleyip tekrar dene.",
+    "instanceRequiresNewerClient": "{domain}, bu uygulamadan daha yeni bir Horizont sürümü çalıştırıyor. Uygulamayı güncelleyip tekrar dene.",
     "@instanceRequiresNewerClient": {
         "description": "Error when the instance speaks a protocol generation this client does not support.",
         "placeholders": {
@@ -18421,7 +18421,7 @@
     "@animatedImageUseStatic": {
         "description": "Body of the dialog shown when an animated image can't be used on this account."
     },
-    "gatewayOfflineToast": "Çevrimdışısın. Fluxer, tekrar çevrimiçi olduğunda yeniden bağlanır.",
+    "gatewayOfflineToast": "Çevrimdışısın. Horizont, tekrar çevrimiçi olduğunda yeniden bağlanır.",
     "@gatewayOfflineToast": {
         "description": "Banner shown instead of the reconnecting message when the device has no network connection. The app keeps showing cached content and reconnects on its own."
     },
@@ -18607,7 +18607,7 @@
     "@registerDateOfBirthNotSet": {
         "description": "VoiceOver value of the date of birth field before a date is chosen."
     },
-    "registerConsentBuiltInRules": "Bu Fluxer sunucusunun uygunsuz içeriğe ve kötü niyetli kullanıcılara hiç tolerans göstermediğini ve yöneticilerinin bu kuralları ihlal eden içerikleri ve hesapları kaldırabileceğini kabul ediyorum.",
+    "registerConsentBuiltInRules": "Bu Horizont sunucusunun uygunsuz içeriğe ve kötü niyetli kullanıcılara hiç tolerans göstermediğini ve yöneticilerinin bu kuralları ihlal eden içerikleri ve hesapları kaldırabileceğini kabul ediyorum.",
     "@registerConsentBuiltInRules": {
         "description": "Sign-up consent checkbox text on an instance that has no terms or privacy policy links."
     },
@@ -18643,9 +18643,9 @@
     "@stickerPickerNoResultsBody": {
         "description": "Body shown in the sticker picker when the search matches nothing."
     },
-    "stickerPlutoniumUpsellText": "Plutonium ile {communityCount} içinden {stickerCount} kullanabilirsin.",
+    "stickerPlutoniumUpsellText": "Premium ile {communityCount} içinden {stickerCount} kullanabilirsin.",
     "@stickerPlutoniumUpsellText": {
-        "description": "Upsell banner text in the sticker picker for users without Plutonium. {stickerCount} is a sticker count label and {communityCount} is a community count label.",
+        "description": "Upsell banner text in the sticker picker for users without Premium. {stickerCount} is a sticker count label and {communityCount} is a community count label.",
         "placeholders": {
             "stickerCount": {
                 "type": "String"
@@ -18745,9 +18745,9 @@
     "@operatorPassHideCount": {
         "description": "Switch to hide Operator Pass count on the badge."
     },
-    "plutoniumNotSoldHere": "Plutonium, uygulamanın bu sürümünde satın alınamaz.",
+    "plutoniumNotSoldHere": "Premium, uygulamanın bu sürümünde satın alınamaz.",
     "@plutoniumNotSoldHere": {
-        "description": "Body of the sheet shown when someone taps a Plutonium upsell in a build that does not sell Plutonium, and the message on the Plutonium page when purchases are off in this build."
+        "description": "Body of the sheet shown when someone taps a Premium upsell in a build that does not sell Premium, and the message on the Premium page when purchases are off in this build."
     },
     "sudoEmailCodeSend": "Bana e-postayla kod gönder",
     "@sudoEmailCodeSend": {
@@ -18845,13 +18845,13 @@
     "@dangerZoneDeleteNowConfirmBody": {
         "description": "Body of the confirmation sheet after tapping \"Delete now\"."
     },
-    "dangerZoneDeleteAppStoreBilling": "Plutonium aboneliğin Apple tarafından faturalandırılıyor. Hesabını silmek aboneliği iptal etmez, bu yüzden önce App Store'da iptal et.",
+    "dangerZoneDeleteAppStoreBilling": "Premium aboneliğin Apple tarafından faturalandırılıyor. Hesabını silmek aboneliği iptal etmez, bu yüzden önce App Store'da iptal et.",
     "@dangerZoneDeleteAppStoreBilling": {
-        "description": "Notice in the delete account sheet when the Plutonium subscription was bought in the App Store."
+        "description": "Notice in the delete account sheet when the Premium subscription was bought in the App Store."
     },
-    "dangerZoneDeleteGooglePlayBilling": "Plutonium aboneliğin Google Play tarafından faturalandırılıyor. Hesabını silmek aboneliği iptal etmez, bu yüzden önce Google Play'de iptal et.",
+    "dangerZoneDeleteGooglePlayBilling": "Premium aboneliğin Google Play tarafından faturalandırılıyor. Hesabını silmek aboneliği iptal etmez, bu yüzden önce Google Play'de iptal et.",
     "@dangerZoneDeleteGooglePlayBilling": {
-        "description": "Notice in the delete account sheet when the Plutonium subscription was bought in Google Play."
+        "description": "Notice in the delete account sheet when the Premium subscription was bought in Google Play."
     },
     "dangerZoneDeleteOwnsCommunitiesList": "Bu toplulukların sahibisin. Hesabını silmeden önce her birini sil veya başka bir üyeye devret.",
     "@dangerZoneDeleteOwnsCommunitiesList": {
@@ -18873,7 +18873,7 @@
     "@matureMediaMinorLockedLabel": {
         "description": "Shown on blurred sensitive media when the account belongs to a minor, in place of the reveal button."
     },
-    "matureContentAppLockedBody": "iPhone ve iPad'de 18+ içerik kapalı. 18+ olarak işaretlenmiş toplulukları ve kanalları burada görüntülemek için Fluxer'ı web'de veya masaüstünde aç, ayarlarında “Gizlilik” bölümüne git ve “iPhone ve iPad'de 18+ içeriğe izin ver” seçeneğini aç.",
+    "matureContentAppLockedBody": "iPhone ve iPad'de 18+ içerik kapalı. 18+ olarak işaretlenmiş toplulukları ve kanalları burada görüntülemek için Horizont'ı web'de veya masaüstünde aç, ayarlarında “Gizlilik” bölümüne git ve “iPhone ve iPad'de 18+ içeriğe izin ver” seçeneğini aç.",
     "@matureContentAppLockedBody": {
         "description": "Body of the gate shown in place of an 18+ community or channel in the iOS app when the account has not allowed 18+ content on the web. The quoted labels must match the web app's Privacy tab and switch."
     },
@@ -18881,15 +18881,15 @@
     "@matureMessageHiddenPreview": {
         "description": "Shown instead of a message preview in the inbox, mentions, saved messages and the DM list when 18+ content is not available to the account or device."
     },
-    "ageRangeUnderMinimumTitle": "Fluxer bu hesapta kullanılamıyor",
+    "ageRangeUnderMinimumTitle": "Horizont bu hesapta kullanılamıyor",
     "@ageRangeUnderMinimumTitle": {
         "description": "Title of the full-screen page shown on iPhone and iPad when the age range shared by the Apple Account is under 13."
     },
-    "ageRangeUnderMinimumBody": "Apple Hesabının paylaştığı yaş aralığı 13'ün altında. Fluxer yalnızca 13 yaş ve üzerindeki kişiler içindir.",
+    "ageRangeUnderMinimumBody": "Apple Hesabının paylaştığı yaş aralığı 13'ün altında. Horizont yalnızca 13 yaş ve üzerindeki kişiler içindir.",
     "@ageRangeUnderMinimumBody": {
         "description": "Body of the full-screen page shown on iPhone and iPad when the age range shared by the Apple Account is under 13."
     },
-    "sensitiveContentAppLockedHint": "Burada “Göster” seçeneğini seçmek için Fluxer'ı web'de veya masaüstünde aç, ayarlarında “Gizlilik” bölümüne git ve “iPhone ve iPad'de 18+ içeriğe izin ver” seçeneğini aç.",
+    "sensitiveContentAppLockedHint": "Burada “Göster” seçeneğini seçmek için Horizont'ı web'de veya masaüstünde aç, ayarlarında “Gizlilik” bölümüne git ve “iPhone ve iPad'de 18+ içeriğe izin ver” seçeneğini aç.",
     "@sensitiveContentAppLockedHint": {
         "description": "Hint under the sensitive content settings in the iOS app when the account has not allowed 18+ content on the web. The quoted labels must match the web app's labels."
     },
@@ -18950,7 +18950,7 @@
     "@reportFlowSelectedCommunity": {
         "description": "Report sheet heading above the card of the community being reported."
     },
-    "reportFlowThankYouBodySelfHosted": "Bu Fluxer sunucusunun yöneticileri raporunu inceleyecek. Raporun senden geldiğini belli etmeyeceğiz.",
+    "reportFlowThankYouBodySelfHosted": "Bu Horizont sunucusunun yöneticileri raporunu inceleyecek. Raporun senden geldiğini belli etmeyeceğiz.",
     "@reportFlowThankYouBodySelfHosted": {
         "description": "Report sheet thank-you text on a self-hosted instance, where the instance administrators review reports."
     },
@@ -19016,49 +19016,49 @@
     "storePlutoniumManageHeading": "Aboneliğin",
     "storePlutoniumAppleEula": "Apple'ın standart Kullanım Koşulları (EULA)",
     "@storePlutoniumAppleEula": {
-        "description": "Link under the iOS Plutonium buttons to Apple's standard end user licence agreement."
+        "description": "Link under the iOS Premium buttons to Apple's standard end user licence agreement."
     },
-    "storePlutoniumRestoreDone": "Plutonium aboneliğin geri yüklendi.",
+    "storePlutoniumRestoreDone": "Premium aboneliğin geri yüklendi.",
     "@storePlutoniumRestoreDone": {
-        "description": "Toast after \"Restore purchases\" on the iOS Plutonium page found and restored a subscription."
+        "description": "Toast after \"Restore purchases\" on the iOS Premium page found and restored a subscription."
     },
-    "storePlutoniumRestoreNothing": "Bu Apple Hesabı için geri yüklenecek bir Plutonium aboneliği yok.",
+    "storePlutoniumRestoreNothing": "Bu Apple Hesabı için geri yüklenecek bir Premium aboneliği yok.",
     "@storePlutoniumRestoreNothing": {
-        "description": "Toast after \"Restore purchases\" on the iOS Plutonium page found nothing to restore."
+        "description": "Toast after \"Restore purchases\" on the iOS Premium page found nothing to restore."
     },
     "storePlutoniumRestoreFailed": "Satın alımlar geri yüklenemedi. Birazdan tekrar dene.",
     "@storePlutoniumRestoreFailed": {
-        "description": "Toast when \"Restore purchases\" on the iOS Plutonium page failed."
+        "description": "Toast when \"Restore purchases\" on the iOS Premium page failed."
     },
-    "storePlutoniumOwnedByOtherAccount": "Bu cihazdaki Apple Hesabı, farklı bir Fluxer hesabı için zaten Plutonium ödemesi yapıyor.",
+    "storePlutoniumOwnedByOtherAccount": "Bu cihazdaki Apple Hesabı, farklı bir Horizont hesabı için zaten Premium ödemesi yapıyor.",
     "@storePlutoniumOwnedByOtherAccount": {
-        "description": "Shown on the iOS Plutonium page when the App Store subscription on this device belongs to another Fluxer account."
+        "description": "Shown on the iOS Premium page when the App Store subscription on this device belongs to another Horizont account."
     },
-    "storePlutoniumClaimFailedTitle": "Plutonium eklenmedi",
+    "storePlutoniumClaimFailedTitle": "Premium eklenmedi",
     "@storePlutoniumClaimFailedTitle": {
-        "description": "Title of the dialog shown when the App Store confirmed a purchase but the server refused to add Plutonium."
+        "description": "Title of the dialog shown when the App Store confirmed a purchase but the server refused to add Premium."
     },
-    "storePlutoniumClaimFailedBody": "App Store satın alımını onayladı ancak Plutonium bu hesaba eklenemedi. Tekrar denemek için “Satın alımları geri yükle” seçeneğine dokun veya sorun devam ederse destek ekibiyle iletişime geç.",
+    "storePlutoniumClaimFailedBody": "App Store satın alımını onayladı ancak Premium bu hesaba eklenemedi. Tekrar denemek için “Satın alımları geri yükle” seçeneğine dokun veya sorun devam ederse destek ekibiyle iletişime geç.",
     "@storePlutoniumClaimFailedBody": {
-        "description": "Body of the dialog shown when the App Store confirmed a purchase but the server refused to add Plutonium."
+        "description": "Body of the dialog shown when the App Store confirmed a purchase but the server refused to add Premium."
     },
-    "storePlutoniumApprovalPending": "Satın alımın onay bekliyor. Onaylandığında Plutonium hesabına eklenir.",
+    "storePlutoniumApprovalPending": "Satın alımın onay bekliyor. Onaylandığında Premium hesabına eklenir.",
     "@storePlutoniumApprovalPending": {
-        "description": "Status line on the Plutonium page while a purchase waits for approval, for example Ask to Buy."
+        "description": "Status line on the Premium page while a purchase waits for approval, for example Ask to Buy."
     },
-    "storePlutoniumLoadFailed": "Plutonium planları yüklenemedi. Bağlantını kontrol edip tekrar dene.",
+    "storePlutoniumLoadFailed": "Premium planları yüklenemedi. Bağlantını kontrol edip tekrar dene.",
     "@storePlutoniumLoadFailed": {
-        "description": "Message on the Plutonium page when the plans failed to load."
+        "description": "Message on the Premium page when the plans failed to load."
     },
     "storePlutoniumRetry": "Tekrar dene",
     "@storePlutoniumRetry": {
-        "description": "Button on the Plutonium page that loads the plans again after a failure."
+        "description": "Button on the Premium page that loads the plans again after a failure."
     },
-    "observabilityReportingConsentSubtitle": "Fluxer beklenmedik şekilde kapandı. Çökme raporu göndermek, sorunu daha hızlı bulup düzeltmemize yardımcı olur.",
+    "observabilityReportingConsentSubtitle": "Horizont beklenmedik şekilde kapandı. Çökme raporu göndermek, sorunu daha hızlı bulup düzeltmemize yardımcı olur.",
     "@observabilityReportingConsentSubtitle": {
-        "description": "Subtitle on the post-crash crash reporting opt-in sheet. Keep the name Fluxer as is."
+        "description": "Subtitle on the post-crash crash reporting opt-in sheet. Keep the name Horizont as is."
     },
-    "observabilityReportingConsentBody": "Raporlar; çökme günlüklerini, hataları, performans verilerini, ağ isteği sürelerini ve bir soruna yol açan ekranlarla dokunuşları içerir ve bu yükleme için rastgele bir kimliğe bağlanır. Raporlar hiçbir zaman mesaj içeriği içermez ve yalnızca Fluxer'ın kendi hata izleyicisine gider. Bunu istediğin zaman kapatabilirsin.",
+    "observabilityReportingConsentBody": "Raporlar; çökme günlüklerini, hataları, performans verilerini, ağ isteği sürelerini ve bir soruna yol açan ekranlarla dokunuşları içerir ve bu yükleme için rastgele bir kimliğe bağlanır. Raporlar hiçbir zaman mesaj içeriği içermez ve yalnızca Horizont'ın kendi hata izleyicisine gider. Bunu istediğin zaman kapatabilirsin.",
     "@observabilityReportingConsentBody": {
         "description": "Body copy on the post-crash crash reporting opt-in sheet explaining what is collected."
     },
@@ -19109,7 +19109,7 @@
     "@userSettingsNavHelp": {
         "description": "User settings navigation item that opens the help center on the official instance."
     },
-    "instanceInsecureConnection": "{domain} güvenli bağlantı (https) kullanmıyor. Fluxer, yalnızca yerel ağındaki sunuculara http üzerinden bağlanır.",
+    "instanceInsecureConnection": "{domain} güvenli bağlantı (https) kullanmıyor. Horizont, yalnızca yerel ağındaki sunuculara http üzerinden bağlanır.",
     "@instanceInsecureConnection": {
         "description": "Error when adding an instance whose address uses http on the public internet. domain is the instance address.",
         "placeholders": {
@@ -19418,7 +19418,7 @@
     },
     "notificationChannelDescription": "Mesajlar ve uyarılar",
     "@notificationChannelDescription": {
-        "description": "Description shown for Fluxer notification channels in Android settings."
+        "description": "Description shown for Horizont notification channels in Android settings."
     },
     "notificationNewMessageFallback": "Yeni mesaj",
     "@notificationNewMessageFallback": {
@@ -19581,7 +19581,7 @@
     },
     "loginHeading": "{productName} hesabına giriş yap",
     "@loginHeading": {
-        "description": "Heading on the sign-in screen. {productName} is the name of the instance the user is signing in to, for example Fluxer.",
+        "description": "Heading on the sign-in screen. {productName} is the name of the instance the user is signing in to, for example Horizont.",
         "placeholders": {
             "productName": {
                 "type": "String"
@@ -19834,7 +19834,7 @@
     "@voiceAudioProcessingCustomNoSuppression": {
         "description": "Tooltip in the voice status for the custom profile without noise suppression."
     },
-    "audioAndVideoExternalProcessorWarning": "Görünüşe göre {processor} kullanıyorsun. Üzerine Fluxer'ın ses işlemesini de eklemek sesin dalgalanmasına veya bozulmasına neden olabilir. Doğrudan giriş, sesini hiç değiştirmeden aktarır.",
+    "audioAndVideoExternalProcessorWarning": "Görünüşe göre {processor} kullanıyorsun. Üzerine Horizont'ın ses işlemesini de eklemek sesin dalgalanmasına veya bozulmasına neden olabilir. Doğrudan giriş, sesini hiç değiştirmeden aktarır.",
     "@audioAndVideoExternalProcessorWarning": {
         "description": "Warning when the input device belongs to external audio software. {processor} is a product name such as NVIDIA Broadcast.",
         "placeholders": {
@@ -19873,7 +19873,7 @@
             },
             "premiumProductName": {
                 "type": "String",
-                "example": "Plutonium"
+                "example": "Premium"
             },
             "resolution": {
                 "type": "String"
@@ -19893,7 +19893,7 @@
         "placeholders": {
             "premiumProductName": {
                 "type": "String",
-                "example": "Plutonium"
+                "example": "Premium"
             }
         }
     },
@@ -19911,7 +19911,7 @@
         "placeholders": {
             "premiumProductName": {
                 "type": "String",
-                "example": "Plutonium"
+                "example": "Premium"
             }
         }
     },
@@ -19929,7 +19929,7 @@
         "placeholders": {
             "premiumProductName": {
                 "type": "String",
-                "example": "Plutonium"
+                "example": "Premium"
             }
         }
     },
@@ -20073,9 +20073,9 @@
     },
     "notificationsPushDeliveryBackgroundRestricted": "Kısıtlı",
     "@notificationsPushDeliveryBackgroundRestricted": {
-        "description": "Shown when Android blocked Fluxer from handling a push in the background because of battery restrictions."
+        "description": "Shown when Android blocked Horizont from handling a push in the background because of battery restrictions."
     },
-    "notificationsPushDeliveryBackgroundAllowAccessibility": "Arka plan teslimatı kısıtlandı. Bildirimlerin zamanında gelmesi için Fluxer uygulamasının arka planda çalışmasına izin ver",
+    "notificationsPushDeliveryBackgroundAllowAccessibility": "Arka plan teslimatı kısıtlandı. Bildirimlerin zamanında gelmesi için Horizont uygulamasının arka planda çalışmasına izin ver",
     "@notificationsPushDeliveryBackgroundAllowAccessibility": {
         "description": "Accessibility label for the row that opens the system prompt to lift battery restrictions."
     },
@@ -20190,7 +20190,7 @@
     "@appLockConfigure": {
         "description": "App lock: appLockConfigure"
     },
-    "appLockSettingDescription": "Fluxer, seçtiğin süre boyunca arka planda kaldıktan sonra PIN kodunu sorar. Uygulama kilidi, bu cihazdaki her hesap için geçerlidir.",
+    "appLockSettingDescription": "Horizont, seçtiğin süre boyunca arka planda kaldıktan sonra PIN kodunu sorar. Uygulama kilidi, bu cihazdaki her hesap için geçerlidir.",
     "@appLockSettingDescription": {
         "description": "App lock: appLockSettingDescription"
     },
@@ -20230,7 +20230,7 @@
     "@appLockTurnOffConfirmTitle": {
         "description": "App lock: appLockTurnOffConfirmTitle"
     },
-    "appLockTurnOffConfirmBody": "Fluxer PIN sormadan açılacak.",
+    "appLockTurnOffConfirmBody": "Horizont PIN sormadan açılacak.",
     "@appLockTurnOffConfirmBody": {
         "description": "App lock: appLockTurnOffConfirmBody"
     },
@@ -20272,7 +20272,7 @@
     "@appLockTooManyAttemptsShort": {
         "description": "App lock: appLockTooManyAttemptsShort"
     },
-    "appLockUnlockTitle": "Fluxer'ın kilidini aç",
+    "appLockUnlockTitle": "Horizont'ın kilidini aç",
     "@appLockUnlockTitle": {
         "description": "App lock: appLockUnlockTitle"
     },
@@ -20302,7 +20302,7 @@
     "@appLockSignOutConfirmBody": {
         "description": "App lock: appLockSignOutConfirmBody"
     },
-    "appLockBiometricReason": "Fluxer'ın kilidini aç",
+    "appLockBiometricReason": "Horizont'ın kilidini aç",
     "@appLockBiometricReason": {
         "description": "App lock: appLockBiometricReason"
     },
@@ -20361,7 +20361,7 @@
     "@appLockChangePinButton": {
         "description": "App lock: appLockChangePinButton"
     },
-    "appLockRowDescription": "Fluxer'ı açmak için PIN iste",
+    "appLockRowDescription": "Horizont'ı açmak için PIN iste",
     "@appLockRowDescription": {
         "description": "App lock: appLockRowDescription"
     },
@@ -20416,7 +20416,7 @@
             }
         }
     },
-    "instanceUnavailableBody": "Fluxer yeniden bağlanmayı denemeye devam ediyor. Bu sırada başka bir sunucudaki hesaba geçebilirsin.",
+    "instanceUnavailableBody": "Horizont yeniden bağlanmayı denemeye devam ediyor. Bu sırada başka bir sunucudaki hesaba geçebilirsin.",
     "@instanceUnavailableBody": {
         "description": "Body on the full-screen block shown when the active instance is down. The app retries on its own and the user can switch accounts."
     },
@@ -20424,7 +20424,7 @@
     "@instanceMaintenanceTitle": {
         "description": "Title on the full-screen block shown while the active instance is down for maintenance."
     },
-    "instanceMaintenanceBody": "{domain} şu anda bakımda. Tekrar erişilebilir olduğunda Fluxer kendiliğinden yeniden bağlanır.",
+    "instanceMaintenanceBody": "{domain} şu anda bakımda. Tekrar erişilebilir olduğunda Horizont kendiliğinden yeniden bağlanır.",
     "@instanceMaintenanceBody": {
         "description": "Body on the full-screen block shown while the active instance is down for maintenance.",
         "placeholders": {
@@ -20470,11 +20470,11 @@
     "@accessibilityAnnounceCallJoinsAndLeavesDescription": {
         "description": "Toggle description for screen reader announcements when people join or leave your voice call."
     },
-    "ageRangeUnlockUnderAdultGoogle": "Google Hesabındaki yaş aralığı 18'in altında olduğu için yetişkin içerik kapalı kalır. Yaş aralığı bu cihazda kalır ve Fluxer'a gönderilmez.",
+    "ageRangeUnlockUnderAdultGoogle": "Google Hesabındaki yaş aralığı 18'in altında olduğu için yetişkin içerik kapalı kalır. Yaş aralığı bu cihazda kalır ve Horizont'a gönderilmez.",
     "@ageRangeUnlockUnderAdultGoogle": {
         "description": "Shown in the sensitive content settings on Android when the age range from the Google Account is under 18. The app keeps it on the device and never sends it."
     },
-    "ageRangeUnlockUnderAdult": "Apple Hesabındaki yaş aralığı 18'in altında olduğu için yetişkin içerik kapalı kalır. Yaş aralığı bu cihazda kalır ve Fluxer'a gönderilmez.",
+    "ageRangeUnlockUnderAdult": "Apple Hesabındaki yaş aralığı 18'in altında olduğu için yetişkin içerik kapalı kalır. Yaş aralığı bu cihazda kalır ve Horizont'a gönderilmez.",
     "@ageRangeUnlockUnderAdult": {
         "description": "Shown in the sensitive content settings on iPhone and iPad when the age range from the Apple Account is under 18. The app keeps it on the device and never sends it."
     },
@@ -20540,9 +20540,9 @@
     "@voiceAnnounceServerUndeafened": {
         "description": "Screen reader announcement when a moderator removes your server deafen."
     },
-    "ageRangeUnlockDateOfBirthRequired": "Fluxer yaş aralığını kullanabilmeden önce hesabının bir doğum tarihine ihtiyacı var.",
+    "ageRangeUnlockDateOfBirthRequired": "Horizont yaş aralığını kullanabilmeden önce hesabının bir doğum tarihine ihtiyacı var.",
     "@ageRangeUnlockDateOfBirthRequired": {
-        "description": "Shown under the \"Unlock mature content\" button when the account has no date of birth, which Fluxer needs before it accepts an age range."
+        "description": "Shown under the \"Unlock mature content\" button when the account has no date of birth, which Horizont needs before it accepts an age range."
     },
     "voiceParticipantOptionsAction": "Katılımcı seçenekleri",
     "@voiceParticipantOptionsAction": {
@@ -20590,7 +20590,7 @@
     "@voiceAnnounceDisconnected": {
         "description": "Screen reader announcement when you leave or are removed from the voice call."
     },
-    "ageRangeUnderMinimumBodyGoogle": "Google Hesabının paylaştığı yaş aralığı 13'ün altında. Fluxer yalnızca 13 yaş ve üzeri kişiler içindir.",
+    "ageRangeUnderMinimumBodyGoogle": "Google Hesabının paylaştığı yaş aralığı 13'ün altında. Horizont yalnızca 13 yaş ve üzeri kişiler içindir.",
     "@ageRangeUnderMinimumBodyGoogle": {
         "description": "Body of the full-screen page shown on Android when the age range shared through Google Play is under 13."
     },
@@ -20831,7 +20831,7 @@
     },
     "giftLengthDays": "{count, plural, =1{1 gün} other{{count} gün}}",
     "@giftLengthDays": {
-        "description": "Short gift length in the gift list, where every gift is Plutonium.",
+        "description": "Short gift length in the gift list, where every gift is Premium.",
         "placeholders": {
             "count": {
                 "type": "int"
@@ -20840,7 +20840,7 @@
     },
     "giftLengthWeeks": "{count, plural, =1{1 hafta} other{{count} hafta}}",
     "@giftLengthWeeks": {
-        "description": "Short gift length in the gift list, where every gift is Plutonium.",
+        "description": "Short gift length in the gift list, where every gift is Premium.",
         "placeholders": {
             "count": {
                 "type": "int"
@@ -20849,7 +20849,7 @@
     },
     "giftLengthMonths": "{count, plural, =1{1 ay} other{{count} ay}}",
     "@giftLengthMonths": {
-        "description": "Short gift length in the gift list, where every gift is Plutonium.",
+        "description": "Short gift length in the gift list, where every gift is Premium.",
         "placeholders": {
             "count": {
                 "type": "int"
@@ -20858,7 +20858,7 @@
     },
     "giftLengthYears": "{count, plural, =1{1 yıl} other{{count} yıl}}",
     "@giftLengthYears": {
-        "description": "Short gift length in the gift list, where every gift is Plutonium.",
+        "description": "Short gift length in the gift list, where every gift is Premium.",
         "placeholders": {
             "count": {
                 "type": "int"
@@ -20937,7 +20937,7 @@
     },
     "giftInventoryRedeemConfirmBody": "Hesabına {duration} ekler ve sonrasında bunu kimseye gönderemezsin.",
     "@giftInventoryRedeemConfirmBody": {
-        "description": "Body of the confirmation before the buyer redeems one of their own gifts. duration is like 1 month of Plutonium.",
+        "description": "Body of the confirmation before the buyer redeems one of their own gifts. duration is like 1 month of Premium.",
         "placeholders": {
             "duration": {
                 "type": "String"
@@ -21011,7 +21011,7 @@
     },
     "giftSendDurationTitle": "{duration} gönder",
     "@giftSendDurationTitle": {
-        "description": "Title of the send dialog when only one gift length is ready. duration is like 1 month of Plutonium.",
+        "description": "Title of the send dialog when only one gift length is ready. duration is like 1 month of Premium.",
         "placeholders": {
             "duration": {
                 "type": "String"
@@ -21293,11 +21293,11 @@
     "@languageAndTimeDateFormatMonthFirst": {
         "description": "Date format option month/day/year."
     },
-    "appLockRowDescriptionEnabledImmediately": "Açık. Fluxer'dan ayrılır ayrılmaz uygulama kilitlenir.",
+    "appLockRowDescriptionEnabledImmediately": "Açık. Horizont'dan ayrılır ayrılmaz uygulama kilitlenir.",
     "@appLockRowDescriptionEnabledImmediately": {
         "description": "App lock: settings row description while app lock is on with no delay"
     },
-    "appLockRowDescriptionWithBiometric": "Fluxer'ı açmak için PIN veya {method} iste",
+    "appLockRowDescriptionWithBiometric": "Horizont'ı açmak için PIN veya {method} iste",
     "@appLockRowDescriptionWithBiometric": {
         "description": "App lock: appLockRowDescriptionWithBiometric",
         "placeholders": {
@@ -22964,7 +22964,7 @@
     },
     "keybindsGlobalKeybind": "Global tuş ataması",
     "@keybindsGlobalKeybind": {
-        "description": "Checkbox menu item. When on, the keybind works even when Fluxer is not focused."
+        "description": "Checkbox menu item. When on, the keybind works even when Horizont is not focused."
     },
     "keybindsDeleteKeybind": "Tuş atamasını sil",
     "@keybindsDeleteKeybind": {
@@ -23403,7 +23403,7 @@
     "@stageJoinFull": {
         "description": "Error shown when a stage channel is full."
     },
-    "stageJoinClientUnsupported": "Bu bağlantıdan henüz bu sahneye katılınamıyor. Fluxer'ı yeniden başlat ve tekrar dene.",
+    "stageJoinClientUnsupported": "Bu bağlantıdan henüz bu sahneye katılınamıyor. Horizont'ı yeniden başlat ve tekrar dene.",
     "@stageJoinClientUnsupported": {
         "description": "Error shown when the gateway does not support stage channels yet."
     },
@@ -25748,11 +25748,11 @@
     "@matureMediaBlurSkipTitle": {
         "description": "Title of the optional setting in the sensitive content settings that stops images and videos in 18+ channels from starting blurred."
     },
-    "matureMediaBlurSkipBody": "Bazı ülkelerde 18+ kanallardaki görsel ve videolar bulanık durur ve her birini göstermek için dokunman gerekir. Dokunmakla uğraşmamak için Apple Hesabındaki yaş aralığını paylaşabilirsin. Fluxer yaş aralığını yalnızca 18 veya üzeriyse alır. 18 yaş altı bir yaş aralığı bu cihazda kalır.",
+    "matureMediaBlurSkipBody": "Bazı ülkelerde 18+ kanallardaki görsel ve videolar bulanık durur ve her birini göstermek için dokunman gerekir. Dokunmakla uğraşmamak için Apple Hesabındaki yaş aralığını paylaşabilirsin. Horizont yaş aralığını yalnızca 18 veya üzeriyse alır. 18 yaş altı bir yaş aralığı bu cihazda kalır.",
     "@matureMediaBlurSkipBody": {
         "description": "Helper text under \"Show images and videos in 18+ channels without the blur\" in the sensitive content settings on iPhone and iPad."
     },
-    "matureMediaBlurSkipBodyGoogle": "Bazı ülkelerde 18+ kanallardaki görsel ve videolar bulanık durur ve her birini göstermek için dokunman gerekir. Dokunmakla uğraşmamak için Google Hesabındaki yaş aralığını paylaşabilirsin. Fluxer yaş aralığını yalnızca 18 veya üzeriyse alır. 18 yaş altı bir yaş aralığı bu cihazda kalır.",
+    "matureMediaBlurSkipBodyGoogle": "Bazı ülkelerde 18+ kanallardaki görsel ve videolar bulanık durur ve her birini göstermek için dokunman gerekir. Dokunmakla uğraşmamak için Google Hesabındaki yaş aralığını paylaşabilirsin. Horizont yaş aralığını yalnızca 18 veya üzeriyse alır. 18 yaş altı bir yaş aralığı bu cihazda kalır.",
     "@matureMediaBlurSkipBodyGoogle": {
         "description": "Helper text under \"Show images and videos in 18+ channels without the blur\" in the sensitive content settings on Android."
     },
@@ -25764,15 +25764,15 @@
     "@matureMediaBlurSkipButton": {
         "description": "Button under \"Show images and videos in 18+ channels without the blur\" that asks Apple or Google for the age range on the account."
     },
-    "matureMediaBlurSkipFailed": "Fluxer yaş aralığını kullanamadı. Lütfen daha sonra tekrar dene.",
+    "matureMediaBlurSkipFailed": "Horizont yaş aralığını kullanamadı. Lütfen daha sonra tekrar dene.",
     "@matureMediaBlurSkipFailed": {
         "description": "Hint under the \"Share age range\" button when sending the age range failed."
     },
-    "matureMediaBlurSkipSourceNotVerified": "Google, Google Hesabındaki yaşı doğrulamadığı için Fluxer bu yaşı bulanıklığı kaldırmak için kullanamıyor. Yine de her görsele veya videoya dokunarak gösterebilirsin.",
+    "matureMediaBlurSkipSourceNotVerified": "Google, Google Hesabındaki yaşı doğrulamadığı için Horizont bu yaşı bulanıklığı kaldırmak için kullanamıyor. Yine de her görsele veya videoya dokunarak gösterebilirsin.",
     "@matureMediaBlurSkipSourceNotVerified": {
         "description": "Hint under the \"Share age range\" button on Android when the age on the Google Account was only typed in by the user."
     },
-    "matureMediaBlurSkipInstallFromPlayHint": "Google Hesabındaki yaş aralığını paylaşmak için Fluxer'ın Google Play'den yüklenmiş olması gerekir.",
+    "matureMediaBlurSkipInstallFromPlayHint": "Google Hesabındaki yaş aralığını paylaşmak için Horizont'ın Google Play'den yüklenmiş olması gerekir.",
     "@matureMediaBlurSkipInstallFromPlayHint": {
         "description": "Hint under the \"Share age range\" button on Android when the app was not installed from Google Play."
     },
@@ -27203,11 +27203,11 @@
     "@favoriteItemsCopiesDiskFull": {
         "description": "Error when copies of favorites cannot be written because the disk is full."
     },
-    "favoriteItemsCopiesMissingFolder": "Fluxer klasörü bulamıyor. Sürücüyü yeniden bağla veya başka bir klasör seç.",
+    "favoriteItemsCopiesMissingFolder": "Horizont klasörü bulamıyor. Sürücüyü yeniden bağla veya başka bir klasör seç.",
     "@favoriteItemsCopiesMissingFolder": {
         "description": "Error when the folder for copies of favorites is gone, for example an unplugged drive."
     },
-    "favoriteItemsCopiesNoPermission": "Fluxer'ın bu klasöre yazma izni yok. Başka bir klasör seç veya izinlerini değiştir.",
+    "favoriteItemsCopiesNoPermission": "Horizont'ın bu klasöre yazma izni yok. Başka bir klasör seç veya izinlerini değiştir.",
     "@favoriteItemsCopiesNoPermission": {
         "description": "Error when the folder for copies of favorites cannot be written to."
     },
@@ -27235,7 +27235,7 @@
     "@favoriteItemsKeepCopies": {
         "description": "Switch in Favorites settings in the desktop app."
     },
-    "favoriteItemsKeepCopiesText": "Fluxer her favoriyi seçtiğin bir klasöre dosya olarak kaydeder ve favori ekleyip kaldırdığında klasörü günceller. Bir favorinin orijinal dosyası artık kullanılamıyorsa onu bu kopyadan geri yükleyebilirsin.",
+    "favoriteItemsKeepCopiesText": "Horizont her favoriyi seçtiğin bir klasöre dosya olarak kaydeder ve favori ekleyip kaldırdığında klasörü günceller. Bir favorinin orijinal dosyası artık kullanılamıyorsa onu bu kopyadan geri yükleyebilirsin.",
     "@favoriteItemsKeepCopiesText": {
         "description": "Description of the switch that keeps copies of favorites on this computer."
     },
@@ -27507,11 +27507,11 @@
             }
         }
     },
-    "favoriteItemsImportUnreadable": "Bu dosya okunamıyor. Bir Fluxer favori arşivi (.zip) veya bağlantı listesi (.txt) seç.",
+    "favoriteItemsImportUnreadable": "Bu dosya okunamıyor. Bir Horizont favori arşivi (.zip) veya bağlantı listesi (.txt) seç.",
     "@favoriteItemsImportUnreadable": {
         "description": "Toast when the chosen import file is not a favorites archive."
     },
-    "favoriteItemsImportNewer": "Bu arşiv Fluxer'ın daha yeni bir sürümüyle oluşturuldu. Uygulamayı güncelleyip tekrar dene.",
+    "favoriteItemsImportNewer": "Bu arşiv Horizont'ın daha yeni bir sürümüyle oluşturuldu. Uygulamayı güncelleyip tekrar dene.",
     "@favoriteItemsImportNewer": {
         "description": "Toast when the favorites archive has a newer format version."
     },
@@ -27742,7 +27742,7 @@
     },
     "favoriteItemsUploadUnsupported": "{name} Favorilere eklenemez. Bir görsel, GIF, video veya ses dosyası seç.",
     "@favoriteItemsUploadUnsupported": {
-        "description": "Toast when a file chosen for Favorites is not media that Fluxer can show.",
+        "description": "Toast when a file chosen for Favorites is not media that Horizont can show.",
         "placeholders": {
             "name": {
                 "type": "String"
@@ -27954,11 +27954,11 @@
     },
     "premiumPageAboutCompany": "Fluxer, İsveç'te küçük ve bağımsız bir şirket olan Fluxer Platform AB tarafından geliştiriliyor. Risk sermayesi almadık ve almayacağız da. Fluxer'ın masraflarını, onu kullanan ve desteklemeyi seçen kişiler karşılıyor.",
     "@premiumPageAboutCompany": {
-        "description": "Quote from the founder of Fluxer on the premium page, shown above his photo and name. Keep Fluxer Platform AB unchanged."
+        "description": "Quote from the founder of Horizont on the premium page, shown above his photo and name. Keep Fluxer Platform AB unchanged."
     },
     "premiumPageAboutFounderRole": "Fluxer'ın kurucusu",
     "@premiumPageAboutFounderRole": {
-        "description": "Role shown under the name of the founder of Fluxer, below his quote on the premium page."
+        "description": "Role shown under the name of the founder of Horizont, below his quote on the premium page."
     },
     "premiumPageAboutLink": "{productName} neden {premiumProductName} sunuyor",
     "@premiumPageAboutLink": {
@@ -28548,7 +28548,7 @@
     "@favoriteItemsKeepCopiesPhone": {
         "description": "Switch in Favorites settings in the phone app."
     },
-    "favoriteItemsKeepCopiesTextPhone": "Fluxer her favoriyi bu telefona dosya olarak kaydeder ve favori ekleyip kaldırdığında kopyaları günceller. Bir favorinin orijinal dosyası artık mevcut değilse onu bu kopyadan geri yükleyebilirsin.",
+    "favoriteItemsKeepCopiesTextPhone": "Horizont her favoriyi bu telefona dosya olarak kaydeder ve favori ekleyip kaldırdığında kopyaları günceller. Bir favorinin orijinal dosyası artık mevcut değilse onu bu kopyadan geri yükleyebilirsin.",
     "@favoriteItemsKeepCopiesTextPhone": {
         "description": "Description of the switch that keeps copies of favorites on this phone."
     },
@@ -28564,7 +28564,7 @@
     "@favoriteItemsCopiesDiskFullPhone": {
         "description": "Error when copies of favorites can't be saved because the phone is full."
     },
-    "favoriteItemsCopiesSaveFailedPhone": "Fluxer, kopyaları bu telefona kaydedemedi. Tekrar dene.",
+    "favoriteItemsCopiesSaveFailedPhone": "Horizont, kopyaları bu telefona kaydedemedi. Tekrar dene.",
     "@favoriteItemsCopiesSaveFailedPhone": {
         "description": "Error when copies of favorites can't be saved on a phone for another reason."
     },
@@ -29045,9 +29045,9 @@
     },
     "ageRangeUnlockNotNeeded": "Bulunduğun yerde 18+ kanallardaki görseller ve videolar başta bulanık görünmez, bu yüzden yaş aralığını paylaşman gerekmez.",
     "@ageRangeUnlockNotNeeded": {
-        "description": "Hint under the \"Share age range\" button when Fluxer does not need an age range in the region the user is in."
+        "description": "Hint under the \"Share age range\" button when Horizont does not need an age range in the region the user is in."
     },
-    "ageRangeUnlockDeviceNotTrusted": "Google Play bu cihazı doğrulayamadığı için Fluxer bu cihazdan alınan yaş aralığını kullanamıyor. Bu durum, Play Protect sertifikası olmayan cihazlarda yaşanabilir.",
+    "ageRangeUnlockDeviceNotTrusted": "Google Play bu cihazı doğrulayamadığı için Horizont bu cihazdan alınan yaş aralığını kullanamıyor. Bu durum, Play Protect sertifikası olmayan cihazlarda yaşanabilir.",
     "@ageRangeUnlockDeviceNotTrusted": {
         "description": "Hint under the \"Share age range\" button on Android when the Google Play device check failed, for example on a device that is not Play Protect certified."
     },
@@ -29528,7 +29528,7 @@
     "@accountsSettingLabel": {
         "description": "Label of the experimental setting that keeps several accounts signed in at once."
     },
-    "accountsSettingDescription": "Fluxer'da ve diğer sunucularda aynı anda birden fazla hesapla giriş yapmış olarak kalırsın. Hepsi için bir hesap çubuğu, bir hesap değiştirici ve ortak bir gelen kutusu bulunur.",
+    "accountsSettingDescription": "Horizont'da ve diğer sunucularda aynı anda birden fazla hesapla giriş yapmış olarak kalırsın. Hepsi için bir hesap çubuğu, bir hesap değiştirici ve ortak bir gelen kutusu bulunur.",
     "@accountsSettingDescription": {
         "description": "Description of the multiple accounts setting. \"Other instances\" means self-hosted servers."
     },
