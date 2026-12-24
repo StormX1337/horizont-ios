@@ -4,30 +4,31 @@ on:
   workflow_dispatch:
     inputs:
       step:
-        description: "setup: App-IDs bei Apple anlegen (nur einmal). testflight: App bauen und hochladen."
+        description: "setup: App-IDs bei Apple anlegen (nur einmal). testflight: App bauen und hochladen. iphone: App ohne bezahlten Apple-Account bauen."
         type: choice
-        options: [setup, testflight]
-        default: setup
+        options: [iphone, setup, testflight]
+        default: iphone
 
 permissions:
   contents: read
 
-concurrency: horizont-ios
+concurrency: horizont-ios-${{ inputs.step }}
 
 env:
   LANG: en_US.UTF-8
   LC_ALL: en_US.UTF-8
-  APPLE_TEAM_ID: ${{ secrets.APPLE_TEAM_ID }}
-  APPSTORE_ISSUER_ID: ${{ secrets.APPSTORE_ISSUER_ID }}
-  APPSTORE_KEY_ID: ${{ secrets.APPSTORE_KEY_ID }}
-  APPSTORE_PRIVATE_KEY: ${{ secrets.APPSTORE_PRIVATE_KEY }}
-  SIGNING_KEY: ${{ secrets.SIGNING_KEY }}
 
 jobs:
   setup:
     if: inputs.step == 'setup'
     runs-on: ubuntu-latest
     timeout-minutes: 15
+    env:
+      APPLE_TEAM_ID: ${{ secrets.APPLE_TEAM_ID }}
+      APPSTORE_ISSUER_ID: ${{ secrets.APPSTORE_ISSUER_ID }}
+      APPSTORE_KEY_ID: ${{ secrets.APPSTORE_KEY_ID }}
+      APPSTORE_PRIVATE_KEY: ${{ secrets.APPSTORE_PRIVATE_KEY }}
+      SIGNING_KEY: ${{ secrets.SIGNING_KEY }}
     steps:
       - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd
       - uses: ruby/setup-ruby@4c56a21280b36d862b5fc31348f463d60bdc55d5
@@ -36,11 +37,76 @@ jobs:
           bundler-cache: true
       - run: bundle exec fastlane ios horizont_setup
 
+  iphone:
+    if: inputs.step == 'iphone'
+    runs-on: xcode-27
+    timeout-minutes: 120
+    env:
+      DEVELOPER_DIR: /Applications/Xcode_27.1.app/Contents/Developer
+    steps:
+      - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd
+        with:
+          submodules: recursive
+      - name: Set up Flutter
+        uses: axi92/flutter-action@72633a794ba0b23276fa4fc465a6cacb758a90c5
+        with:
+          channel: stable
+          flutter-version: 3.50.2
+      - uses: actions/cache@0057852bfaa89a56745cba8c7296529d2fc39830
+        with:
+          path: ~/.pub-cache
+          key: ${{ runner.os }}-pub-${{ hashFiles('pubspec.lock') }}
+          restore-keys: ${{ runner.os }}-pub-
+      - name: Configure iOS store build tree
+        run: dart tool/configure_build.dart --profile=ios-store
+      - name: Set up Rust and native asset build hooks
+        run: |
+          if ! command -v cargo >/dev/null 2>&1; then
+            curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh -s -- -y --profile minimal --default-toolchain stable
+            echo "$HOME/.cargo/bin" >> "$GITHUB_PATH"
+            . "$HOME/.cargo/env"
+          fi
+          rustup target add aarch64-apple-ios
+          (cd fluxer && rustup toolchain install && rustup target add aarch64-apple-ios)
+          flutter config --enable-native-assets
+      - run: flutter pub get
+      - run: dart run build_runner build
+      - name: Build without signing
+        run: |
+          (cd ios && pod install)
+          flutter build ios --release --flavor stable --no-codesign \
+            --build-number "$GITHUB_RUN_NUMBER" \
+            --dart-define=APP_ENVIRONMENT=stable \
+            --dart-define=PUSH_PROVIDER=apns \
+            --dart-define=OBSERVABILITY_REPORTING=false \
+            --dart-define=BUILD_TIMESTAMP="$(date -u +%Y-%m-%dT%H:%M:%SZ)"
+      - name: Pack the app for installation with a free Apple account
+        run: |
+          app="$(find build/ios -maxdepth 2 -name '*.app' -type d -path '*iphoneos*' | head -1)"
+          [ -n "$app" ] || { echo "::error::Keine App gefunden"; find build/ios -maxdepth 3; exit 1; }
+          mkdir -p out/Payload
+          cp -R "$app" out/Payload/
+          # Extensions need extra app IDs, which free accounts have few of.
+          rm -rf out/Payload/*.app/PlugIns
+          (cd out && zip -qry Horizont.ipa Payload)
+          ls -lh out/Horizont.ipa
+      - uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f
+        with:
+          name: Horizont-iPhone
+          path: out/Horizont.ipa
+          if-no-files-found: error
+          retention-days: 30
+
   testflight:
     if: inputs.step == 'testflight'
     runs-on: xcode-27
     timeout-minutes: 120
     env:
+      APPLE_TEAM_ID: ${{ secrets.APPLE_TEAM_ID }}
+      APPSTORE_ISSUER_ID: ${{ secrets.APPSTORE_ISSUER_ID }}
+      APPSTORE_KEY_ID: ${{ secrets.APPSTORE_KEY_ID }}
+      APPSTORE_PRIVATE_KEY: ${{ secrets.APPSTORE_PRIVATE_KEY }}
+      SIGNING_KEY: ${{ secrets.SIGNING_KEY }}
       DEVELOPER_DIR: /Applications/Xcode_27.1.app/Contents/Developer
       FASTLANE_XCODEBUILD_SETTINGS_TIMEOUT: 60
     steps:

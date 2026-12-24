@@ -3,7 +3,12 @@
 Geänderte Version der [Fluxer-App](https://github.com/fluxerapp/flutter_client), AGPL-3.0 mit App-Store-Ausnahme.
 Horizont gehört nicht zu Fluxer und wird nicht von Fluxer betreut.
 
-## Einmal einrichten
+## Ohne bezahlten Apple-Account (nur eigenes iPhone)
+
+Actions → Horizont iOS → `iphone` starten, `Horizont-iPhone` herunterladen, entpacken und `Horizont.ipa` mit [Sideloadly](https://sideloadly.io) installieren.
+Läuft 7 Tage, danach neu installieren. Ohne Push, Teilen-Menü und Bildschirmübertragung.
+
+## TestFlight einrichten
 
 1. App Store Connect → Benutzer und Zugriff → Integrationen → App Store Connect API: Team-Schlüssel mit Rolle **Admin** erstellen, `.p8` laden.
 2. Privaten Signaturschlüssel erzeugen und sicher aufheben: `openssl genrsa -traditional 2048`
