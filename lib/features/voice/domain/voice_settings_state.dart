@@ -121,7 +121,7 @@ const Set<String> kVoiceAccountSettingFields = <String>{
   'entranceSoundVolumes',
   'entranceSoundMutes',
   'showVoiceConnectionAvatarStack',
-  'showVoiceConnectionId',
+  'showVoiceConnectionIdV2',
   'showConnectionVolumeControls',
   'prioritizeSpeakingParticipants',
 };
@@ -154,7 +154,7 @@ class VoiceSettingsState {
     this.entranceSoundVolumes = const <String, int>{},
     this.entranceSoundMutes = const <String, bool>{},
     this.showVoiceConnectionAvatarStack = true,
-    this.showVoiceConnectionId = true,
+    this.showVoiceConnectionId = false,
     this.showConnectionVolumeControls = false,
     this.preferredScreenShareCodec = ScreenShareCodecPreference.auto,
     this.suppressNewDeviceAlerts = false,
@@ -343,7 +343,7 @@ class VoiceSettingsState {
       'entranceSoundVolumes': entranceSoundVolumes,
       'entranceSoundMutes': entranceSoundMutes,
       'showVoiceConnectionAvatarStack': showVoiceConnectionAvatarStack,
-      'showVoiceConnectionId': showVoiceConnectionId,
+      'showVoiceConnectionIdV2': showVoiceConnectionId,
       'showConnectionVolumeControls': showConnectionVolumeControls,
       'preferredScreenShareCodec': preferredScreenShareCodec.name,
       'suppressNewDeviceAlerts': suppressNewDeviceAlerts,
@@ -418,7 +418,7 @@ class VoiceSettingsState {
       entranceSoundMutes: _parseStreamAudioMuted(json['entranceSoundMutes']),
       showVoiceConnectionAvatarStack:
           json['showVoiceConnectionAvatarStack'] as bool? ?? true,
-      showVoiceConnectionId: json['showVoiceConnectionId'] as bool? ?? true,
+      showVoiceConnectionId: json['showVoiceConnectionIdV2'] as bool? ?? false,
       showConnectionVolumeControls:
           json['showConnectionVolumeControls'] as bool? ?? false,
       preferredScreenShareCodec: _screenShareCodecFromJson(

@@ -1,4 +1,7 @@
+import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:fluxer_app/core/theme/fluxer_theme_extension.dart';
+import 'package:fluxer_app/features/settings/providers/preferences/voice_settings_provider.dart';
+import 'package:fluxer_app/features/voice/domain/voice_settings_state.dart';
 import 'package:fluxer_app/features/voice/presentation/widgets/stage/canvas/tile_scope.dart';
 import 'package:fluxer_app/features/voice/utils/audio/voice_state_audio.dart';
 import 'package:fluxer_app/l10n/generated/fluxer_localizations.dart';
@@ -6,7 +9,7 @@ import 'package:fluxer_app/material_ui.dart';
 import 'package:fluxer_app/shared/icons/phosphor.dart';
 import 'package:fluxer_dart/gateway.dart';
 
-class VoiceTouchTileNameplate extends StatelessWidget {
+class VoiceTouchTileNameplate extends ConsumerWidget {
   const VoiceTouchTileNameplate({
     required this.voice,
     required this.display,
@@ -19,7 +22,12 @@ class VoiceTouchTileNameplate extends StatelessWidget {
   static const double _kIconSize = 14;
 
   @override
-  Widget build(BuildContext context) {
+  Widget build(BuildContext context, WidgetRef ref) {
+    final bool showConnectionId = ref.watch(
+      voiceSettingsProvider.select(
+        (VoiceSettingsState s) => s.showVoiceConnectionId,
+      ),
+    );
     final FluxerLocalizations l10n = FluxerLocalizations.of(context);
     final bool serverMuted = voice.mute || voice.suppress;
     final Color dangerColor = context.colors.statusDanger;
@@ -80,7 +88,7 @@ class VoiceTouchTileNameplate extends StatelessWidget {
                         : l10n.voiceParticipantTooltipDesktopDevice,
                     color: Colors.white,
                   ),
-                Flexible(child: _buildName(context, l10n)),
+                Flexible(child: _buildName(context, l10n, showConnectionId)),
               ],
             ),
           ),
@@ -89,10 +97,14 @@ class VoiceTouchTileNameplate extends StatelessWidget {
     );
   }
 
-  Widget _buildName(BuildContext context, FluxerLocalizations l10n) {
+  Widget _buildName(
+    BuildContext context,
+    FluxerLocalizations l10n,
+    bool showConnectionId,
+  ) {
     final String? connectionId = voice.connectionId;
     final bool hasConnectionId =
-        connectionId != null && connectionId.isNotEmpty;
+        showConnectionId && connectionId != null && connectionId.isNotEmpty;
     final TextStyle style = context.textStyles.bodySmall;
     return Tooltip(
       message: hasConnectionId
