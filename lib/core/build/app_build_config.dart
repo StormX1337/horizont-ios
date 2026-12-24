@@ -41,6 +41,8 @@ class AppBuildConfig {
   static const String _playIntegrityCloudProjectNumberValue =
       // ignore: do_not_use_environment -- compile-time build flavor config
       String.fromEnvironment('PLAY_INTEGRITY_CLOUD_PROJECT_NUMBER');
+  // ignore: do_not_use_environment -- compile-time build flavor config
+  static const bool _webCheckoutValue = bool.fromEnvironment('WEB_CHECKOUT');
   static String get playIntegrityCloudProjectNumber =>
       _playIntegrityCloudProjectNumberValue.trim();
   static AppBuildEnvironment get environment {
@@ -108,11 +110,13 @@ class AppBuildConfig {
     return raw;
   }
 
-  static bool get isWebCheckout => resolveWebCheckout(
-    pushProvider: pushProvider,
-    distribution: distribution,
-    desktopOs: _isDesktopTarget,
-  );
+  static bool get isWebCheckout =>
+      _webCheckoutValue ||
+      resolveWebCheckout(
+        pushProvider: pushProvider,
+        distribution: distribution,
+        desktopOs: _isDesktopTarget,
+      );
 
   static bool get _isDesktopTarget {
     if (kIsWeb) {

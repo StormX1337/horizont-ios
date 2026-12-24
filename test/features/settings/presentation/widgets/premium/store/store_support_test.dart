@@ -1,13 +1,35 @@
 import 'package:flutter/foundation.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:fluxer_app/core/instance/instance_constants.dart';
+import 'package:fluxer_app/core/instance/runtime_config.dart';
 import 'package:fluxer_app/core/providers/instance/active_instance_provider.dart';
 import 'package:fluxer_app/material_ui.dart';
 
 import '../../../../../../helpers/test_l10n.dart';
 import 'premium_store_test_app.dart';
 
-Future<void> _pump(WidgetTester tester, {bool official = true}) async {
+const InstanceRuntimeConfig _hosted = InstanceRuntimeConfig(
+  productName: InstanceConstants.defaultProductName,
+  selfHosted: false,
+  stripeEnabled: true,
+  emailsEnabled: true,
+  voiceEnabled: true,
+  presignedAttachmentUploads: true,
+  gifEnabled: true,
+  blueskyEnabled: true,
+  gifAttributionRequired: false,
+  singleCommunity: false,
+  directMessagesDisabled: false,
+  registrationClosed: false,
+  adminRegistrationUrlsEnabled: false,
+  collectDateOfBirth: true,
+);
+
+Future<void> _pump(
+  WidgetTester tester, {
+  bool official = true,
+  InstanceRuntimeConfig config = InstanceRuntimeConfig.defaults,
+}) async {
   tester.view
     ..physicalSize = const Size(1280, 900)
     ..devicePixelRatio = 1;
@@ -19,6 +41,7 @@ Future<void> _pump(WidgetTester tester, {bool official = true}) async {
       brightness: Brightness.dark,
       controller: controller,
       overrides: [isActiveInstanceOfficialProvider.overrideWithValue(official)],
+      config: config,
     ),
   );
   await tester.pump();
@@ -29,7 +52,7 @@ void main() {
     WidgetTester tester,
   ) async {
     debugDefaultTargetPlatformOverride = TargetPlatform.macOS;
-    await _pump(tester);
+    await _pump(tester, config: _hosted);
     expect(
       find.text(
         testL10n.premiumPageSupportTitle(InstanceConstants.defaultProductName),

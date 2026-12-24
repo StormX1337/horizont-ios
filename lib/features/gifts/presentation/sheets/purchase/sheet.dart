@@ -86,15 +86,22 @@ class _GiftPurchaseSheetState extends ConsumerState<GiftPurchaseSheet> {
       PremiumCheckoutPlan.gift1Month => priceIds.gift1MonthAmountMinor,
       PremiumCheckoutPlan.gift6Month => priceIds.gift6MonthAmountMinor,
       PremiumCheckoutPlan.gift1Year => priceIds.gift1YearAmountMinor,
-      PremiumCheckoutPlan.monthly || PremiumCheckoutPlan.yearly => null,
+      PremiumCheckoutPlan.monthly ||
+      PremiumCheckoutPlan.yearly ||
+      PremiumCheckoutPlan.ultraMonthly ||
+      PremiumCheckoutPlan.ultraYearly => null,
     };
   }
 
   int _monthsFor(PremiumCheckoutPlan plan) {
     return switch (plan) {
       PremiumCheckoutPlan.gift6Month => 6,
-      PremiumCheckoutPlan.gift1Year || PremiumCheckoutPlan.yearly => 12,
-      PremiumCheckoutPlan.gift1Month || PremiumCheckoutPlan.monthly => 1,
+      PremiumCheckoutPlan.gift1Year ||
+      PremiumCheckoutPlan.yearly ||
+      PremiumCheckoutPlan.ultraYearly => 12,
+      PremiumCheckoutPlan.gift1Month ||
+      PremiumCheckoutPlan.monthly ||
+      PremiumCheckoutPlan.ultraMonthly => 1,
     };
   }
 
@@ -102,9 +109,11 @@ class _GiftPurchaseSheetState extends ConsumerState<GiftPurchaseSheet> {
     return switch (plan) {
       PremiumCheckoutPlan.gift6Month => l10n.giftPurchaseSixMonths,
       PremiumCheckoutPlan.gift1Month ||
-      PremiumCheckoutPlan.monthly => l10n.giftPurchaseOneMonth,
+      PremiumCheckoutPlan.monthly ||
+      PremiumCheckoutPlan.ultraMonthly => l10n.giftPurchaseOneMonth,
       PremiumCheckoutPlan.gift1Year ||
-      PremiumCheckoutPlan.yearly => l10n.giftPurchaseOneYear,
+      PremiumCheckoutPlan.yearly ||
+      PremiumCheckoutPlan.ultraYearly => l10n.giftPurchaseOneYear,
     };
   }
 

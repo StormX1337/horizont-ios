@@ -33,7 +33,7 @@ class PremiumPageInfo {
       productName: config.productName,
       premiumProductName: config.premiumProductName,
       selfHosted: config.selfHosted,
-      official: official,
+      official: official && !config.selfHosted,
       uniqueUsernames: config.uniqueUsernames,
       purchasesVisible: resolvePremiumPurchaseSurfaceVisible(
         officialInstance: official,

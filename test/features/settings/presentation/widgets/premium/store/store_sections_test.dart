@@ -53,9 +53,18 @@ void main() {
   ) async {
     await _pump(tester, [
       isActiveInstanceOfficialProvider.overrideWithValue(true),
-    ]);
+    ], config: _branded);
     expect(find.text(testL10n.premiumPageAboutCompany), findsOneWidget);
     expect(find.text(testL10n.premiumPageAboutFounderRole), findsOneWidget);
+  });
+
+  testWidgets('the founder note stays off our self-hosted server', (
+    WidgetTester tester,
+  ) async {
+    await _pump(tester, [
+      isActiveInstanceOfficialProvider.overrideWithValue(true),
+    ]);
+    expect(find.text(testL10n.premiumPageAboutCompany), findsNothing);
   });
 
   testWidgets('the founder note stays off other instances', (

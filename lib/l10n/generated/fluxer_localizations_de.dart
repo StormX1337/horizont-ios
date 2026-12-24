@@ -11275,12 +11275,12 @@ class FluxerLocalizationsDe extends FluxerLocalizations {
 
   @override
   String premiumPageSummaryLead(String productName) {
-    return 'Subscribing funds $productName and unlocks';
+    return 'Mit deinem Abo unterstützt du $productName und bekommst';
   }
 
   @override
   String premiumPageSummaryFiles(String size) {
-    return 'Uploads up to $size';
+    return 'Uploads bis $size';
   }
 
   @override
@@ -11288,8 +11288,8 @@ class FluxerLocalizationsDe extends FluxerLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: 'Send messages up to $countText characters',
-      one: 'Send messages up to $countText character',
+      other: 'Nachrichten bis $countText Zeichen',
+      one: 'Nachrichten bis $countText Zeichen',
     );
     return '$_temp0';
   }
@@ -11369,75 +11369,75 @@ class FluxerLocalizationsDe extends FluxerLocalizations {
 
   @override
   String premiumPageYearlyPrice(String price) {
-    return '$price/yr';
+    return '$price/Jahr';
   }
 
   @override
   String premiumPageMonthlyPrice(String price) {
-    return '$price/mo';
+    return '$price/Monat';
   }
 
   @override
   String premiumPagePriceSaving(int percent) {
-    return 'Paying yearly costs $percent% less than paying monthly.';
+    return 'Jährlich zahlen ist $percent % günstiger als monatlich.';
   }
 
   @override
   String premiumPagePlanSaving(int percent) {
-    return 'Save $percent%';
+    return '$percent % sparen';
   }
 
   @override
-  String get premiumPageSubscribeYearly => 'Subscribe yearly';
+  String get premiumPageSubscribeYearly => 'Jährlich abonnieren';
 
   @override
-  String get premiumPageSubscribeMonthly => 'Subscribe monthly';
+  String get premiumPageSubscribeMonthly => 'Monatlich abonnieren';
 
   @override
-  String get premiumPageRedeemGiftCode => 'Redeem a gift code';
+  String get premiumPageRedeemGiftCode => 'Geschenk-Code einlösen';
 
   @override
   String premiumPageGift(String premiumProductName) {
-    return 'Gift $premiumProductName';
+    return '$premiumProductName verschenken';
   }
 
   @override
   String premiumPageHeroLead(String premiumProductName, String productName) {
-    return '$premiumProductName is the main way people support $productName. You get higher limits and a few extras on your own account in return.';
+    return 'Mit $premiumProductName unterstützt du $productName. Dafür bekommst du höhere Limits und ein paar Extras für deinen Account.';
   }
 
   @override
   String premiumPagePremiumInfoLink(String premiumProductName) {
-    return 'Learn more about $premiumProductName';
+    return 'Mehr über $premiumProductName';
   }
 
   @override
   String premiumPageMemberThanks(String premiumProductName) {
-    return 'You\'re a $premiumProductName member. Thanks for supporting an independent communication platform.';
+    return 'Du hast $premiumProductName. Danke für deine Unterstützung.';
   }
 
   @override
   String premiumPageMember(String premiumProductName) {
-    return 'You\'re a $premiumProductName member.';
+    return 'Du hast $premiumProductName.';
   }
 
   @override
   String premiumPageGiftedThanks(String premiumProductName, String date) {
-    return 'Someone gifted you $premiumProductName. Your perks stay active until $date.';
+    return 'Jemand hat dir $premiumProductName geschenkt. Deine Vorteile gelten bis $date.';
   }
 
   @override
   String premiumPageLapsed(String premiumProductName) {
-    return 'Your $premiumProductName perks have ended. Subscribe again to bring them back.';
+    return 'Deine Vorteile von $premiumProductName sind abgelaufen. Mit einem neuen Abo bekommst du sie zurück.';
   }
 
   @override
   String get premiumPageGrace =>
-      'We could not renew your subscription. Update your payment method to keep your perks.';
+      'Wir konnten dein Abo nicht verlängern. Aktualisiere deine Zahlungsmethode, um deine Vorteile zu behalten.';
 
   @override
   String premiumPageGiftGrace(String premiumProductName) {
-    return 'Your gift time has ended. Subscribe to keep $premiumProductName.';
+    return 'Deine Geschenkzeit ist abgelaufen. Schließ ein Abo ab, um $premiumProductName zu behalten.';
   }
 
   @override
@@ -11454,22 +11454,22 @@ class FluxerLocalizationsDe extends FluxerLocalizations {
 
   @override
   String premiumPageAddsTitle(String premiumProductName) {
-    return 'What $premiumProductName adds';
+    return 'Das bringt dir $premiumProductName';
   }
 
   @override
   String premiumPageShowcaseStream(String resolution, String fps) {
-    return 'Screen share in up to $resolution at $fps fps';
+    return 'Bildschirm teilen mit bis zu $resolution und $fps FPS';
   }
 
   @override
   String premiumPageShowcaseStreamIos(String resolution, String fps) {
-    return 'Screen share in up to $resolution at $fps fps in the desktop app';
+    return 'Bildschirm teilen mit bis zu $resolution und $fps FPS in der Desktop-App';
   }
 
   @override
   String premiumPageShowcaseUpload(String size) {
-    return 'Send files up to $size';
+    return 'Dateien bis $size senden';
   }
 
   @override
@@ -11479,22 +11479,22 @@ class FluxerLocalizationsDe extends FluxerLocalizations {
 
   @override
   String premiumPageVideoQualityValue(String resolution, String fps) {
-    return '$resolution at $fps fps';
+    return '$resolution mit $fps FPS';
   }
 
   @override
   String get premiumPagePerkCustomTag =>
-      'Pick the 4-digit number after your username';
+      'Die 4-stellige Nummer hinter deinem Namen selbst wählen';
 
   @override
-  String get premiumPagePerkScreenShare => 'Screen share quality';
+  String get premiumPagePerkScreenShare => 'Qualität beim Bildschirmteilen';
 
   @override
-  String get premiumPagePerkCamera => 'Camera quality';
+  String get premiumPagePerkCamera => 'Kameraqualität';
 
   @override
   String get premiumPagePerkEntranceSound =>
-      'An entrance sound that plays when you join a voice channel';
+      'Ein eigener Sound, wenn du einem Sprachkanal beitrittst';
 
   @override
   String get premiumPageTagFootnoteMarker => 'Footnote about custom tags';
@@ -11611,12 +11611,12 @@ class FluxerLocalizationsDe extends FluxerLocalizations {
 
   @override
   String premiumPageClosing(String productName) {
-    return 'If you choose to support $productName, thank you.';
+    return 'Danke, wenn du $productName unterstützt.';
   }
 
   @override
   String get premiumPageClosingGift =>
-      'Your remaining gift time is added after your paid period.';
+      'Deine restliche Geschenkzeit wird nach deinem bezahlten Zeitraum angehängt.';
 
   @override
   String get storePlutoniumVisionaryStatus =>

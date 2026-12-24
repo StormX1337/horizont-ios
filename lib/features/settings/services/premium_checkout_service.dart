@@ -7,6 +7,7 @@ import 'package:fluxer_app/core/constants/contact_emails.dart';
 import 'package:fluxer_app/core/premium/billing_service.dart';
 import 'package:fluxer_app/core/providers/app/account_user_id.dart';
 import 'package:fluxer_app/core/providers/instance/runtime_config_provider.dart';
+import 'package:fluxer_app/features/settings/domain/ultra_prices.dart';
 import 'package:fluxer_app/features/settings/providers/commerce/premium_settings_state_provider.dart';
 import 'package:fluxer_app/features/settings/utils/commerce/premium_purchases_disabled_l10n.dart';
 import 'package:fluxer_app/features/settings/utils/commerce/premium_subscription_manage.dart';
@@ -22,6 +23,8 @@ import 'package:fluxer_dart/export.dart';
 enum PremiumCheckoutPlan {
   monthly,
   yearly,
+  ultraMonthly,
+  ultraYearly,
   gift1Month,
   gift6Month,
   gift1Year;
@@ -35,6 +38,7 @@ Future<void> startPremiumCheckout({
   required WidgetRef ref,
   required PremiumCheckoutPlan plan,
   required PriceIdsResponse priceIds,
+  UltraPrices? ultraPrices,
   String? countryCode,
   int quantity = 1,
 }) async {
@@ -43,6 +47,14 @@ Future<void> startPremiumCheckout({
   final ({String? priceId, bool isGift}) selected = switch (plan) {
     PremiumCheckoutPlan.monthly => (priceId: priceIds.monthly, isGift: false),
     PremiumCheckoutPlan.yearly => (priceId: priceIds.yearly, isGift: false),
+    PremiumCheckoutPlan.ultraMonthly => (
+      priceId: ultraPrices?.monthlyId,
+      isGift: false,
+    ),
+    PremiumCheckoutPlan.ultraYearly => (
+      priceId: ultraPrices?.yearlyId,
+      isGift: false,
+    ),
     PremiumCheckoutPlan.gift1Month => (
       priceId: priceIds.gift1Month,
       isGift: true,

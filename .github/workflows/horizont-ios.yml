@@ -82,6 +82,7 @@ jobs:
             --build-number "$GITHUB_RUN_NUMBER" \
             --dart-define=APP_ENVIRONMENT=stable \
             --dart-define=PUSH_PROVIDER=apns \
+            --dart-define=WEB_CHECKOUT=true \
             --dart-define=OBSERVABILITY_REPORTING=false \
             --dart-define=BUILD_TIMESTAMP="$(date -u +%Y-%m-%dT%H:%M:%SZ)"
       - name: Pack the app for installation with a free Apple account

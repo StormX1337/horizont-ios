@@ -44,6 +44,9 @@ bool resolvePremiumExternalSupportVisible({
 }
 
 bool isPremiumExternalSupportVisible() {
+  if (AppBuildConfig.isWebCheckout) {
+    return true;
+  }
   return resolvePremiumExternalSupportVisible(
     isAndroid: defaultTargetPlatform == TargetPlatform.android,
     isIOS: defaultTargetPlatform == TargetPlatform.iOS,

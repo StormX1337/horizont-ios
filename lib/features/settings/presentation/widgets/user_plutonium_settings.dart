@@ -9,6 +9,7 @@ import 'package:fluxer_app/features/gifts/presentation/sheets/purchase/sheet.dar
 import 'package:fluxer_app/features/settings/domain/premium_banner_action.dart';
 import 'package:fluxer_app/features/settings/domain/premium_page_info.dart';
 import 'package:fluxer_app/features/settings/domain/premium_plan_offer.dart';
+import 'package:fluxer_app/features/settings/domain/ultra_prices.dart';
 import 'package:fluxer_app/features/settings/domain/user_settings_section.dart';
 import 'package:fluxer_app/features/settings/presentation/widgets/plutonium/premium_purchase_disclaimer.dart';
 import 'package:fluxer_app/features/settings/presentation/widgets/premium/store/banner.dart';
@@ -29,9 +30,11 @@ import 'package:fluxer_app/features/settings/presentation/widgets/premium/store/
 import 'package:fluxer_app/features/settings/presentation/widgets/premium/store/sections.dart';
 import 'package:fluxer_app/features/settings/presentation/widgets/premium/store/simple_panel.dart';
 import 'package:fluxer_app/features/settings/presentation/widgets/premium/store/text_button.dart';
+import 'package:fluxer_app/features/settings/presentation/widgets/premium/store/ultra_plans.dart';
 import 'package:fluxer_app/features/settings/presentation/widgets/user_operator_pass_section.dart';
 import 'package:fluxer_app/features/settings/providers/commerce/premium_page_info_provider.dart';
 import 'package:fluxer_app/features/settings/providers/commerce/premium_settings_state_provider.dart';
+import 'package:fluxer_app/features/settings/providers/commerce/ultra_prices_provider.dart';
 import 'package:fluxer_app/features/settings/providers/view_models/user_settings_view_model.dart';
 import 'package:fluxer_app/features/settings/services/premium_checkout_service.dart';
 import 'package:fluxer_app/features/settings/utils/commerce/open_user_billing_settings.dart';
@@ -212,6 +215,36 @@ class _UserPlutoniumSettingsState extends ConsumerState<UserPlutoniumSettings> {
       onPressed: buyMonthly,
       loading: _loadingPlan == PremiumCheckoutPlan.monthly,
     );
+    final UltraPrices? ultra = showPurchaseGrid
+        ? ref.watch(ultraPricesProvider).value
+        : null;
+    final String ultraName = '${info.premiumProductName} Ultra';
+    PremiumPlanOffer ultraOffer({
+      required PremiumCheckoutPlan plan,
+      required String name,
+      required int? amountMinor,
+      required String Function(String price) template,
+      required String buttonLabel,
+      required bool primary,
+      String? note,
+    }) => PremiumPlanOffer(
+      name: name,
+      price: formatPremiumPriceLabel(
+        amountMinor: amountMinor,
+        currency: ultra?.currency ?? subscriptionCurrency,
+        locale: locale,
+      ),
+      priceTemplate: template,
+      note: note,
+      buttonLabel: buttonLabel,
+      primary: primary,
+      onPressed: purchaseDisabled || _loadingPlan != null
+          ? null
+          : () => unawaited(
+              _checkout(context, plan, priceIds, ultraPrices: ultra),
+            ),
+      loading: _loadingPlan == plan,
+    );
     final bool planBar = showPurchaseGrid && isMobileLayout(context);
     final Widget legal = Column(
       children: [
@@ -289,6 +322,30 @@ class _UserPlutoniumSettingsState extends ConsumerState<UserPlutoniumSettings> {
     }
 
     final List<Widget> management = [
+      if (ultra != null)
+        PremiumStoreUltraPlans(
+          title: ultraName,
+          yearly: ultraOffer(
+            plan: PremiumCheckoutPlan.ultraYearly,
+            name: l10n.premiumYearly,
+            amountMinor: ultra.yearlyAmountMinor,
+            template: l10n.premiumPageYearlyPrice,
+            buttonLabel: l10n.premiumPageSubscribeYearly,
+            primary: true,
+            note: l10n.localeName.startsWith('de')
+                ? 'Alles aus ${info.premiumProductName}, dazu höhere Limits.'
+                : 'Everything in ${info.premiumProductName}, plus higher '
+                      'limits.',
+          ),
+          monthly: ultraOffer(
+            plan: PremiumCheckoutPlan.ultraMonthly,
+            name: l10n.premiumMonthly,
+            amountMinor: ultra.monthlyAmountMinor,
+            template: l10n.premiumPageMonthlyPrice,
+            buttonLabel: l10n.premiumPageSubscribeMonthly,
+            primary: false,
+          ),
+        ),
       if (isMobileLayout(context)) const UserOperatorPassSection(),
       if (user?.hasUnreadGiftInventory ?? false)
         _GiftInventoryBanner(
@@ -399,14 +456,16 @@ class _UserPlutoniumSettingsState extends ConsumerState<UserPlutoniumSettings> {
   Future<void> _checkout(
     BuildContext context,
     PremiumCheckoutPlan plan,
-    PriceIdsResponse priceIds,
-  ) async {
+    PriceIdsResponse priceIds, {
+    UltraPrices? ultraPrices,
+  }) async {
     setState(() => _loadingPlan = plan);
     await startPremiumCheckout(
       context: context,
       ref: ref,
       plan: plan,
       priceIds: priceIds,
+      ultraPrices: ultraPrices,
       countryCode: ref
           .read(premiumSettingsStateProvider)
           .value
