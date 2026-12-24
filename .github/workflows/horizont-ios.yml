@@ -8,11 +8,16 @@ on:
         type: choice
         options: [iphone, setup, testflight]
         default: iphone
+      runner:
+        description: "Mac-Sorte fuer den iPhone-Bau"
+        type: choice
+        options: [macos-26, xcode-27]
+        default: macos-26
 
 permissions:
   contents: read
 
-concurrency: horizont-ios-${{ inputs.step }}
+concurrency: horizont-ios-${{ inputs.step }}-${{ inputs.runner }}
 
 env:
   LANG: en_US.UTF-8
@@ -39,11 +44,10 @@ jobs:
 
   iphone:
     if: inputs.step == 'iphone'
-    runs-on: xcode-27
+    runs-on: ${{ inputs.runner }}
     timeout-minutes: 120
-    env:
-      DEVELOPER_DIR: /Applications/Xcode_27.1.app/Contents/Developer
     steps:
+      - run: xcodebuild -version && xcrun --sdk iphoneos --show-sdk-version
       - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd
         with:
           submodules: recursive
