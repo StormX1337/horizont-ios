@@ -35,8 +35,7 @@ InstanceSelectorState _officialState({
 }
 
 void main() {
-  testWidgets('login entry shows official domain and Change', (tester) async {
-    var opened = false;
+  testWidgets('login entry shows the domain without Change', (tester) async {
     await tester.pumpWidget(
       pumpFluxerApp(
         overrides: [
@@ -47,12 +46,7 @@ void main() {
             InstanceConfigSnapshot.officialDefault(),
           ),
         ],
-        child: Scaffold(
-          body: InstanceSelectorLoginEntry(
-            enabled: true,
-            onOpenSheet: () => opened = true,
-          ),
-        ),
+        child: const Scaffold(body: InstanceSelectorLoginEntry(enabled: true)),
       ),
     );
     await tester.pumpAndSettle();
@@ -61,14 +55,11 @@ void main() {
       find.text(InstanceConstants.defaultInstanceInputUrl),
       findsOneWidget,
     );
-    expect(find.text(testL10n.changeInstance), findsOneWidget);
-
-    await tester.tap(find.text(testL10n.changeInstance));
-    await tester.pump();
-    expect(opened, isTrue);
+    expect(find.text(testL10n.changeInstance), findsNothing);
+    expect(find.byType(TextField), findsNothing);
   });
 
-  testWidgets('login entry shows custom domain and Change', (tester) async {
+  testWidgets('login entry shows custom domain', (tester) async {
     await tester.pumpWidget(
       pumpFluxerApp(
         overrides: [
@@ -90,15 +81,13 @@ void main() {
             ),
           ),
         ],
-        child: const Scaffold(
-          body: InstanceSelectorLoginEntry(enabled: true, onOpenSheet: _noop),
-        ),
+        child: const Scaffold(body: InstanceSelectorLoginEntry(enabled: true)),
       ),
     );
     await tester.pumpAndSettle();
 
     expect(find.text('chat.example.com'), findsOneWidget);
-    expect(find.text(testL10n.changeInstance), findsOneWidget);
+    expect(find.text(testL10n.changeInstance), findsNothing);
   });
 
   testWidgets('login entry shows pending instance while active stays put', (
@@ -126,19 +115,17 @@ void main() {
             InstanceConfigSnapshot.officialDefault(),
           ),
         ],
-        child: const Scaffold(
-          body: InstanceSelectorLoginEntry(enabled: true, onOpenSheet: _noop),
-        ),
+        child: const Scaffold(body: InstanceSelectorLoginEntry(enabled: true)),
       ),
     );
     await tester.pumpAndSettle();
 
     expect(find.text('chat.example.com'), findsOneWidget);
     expect(find.text(InstanceConstants.defaultInstanceInputUrl), findsNothing);
-    expect(find.text(testL10n.changeInstance), findsOneWidget);
+    expect(find.text(testL10n.changeInstance), findsNothing);
   });
 
-  testWidgets('login entry keeps the error hint and Change', (tester) async {
+  testWidgets('login entry offers a retry when unreachable', (tester) async {
     await tester.pumpWidget(
       pumpFluxerApp(
         overrides: [
@@ -155,15 +142,13 @@ void main() {
             InstanceConfigSnapshot.officialDefault(),
           ),
         ],
-        child: const Scaffold(
-          body: InstanceSelectorLoginEntry(enabled: true, onOpenSheet: _noop),
-        ),
+        child: const Scaffold(body: InstanceSelectorLoginEntry(enabled: true)),
       ),
     );
     await tester.pumpAndSettle();
 
     expect(find.text('unreachable'), findsOneWidget);
-    expect(find.text(testL10n.changeInstance), findsOneWidget);
+    expect(find.text(testL10n.retry), findsOneWidget);
   });
 
   testWidgets('control shows helper copy, official domain, and recents', (
@@ -211,5 +196,3 @@ void main() {
     expect(field.controller?.text.contains('api.fluxer.app'), isFalse);
   });
 }
-
-void _noop() {}

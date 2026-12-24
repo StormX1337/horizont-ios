@@ -245,15 +245,12 @@ class _InstanceSelectorControlState
   }
 }
 
+/// Shows the server the app belongs to. It cannot be changed; when the server
+/// is unreachable, tapping the row tries again.
 class InstanceSelectorLoginEntry extends ConsumerWidget {
-  const InstanceSelectorLoginEntry({
-    required this.enabled,
-    required this.onOpenSheet,
-    super.key,
-  });
+  const InstanceSelectorLoginEntry({required this.enabled, super.key});
 
   final bool enabled;
-  final VoidCallback onOpenSheet;
 
   @override
   Widget build(BuildContext context, WidgetRef ref) {
@@ -283,6 +280,9 @@ class InstanceSelectorLoginEntry extends ConsumerWidget {
         isOfficial,
         displayDomain,
         canAuthenticate,
+        () => unawaited(
+          ref.read(instanceSelectorProvider.notifier).resetToOfficialDefault(),
+        ),
       ),
       orElse: () => const SizedBox.shrink(),
     );
@@ -295,6 +295,7 @@ class InstanceSelectorLoginEntry extends ConsumerWidget {
     bool isOfficial,
     String displayDomain,
     bool canAuthenticate,
+    VoidCallback onRetry,
   ) {
     if (!canAuthenticate) {
       final String hint = selector.status == InstanceDiscoveryStatus.error
@@ -312,99 +313,108 @@ class InstanceSelectorLoginEntry extends ConsumerWidget {
             ),
           ),
           SizedBox(height: context.layout.s2),
-          _InstanceChangeRow(
-            enabled: enabled,
+          _InstanceRow(
+            enabled:
+                enabled &&
+                selector.status != InstanceDiscoveryStatus.discovering,
             isOfficial: false,
             displayDomain: displayDomain,
-            isError: true,
-            onOpen: onOpenSheet,
+            onRetry: onRetry,
           ),
         ],
       );
     }
 
-    return _InstanceChangeRow(
+    return _InstanceRow(
       enabled: enabled,
       isOfficial: isOfficial,
       displayDomain: displayDomain,
-      onOpen: onOpenSheet,
     );
   }
 }
 
-class _InstanceChangeRow extends StatelessWidget {
-  const _InstanceChangeRow({
+class _InstanceRow extends StatelessWidget {
+  const _InstanceRow({
     required this.enabled,
     required this.isOfficial,
     required this.displayDomain,
-    required this.onOpen,
-    this.isError = false,
+    this.onRetry,
   });
 
   final bool enabled;
   final bool isOfficial;
   final String displayDomain;
-  final VoidCallback onOpen;
-  final bool isError;
+  final VoidCallback? onRetry;
 
   @override
   Widget build(BuildContext context) {
-    final colors = context.colors;
-    final layout = context.layout;
-    final FluxerLocalizations l10n = FluxerLocalizations.of(context);
+    final VoidCallback? retry = onRetry;
+    if (retry == null) {
+      return _buildRow(context);
+    }
+    final String retryLabel = FluxerLocalizations.of(context).retry;
     return FluxerTappable(
       enabled: enabled,
-      onTap: onOpen,
+      onTap: retry,
       excludeChildSemantics: true,
-      semanticLabel: '$displayDomain, ${l10n.changeInstance}',
-      builder: (BuildContext context, Set<WidgetState> states) {
-        final bool highlighted =
+      semanticLabel: '$displayDomain, $retryLabel',
+      builder: (BuildContext context, Set<WidgetState> states) => _buildRow(
+        context,
+        retryLabel: retryLabel,
+        highlighted:
             states.contains(WidgetState.hovered) ||
-            states.contains(WidgetState.pressed);
-        return AnimatedContainer(
-          duration: context.motion.fast,
-          curve: context.motion.curve,
-          width: double.infinity,
-          constraints: const BoxConstraints(minHeight: 44),
-          padding: EdgeInsets.symmetric(
-            horizontal: layout.s3,
-            vertical: layout.s2,
-          ),
-          decoration: BoxDecoration(
-            color: highlighted
-                ? colors.backgroundModifierHover
-                : colors.backgroundTertiary,
-            borderRadius: layout.radiusLg,
-            border: Border.all(
-              color: isError
-                  ? colors.statusDanger
-                  : colors.backgroundModifierAccent,
+            states.contains(WidgetState.pressed),
+      ),
+    );
+  }
+
+  Widget _buildRow(
+    BuildContext context, {
+    String? retryLabel,
+    bool highlighted = false,
+  }) {
+    final colors = context.colors;
+    final layout = context.layout;
+    return AnimatedContainer(
+      duration: context.motion.fast,
+      curve: context.motion.curve,
+      width: double.infinity,
+      constraints: const BoxConstraints(minHeight: 44),
+      padding: EdgeInsets.symmetric(horizontal: layout.s3, vertical: layout.s2),
+      decoration: BoxDecoration(
+        color: highlighted
+            ? colors.backgroundModifierHover
+            : colors.backgroundTertiary,
+        borderRadius: layout.radiusLg,
+        border: Border.all(
+          color: retryLabel != null
+              ? colors.statusDanger
+              : colors.backgroundModifierAccent,
+        ),
+      ),
+      child: Row(
+        children: [
+          InstanceDomainIcon(isOfficial: isOfficial, size: 18),
+          SizedBox(width: layout.s2),
+          Expanded(
+            child: Text(
+              displayDomain,
+              style: context.textStyles.bodySmall.copyWith(
+                color: colors.textPrimary,
+                fontWeight: FontWeight.w600,
+              ),
+              overflow: TextOverflow.ellipsis,
             ),
           ),
-          child: Row(
-            children: [
-              InstanceDomainIcon(isOfficial: isOfficial, size: 18),
-              SizedBox(width: layout.s2),
-              Expanded(
-                child: Text(
-                  displayDomain,
-                  style: context.textStyles.bodySmall.copyWith(
-                    color: colors.textPrimary,
-                    fontWeight: FontWeight.w600,
-                  ),
-                  overflow: TextOverflow.ellipsis,
-                ),
+          if (retryLabel != null)
+            Text(
+              retryLabel,
+              style: context.textStyles.bodySmall.copyWith(
+                color: colors.textLink,
               ),
-              Text(
-                l10n.changeInstance,
-                style: context.textStyles.bodySmall.copyWith(
-                  color: colors.textLink,
-                ),
-              ),
-            ],
-          ),
-        );
-      },
+            ),
+        ],
+      ),
     );
   }
 }

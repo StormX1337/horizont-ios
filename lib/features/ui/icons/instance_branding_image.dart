@@ -66,6 +66,8 @@ class InstanceBrandMark extends ConsumerWidget {
   }
 }
 
+const Color _horizontWordmarkColor = Color(0xFF6F6BFF);
+
 class InstanceWordmark extends ConsumerWidget {
   const InstanceWordmark({required this.height, this.color, super.key});
 
@@ -82,7 +84,10 @@ class InstanceWordmark extends ConsumerWidget {
     );
     final Color tint = color ?? context.colors.textPrimary;
     final String? wordmarkUrl = branding.wordmarkUrl;
-    if (wordmarkUrl != null) {
+    // The bundled wordmark is centred, the uploaded one has uneven margins.
+    final bool usesBundled =
+        branding.productName == InstanceConstants.defaultProductName;
+    if (wordmarkUrl != null && !usesBundled) {
       return Semantics(
         label: branding.productName,
         image: true,
@@ -105,7 +110,7 @@ class InstanceWordmark extends ConsumerWidget {
     }
     return _FallbackWordmark(
       height: height,
-      color: tint,
+      color: usesBundled ? _horizontWordmarkColor : tint,
       productName: branding.productName,
     );
   }

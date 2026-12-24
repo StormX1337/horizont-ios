@@ -9,7 +9,6 @@ import 'package:fluxer_app/core/theme/fluxer_theme_extension.dart';
 import 'package:fluxer_app/features/accessibility/providers/screen_reader_active_provider.dart';
 import 'package:fluxer_app/features/accessibility/utils/screen_reader_announce.dart';
 import 'package:fluxer_app/features/auth/data/browser_sign_in_service.dart';
-import 'package:fluxer_app/features/auth/presentation/sheets/instance_selector_sheet.dart';
 import 'package:fluxer_app/features/auth/presentation/widgets/error_notice.dart';
 import 'package:fluxer_app/features/auth/presentation/widgets/instance_selector.dart';
 import 'package:fluxer_app/features/auth/presentation/widgets/sso_button.dart';
@@ -390,10 +389,7 @@ class _LoginFormState extends ConsumerState<LoginForm>
               ],
             ),
             SizedBox(height: layout.s4),
-            InstanceSelectorLoginEntry(
-              enabled: !vm.isLoggingIn,
-              onOpenSheet: () => unawaited(showInstanceSelectorSheet(context)),
-            ),
+            InstanceSelectorLoginEntry(enabled: !vm.isLoggingIn),
             InstanceLegalAgreementText(
               message: strings.loginLegalAgreement,
               textAlign: TextAlign.start,

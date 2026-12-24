@@ -2,7 +2,6 @@ import 'dart:async';
 
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:fluxer_app/core/theme/fluxer_theme_extension.dart';
-import 'package:fluxer_app/features/auth/presentation/sheets/instance_selector_sheet.dart';
 import 'package:fluxer_app/features/auth/presentation/widgets/instance_selector.dart';
 import 'package:fluxer_app/features/auth/providers/instance_selector_provider.dart';
 import 'package:fluxer_app/features/auth/providers/instance_snapshot_provider.dart';
@@ -91,10 +90,7 @@ class SsoLoginPanel extends ConsumerWidget {
       mainAxisSize: MainAxisSize.min,
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
-        InstanceSelectorLoginEntry(
-          enabled: !vm.signInInFlight,
-          onOpenSheet: () => unawaited(showInstanceSelectorSheet(context)),
-        ),
+        InstanceSelectorLoginEntry(enabled: !vm.signInInFlight),
         SizedBox(height: context.layout.s6),
         Text(
           providerName,

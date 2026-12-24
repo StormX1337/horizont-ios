@@ -509,16 +509,16 @@ class FluxerLocalizationsDe extends FluxerLocalizations {
 
   @override
   String loginHeading(String productName) {
-    return 'Sign in to $productName';
+    return 'Bei $productName anmelden';
   }
 
   @override
   String loginNewAccountPrompt(String productName) {
-    return 'New to $productName? ';
+    return 'Neu bei $productName? ';
   }
 
   @override
-  String get loginCreateAccountLink => 'Create an account';
+  String get loginCreateAccountLink => 'Account erstellen';
 
   @override
   String get orDivider => 'ODER';

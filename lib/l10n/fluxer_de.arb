@@ -6176,6 +6176,9 @@
             }
         }
     },
+    "loginHeading": "Bei {productName} anmelden",
+    "loginNewAccountPrompt": "Neu bei {productName}? ",
+    "loginCreateAccountLink": "Account erstellen",
     "instanceSheetTitle": "Mit Instanz verbinden",
     "@instanceSheetTitle": {
         "description": "Title for the self-hosted instance connection bottom sheet."

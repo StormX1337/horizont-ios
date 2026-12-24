@@ -5,7 +5,6 @@ import 'package:fluxer_app/core/instance/legal_links.dart';
 import 'package:fluxer_app/core/platform/fluxer_platform.dart';
 import 'package:fluxer_app/core/theme/fluxer_theme_extension.dart';
 import 'package:fluxer_app/features/auth/data/browser_sign_in_service.dart';
-import 'package:fluxer_app/features/auth/presentation/sheets/instance_selector_sheet.dart';
 import 'package:fluxer_app/features/auth/presentation/widgets/error_notice.dart';
 import 'package:fluxer_app/features/auth/presentation/widgets/identifier/field_focus.dart';
 import 'package:fluxer_app/features/auth/presentation/widgets/identifier/form_gap.dart';
@@ -174,10 +173,7 @@ class _IdentifierEmailStepState extends ConsumerState<IdentifierEmailStep>
           SsoButton(enabled: !vm.isLoggingIn, showError: false),
         ],
         SizedBox(height: layout.s5),
-        InstanceSelectorLoginEntry(
-          enabled: !vm.signInInFlight,
-          onOpenSheet: () => unawaited(showInstanceSelectorSheet(context)),
-        ),
+        InstanceSelectorLoginEntry(enabled: !vm.signInInFlight),
         InstanceLegalAgreementText(
           message: strings.loginLegalAgreement,
           textAlign: TextAlign.start,
