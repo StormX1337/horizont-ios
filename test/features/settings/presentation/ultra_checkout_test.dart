@@ -9,10 +9,13 @@ import 'package:fluxer_app/core/theme/fluxer_layout_theme.dart';
 import 'package:fluxer_app/core/theme/fluxer_text_theme.dart';
 import 'package:fluxer_app/core/theme/fluxer_theme.dart';
 import 'package:fluxer_app/core/theme/themes/dark.dart';
+import 'package:fluxer_app/features/settings/domain/premium_page_info.dart';
+import 'package:fluxer_app/features/settings/domain/premium_tier_limits.dart';
 import 'package:fluxer_app/features/settings/domain/ultra_prices.dart';
 import 'package:fluxer_app/features/settings/presentation/widgets/premium/store/tier_table.dart';
 import 'package:fluxer_app/features/settings/presentation/widgets/premium/store/ultra_plans.dart';
 import 'package:fluxer_app/features/settings/presentation/widgets/user_plutonium_settings.dart';
+import 'package:fluxer_app/features/settings/providers/commerce/premium_page_info_provider.dart';
 import 'package:fluxer_app/features/settings/providers/commerce/premium_settings_state_provider.dart';
 import 'package:fluxer_app/features/settings/providers/commerce/ultra_prices_provider.dart';
 import 'package:fluxer_app/features/settings/providers/view_models/user_settings_view_model.dart';
@@ -248,6 +251,7 @@ Future<_Billing> _pump(
   UltraPrices? ultra = _ultra,
   _Premium Function() premium = _Premium.new,
   _Server? server,
+  PremiumPageInfo? info,
   Locale locale = const Locale('de'),
 }) async {
   tester.view
@@ -268,6 +272,7 @@ Future<_Billing> _pump(
             ..httpClientAdapter = server ?? _Server(),
         ),
         ultraPricesProvider.overrideWith((Ref ref) => ultra),
+        if (info != null) premiumPageInfoProvider.overrideWithValue(info),
         userSettingsViewModelProvider.overrideWith(() => _User(verified: true)),
         currentUserPrivateReadProvider(
           kTestAccountUserId,
@@ -422,5 +427,34 @@ void main() {
     expect(find.byType(PremiumStoreUltraPlans), findsNothing);
     expect(find.byType(PremiumStoreTierTable), findsNothing);
     expect(find.textContaining('29,99'), findsWidgets);
+  });
+
+  testWidgets('still compares the plans while nothing is for sale', (
+    WidgetTester tester,
+  ) async {
+    await _pump(
+      tester,
+      ultra: null,
+      premium: () => _Premium(tier: 'plus'),
+      info: PremiumPageInfo(
+        productName: 'Horizont',
+        premiumProductName: 'Premium',
+        selfHosted: true,
+        official: false,
+        uniqueUsernames: false,
+        purchasesVisible: true,
+        limits: PremiumTierLimits(
+          const WellKnownFluxerResponseLimits(
+            version: 2,
+            traitDefinitions: <String>['premium', 'ultra'],
+            defaultsHash: 'test',
+            rules: <WellKnownFluxerResponseLimitsRules>[],
+          ),
+        ),
+      ),
+    );
+    expect(find.byType(PremiumStoreTierTable), findsOneWidget);
+    expect(find.text('Dein Plan'), findsOneWidget);
+    expect(find.text('Upgrade auf Ultra'), findsNothing);
   });
 }

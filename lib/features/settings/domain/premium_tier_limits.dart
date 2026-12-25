@@ -22,9 +22,13 @@ class PremiumTierLimits {
   PremiumTierLimits(WellKnownFluxerResponseLimits? limits)
     : _evaluator = limits == null
           ? null
-          : LimitEvaluator(expandLimitWireFormat(limits));
+          : LimitEvaluator(expandLimitWireFormat(limits)),
+      hasUltraTier = limits?.traitDefinitions.contains(kUltraTrait) ?? false;
 
   final LimitEvaluator? _evaluator;
+
+  /// Whether the server knows Ultra, also while it sells nothing.
+  final bool hasUltraTier;
 
   static const LimitMatchContext _free = LimitMatchContext(
     traits: <String>{},

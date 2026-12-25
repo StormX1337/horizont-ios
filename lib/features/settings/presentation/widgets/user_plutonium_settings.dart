@@ -370,7 +370,7 @@ class _UserPlutoniumSettingsState extends ConsumerState<UserPlutoniumSettings> {
     }
 
     final List<Widget> management = [
-      if (ultra != null)
+      if (ultra != null || isUltra || info.limits.hasUltraTier)
         PremiumStoreTierTable(
           current: isUltra
               ? PremiumStoreTier.ultra
