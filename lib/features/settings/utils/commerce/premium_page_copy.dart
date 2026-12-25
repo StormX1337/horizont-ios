@@ -8,9 +8,12 @@ import 'package:fluxer_app/l10n/generated/fluxer_localizations.dart';
 String premiumMemberLead(
   FluxerLocalizations l10n,
   PremiumSubscriptionStatus status,
-  PremiumPageInfo info,
-) {
-  final String name = info.premiumProductName;
+  PremiumPageInfo info, {
+  bool ultra = false,
+}) {
+  final String name = ultra
+      ? '${info.premiumProductName} Ultra'
+      : info.premiumProductName;
   if (status.isVisionary && !info.selfHosted) {
     return l10n.storePlutoniumVisionaryStatus;
   }

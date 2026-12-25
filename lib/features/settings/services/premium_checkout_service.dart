@@ -1,5 +1,6 @@
 import 'package:dio/dio.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:fluxer_app/core/api/api_exception.dart';
 import 'package:fluxer_app/core/api/dio_error_message.dart';
 import 'package:fluxer_app/core/api/fluxer_client_provider.dart';
 import 'package:fluxer_app/core/build/app_build_config.dart';
@@ -7,6 +8,8 @@ import 'package:fluxer_app/core/constants/contact_emails.dart';
 import 'package:fluxer_app/core/premium/billing_service.dart';
 import 'package:fluxer_app/core/providers/app/account_user_id.dart';
 import 'package:fluxer_app/core/providers/instance/runtime_config_provider.dart';
+import 'package:fluxer_app/core/router/shell_navigator_keys.dart';
+import 'package:fluxer_app/features/settings/domain/premium_tier_limits.dart';
 import 'package:fluxer_app/features/settings/domain/ultra_prices.dart';
 import 'package:fluxer_app/features/settings/providers/commerce/premium_settings_state_provider.dart';
 import 'package:fluxer_app/features/settings/utils/commerce/premium_purchases_disabled_l10n.dart';
@@ -233,6 +236,41 @@ Future<void> reactivatePremiumSubscription(WidgetRef ref) async {
     return;
   }
   await _refreshPremiumBillingState(ref);
+}
+
+/// Moves the running subscription up to Ultra now. The generated API models do
+/// not know the tier, so the request is sent by hand.
+Future<bool> upgradeSubscriptionToUltra(
+  WidgetRef ref, {
+  required String billingCycle,
+  required String failedTitle,
+  required String failedBody,
+}) async {
+  try {
+    await ref
+        .read(fluxerDioProvider)
+        .post<Object?>(
+          '/premium/change-subscription',
+          data: <String, Object?>{
+            'billing_cycle': billingCycle,
+            'tier': kUltraTrait,
+            'effective_at': 'now',
+          },
+        );
+  } on Object catch (error) {
+    final BuildContext? context = rootNavigatorKey.currentContext;
+    if (context != null && context.mounted) {
+      final String? message = ApiException.from(error).message;
+      await showErrorDialog(
+        context,
+        title: failedTitle,
+        body: message == null || message.isEmpty ? failedBody : message,
+      );
+    }
+    return false;
+  }
+  await _refreshPremiumBillingState(ref);
+  return true;
 }
 
 Future<bool> selfServeRefundLatest(WidgetRef ref) async {

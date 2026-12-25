@@ -9,6 +9,7 @@ import 'package:fluxer_app/features/gifts/presentation/sheets/purchase/sheet.dar
 import 'package:fluxer_app/features/settings/domain/premium_banner_action.dart';
 import 'package:fluxer_app/features/settings/domain/premium_page_info.dart';
 import 'package:fluxer_app/features/settings/domain/premium_plan_offer.dart';
+import 'package:fluxer_app/features/settings/domain/ultra_membership.dart';
 import 'package:fluxer_app/features/settings/domain/ultra_prices.dart';
 import 'package:fluxer_app/features/settings/domain/user_settings_section.dart';
 import 'package:fluxer_app/features/settings/presentation/widgets/plutonium/premium_purchase_disclaimer.dart';
@@ -30,6 +31,7 @@ import 'package:fluxer_app/features/settings/presentation/widgets/premium/store/
 import 'package:fluxer_app/features/settings/presentation/widgets/premium/store/sections.dart';
 import 'package:fluxer_app/features/settings/presentation/widgets/premium/store/simple_panel.dart';
 import 'package:fluxer_app/features/settings/presentation/widgets/premium/store/text_button.dart';
+import 'package:fluxer_app/features/settings/presentation/widgets/premium/store/tier_table.dart';
 import 'package:fluxer_app/features/settings/presentation/widgets/premium/store/ultra_plans.dart';
 import 'package:fluxer_app/features/settings/presentation/widgets/user_operator_pass_section.dart';
 import 'package:fluxer_app/features/settings/providers/commerce/premium_page_info_provider.dart';
@@ -43,6 +45,7 @@ import 'package:fluxer_app/features/settings/utils/commerce/premium_hero_art.dar
 import 'package:fluxer_app/features/settings/utils/commerce/premium_page_copy.dart';
 import 'package:fluxer_app/features/settings/utils/commerce/premium_subscription_manage.dart';
 import 'package:fluxer_app/features/settings/utils/commerce/premium_subscription_status.dart';
+import 'package:fluxer_app/features/settings/utils/commerce/ultra_copy.dart';
 import 'package:fluxer_app/features/shell/presentation/responsive_layout.dart';
 import 'package:fluxer_app/features/shell/providers/user/current_user_private_provider.dart';
 import 'package:fluxer_app/features/ui/bottom_sheet/fluxer_confirm_sheet.dart';
@@ -72,6 +75,7 @@ class _UserPlutoniumSettingsState extends ConsumerState<UserPlutoniumSettings> {
   bool _portalLoading = false;
   bool _cancelLoading = false;
   bool _reactivateLoading = false;
+  bool _upgradeLoading = false;
 
   @override
   Widget build(BuildContext context) {
@@ -149,6 +153,14 @@ class _UserPlutoniumSettingsState extends ConsumerState<UserPlutoniumSettings> {
             ),
           );
     final PremiumPageInfo info = ref.watch(premiumPageInfoProvider);
+    final bool isUltra =
+        status.isPremium &&
+        hasUltra(
+          premiumState: premiumState,
+          traits: ref
+              .watch(currentUserEntitlementsProvider(readAccountUserId(ref)))
+              .traits,
+        );
     final bool showPurchaseGrid =
         info.purchasesVisible &&
         (!status.shouldShowPremiumCard || status.canStartSubscription);
@@ -164,7 +176,7 @@ class _UserPlutoniumSettingsState extends ConsumerState<UserPlutoniumSettings> {
         info.purchasesVisible && isPremiumExternalSupportVisible();
     final String heroAsset = premiumHeroArtAsset(selfHosted: selfHosted);
     final String? memberLead = status.shouldShowPremiumCard
-        ? premiumMemberLead(l10n, status, info)
+        ? premiumMemberLead(l10n, status, info, ultra: isUltra)
         : null;
     final String? heroLead = showPurchaseGrid
         ? premiumHeroLead(l10n, info, memberLead: memberLead)
@@ -215,10 +227,30 @@ class _UserPlutoniumSettingsState extends ConsumerState<UserPlutoniumSettings> {
       onPressed: buyMonthly,
       loading: _loadingPlan == PremiumCheckoutPlan.monthly,
     );
-    final UltraPrices? ultra = showPurchaseGrid
+    final UltraPrices? ultra = info.purchasesVisible
         ? ref.watch(ultraPricesProvider).value
         : null;
-    final String ultraName = '${info.premiumProductName} Ultra';
+    final UltraCopy ultraCopy = UltraCopy(l10n, info.premiumProductName);
+    final String? upgradeCycle = ultraUpgradeCycle(
+      premiumState: premiumState,
+      status: status,
+      prices: ultra,
+      alreadyUltra: isUltra,
+    );
+    final String? upgradePrice = upgradeCycle == null
+        ? null
+        : formatPremiumPriceLabel(
+            amountMinor: upgradeCycle == 'yearly'
+                ? ultra?.yearlyAmountMinor
+                : ultra?.monthlyAmountMinor,
+            currency: ultra?.currency ?? subscriptionCurrency,
+            locale: locale,
+          );
+    final String? upgradeLabel = upgradePrice == null
+        ? null
+        : upgradeCycle == 'yearly'
+        ? l10n.premiumPageYearlyPrice(upgradePrice)
+        : l10n.premiumPageMonthlyPrice(upgradePrice);
     PremiumPlanOffer ultraOffer({
       required PremiumCheckoutPlan plan,
       required String name,
@@ -303,10 +335,26 @@ class _UserPlutoniumSettingsState extends ConsumerState<UserPlutoniumSettings> {
       panel = PremiumStoreSimplePanel(
         lead: memberLead ?? premiumMemberLead(l10n, status, info),
         actions: [
+          if (upgradeCycle != null && upgradeLabel != null)
+            PremiumStoreButton(
+              label: ultraCopy.upgrade,
+              detail: upgradeLabel,
+              semanticLabel: '${ultraCopy.upgrade}, $upgradeLabel',
+              primary: true,
+              isLoading: _upgradeLoading,
+              onPressed: () => unawaited(
+                _confirmUpgrade(
+                  context,
+                  copy: ultraCopy,
+                  billingCycle: upgradeCycle,
+                  price: upgradeLabel,
+                ),
+              ),
+            ),
           if (openManage != null)
             PremiumStoreButton(
               label: l10n.premiumManageSubscription,
-              primary: true,
+              primary: upgradeLabel == null,
               directional: true,
               isLoading: _portalLoading,
               onPressed: openManage,
@@ -323,8 +371,16 @@ class _UserPlutoniumSettingsState extends ConsumerState<UserPlutoniumSettings> {
 
     final List<Widget> management = [
       if (ultra != null)
+        PremiumStoreTierTable(
+          current: isUltra
+              ? PremiumStoreTier.ultra
+              : status.isPremium
+              ? PremiumStoreTier.premium
+              : PremiumStoreTier.free,
+        ),
+      if (ultra != null && showPurchaseGrid)
         PremiumStoreUltraPlans(
-          title: ultraName,
+          title: ultraCopy.name,
           yearly: ultraOffer(
             plan: PremiumCheckoutPlan.ultraYearly,
             name: l10n.premiumYearly,
@@ -332,10 +388,7 @@ class _UserPlutoniumSettingsState extends ConsumerState<UserPlutoniumSettings> {
             template: l10n.premiumPageYearlyPrice,
             buttonLabel: l10n.premiumPageSubscribeYearly,
             primary: true,
-            note: l10n.localeName.startsWith('de')
-                ? 'Alles aus ${info.premiumProductName}, dazu höhere Limits.'
-                : 'Everything in ${info.premiumProductName}, plus higher '
-                      'limits.',
+            note: ultraCopy.plansNote,
           ),
           monthly: ultraOffer(
             plan: PremiumCheckoutPlan.ultraMonthly,
@@ -362,7 +415,7 @@ class _UserPlutoniumSettingsState extends ConsumerState<UserPlutoniumSettings> {
         _SubscriptionSummary(
           status: status,
           l10n: l10n,
-          title: info.fullName,
+          title: isUltra ? '${info.fullName} Ultra' : info.fullName,
           portalLoading: _portalLoading,
           cancelLoading: _cancelLoading,
           reactivateLoading: _reactivateLoading,
@@ -501,6 +554,54 @@ class _UserPlutoniumSettingsState extends ConsumerState<UserPlutoniumSettings> {
     await reactivatePremiumSubscription(ref);
     if (mounted) {
       setState(() => _reactivateLoading = false);
+    }
+  }
+
+  Future<void> _confirmUpgrade(
+    BuildContext context, {
+    required UltraCopy copy,
+    required String billingCycle,
+    required String price,
+  }) async {
+    final String title = copy.upgradeTitle;
+    final String description = copy.upgradeBody(price);
+    final bool? confirmed = isMobileLayout(context)
+        ? await FluxerConfirmSheet.show(
+            context,
+            title: title,
+            description: description,
+            confirmLabel: copy.upgrade,
+          )
+        : await FluxerConfirmModal.show(
+            context,
+            title: title,
+            description: description,
+            confirmLabel: copy.upgrade,
+            onConfirm: () {},
+          );
+    if (confirmed != true || !mounted) {
+      return;
+    }
+    setState(() => _upgradeLoading = true);
+    final bool upgraded = await upgradeSubscriptionToUltra(
+      ref,
+      billingCycle: billingCycle,
+      failedTitle: copy.upgradeFailedTitle,
+      failedBody: copy.upgradeFailedBody,
+    );
+    if (!mounted) {
+      return;
+    }
+    setState(() => _upgradeLoading = false);
+    if (upgraded) {
+      ref
+          .read(toastProvider.notifier)
+          .show(
+            FluxerToast(
+              message: copy.upgraded,
+              variant: FluxerToastVariant.success,
+            ),
+          );
     }
   }
 

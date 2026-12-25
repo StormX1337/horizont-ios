@@ -1,12 +1,16 @@
+import 'package:dio/dio.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:fluxer_app/core/api/fluxer_client_provider.dart';
+import 'package:fluxer_app/core/premium/current_user_entitlements_provider.dart';
+import 'package:fluxer_app/core/router/shell_navigator_keys.dart';
 import 'package:fluxer_app/core/theme/fluxer_layout_theme.dart';
 import 'package:fluxer_app/core/theme/fluxer_text_theme.dart';
 import 'package:fluxer_app/core/theme/fluxer_theme.dart';
 import 'package:fluxer_app/core/theme/themes/dark.dart';
 import 'package:fluxer_app/features/settings/domain/ultra_prices.dart';
+import 'package:fluxer_app/features/settings/presentation/widgets/premium/store/tier_table.dart';
 import 'package:fluxer_app/features/settings/presentation/widgets/premium/store/ultra_plans.dart';
 import 'package:fluxer_app/features/settings/presentation/widgets/user_plutonium_settings.dart';
 import 'package:fluxer_app/features/settings/providers/commerce/premium_settings_state_provider.dart';
@@ -105,12 +109,63 @@ class _PrivateUser extends CurrentUserPrivateRead {
 }
 
 class _Premium extends PremiumSettingsState {
+  _Premium({this.tier, this.pending = false, this.currency = 'EUR'});
+
+  /// Tier of the running subscription, or null without one.
+  final String? tier;
+  final bool pending;
+  final String currency;
+
   @override
-  Future<PremiumStateResponse?> build() async =>
+  Future<void> refresh({String? countryCode, bool silent = false}) async {}
+
+  @override
+  Future<PremiumStateResponse?> build() async {
+    // Other providers may only change once this one has been built.
+    await Future<void>.value();
+    final PremiumStateResponse state = _state();
+    ref
+        .read(currentUserEntitlementsProvider(kTestAccountUserId).notifier)
+        .applyPremiumState(state);
+    return state;
+  }
+
+  PremiumStateResponse _state() =>
       PremiumStateResponse.fromJson(<String, Object?>{
-        'actual': <String, Object?>{},
-        'effective': <String, Object?>{'self_hosted': true},
-        'billing': <String, Object?>{},
+        'actual': tier == null
+            ? <String, Object?>{}
+            : <String, Object?>{
+                'premium_type': 1,
+                'premium_until': '2099-01-25T00:00:00.000Z',
+                'premium_billing_cycle': 'monthly',
+                'has_active_paid_premium': true,
+                'has_ever_purchased': true,
+              },
+        'effective': <String, Object?>{
+          'self_hosted': true,
+          if (tier != null) ...<String, Object?>{
+            'is_premium': true,
+            'premium_type': 1,
+          },
+        },
+        'billing': tier == null
+            ? <String, Object?>{}
+            : <String, Object?>{
+                'current_subscription_price': <String, Object?>{
+                  'price_id': 'price_now',
+                  'amount_minor': 299,
+                  'currency': currency,
+                  'billing_cycle': 'monthly',
+                  'tier': tier,
+                },
+                'pending_subscription_change': pending
+                    ? <String, Object?>{'schedule_id': 'sched'}
+                    : null,
+                'subscription': <String, Object?>{
+                  'id': 'sub',
+                  'status': 'active',
+                },
+              },
         'pricing': <String, Object?>{
           'country_code': 'DE',
           'localized': <String, Object?>{
@@ -123,7 +178,7 @@ class _Premium extends PremiumSettingsState {
             'yearly_amount_minor': 2999,
           },
         },
-        'subscription_provider': null,
+        'subscription_provider': tier == null ? null : 'stripe',
       });
 }
 
@@ -140,6 +195,34 @@ class _Billing implements BillingApi {
 
   @override
   dynamic noSuchMethod(Invocation invocation) => super.noSuchMethod(invocation);
+}
+
+class _Server implements HttpClientAdapter {
+  _Server({this.declined = false});
+
+  final bool declined;
+  final List<(String, Object?)> requests = <(String, Object?)>[];
+
+  @override
+  Future<ResponseBody> fetch(
+    RequestOptions options,
+    Stream<Uint8List>? requestStream,
+    Future<void>? cancelFuture,
+  ) async {
+    if (options.method == 'POST') {
+      requests.add((options.path, options.data));
+    }
+    return ResponseBody.fromString(
+      declined ? '{"code":"STRIPE_ERROR","message":"Card declined."}' : '{}',
+      declined ? 400 : 200,
+      headers: <String, List<String>>{
+        Headers.contentTypeHeader: <String>[Headers.jsonContentType],
+      },
+    );
+  }
+
+  @override
+  void close({bool force = false}) {}
 }
 
 class _Client implements FluxerClient {
@@ -163,6 +246,9 @@ const UltraPrices _ultra = UltraPrices(
 Future<_Billing> _pump(
   WidgetTester tester, {
   UltraPrices? ultra = _ultra,
+  _Premium Function() premium = _Premium.new,
+  _Server? server,
+  Locale locale = const Locale('de'),
 }) async {
   tester.view
     ..physicalSize = const Size(1179, 2556)
@@ -176,8 +262,12 @@ Future<_Billing> _pump(
         instanceRuntimeConfigOverride(),
         fluxerClientProvider.overrideWithValue(_Client(billing)),
         isActiveInstanceOfficialProvider.overrideWithValue(true),
-        premiumSettingsStateProvider.overrideWith(_Premium.new),
-        ultraPricesProvider.overrideWith((Ref ref) async => ultra),
+        premiumSettingsStateProvider.overrideWith(premium),
+        fluxerDioProvider.overrideWithValue(
+          Dio(BaseOptions(baseUrl: 'https://chat.test'))
+            ..httpClientAdapter = server ?? _Server(),
+        ),
+        ultraPricesProvider.overrideWith((Ref ref) => ultra),
         userSettingsViewModelProvider.overrideWith(() => _User(verified: true)),
         currentUserPrivateReadProvider(
           kTestAccountUserId,
@@ -185,7 +275,8 @@ Future<_Billing> _pump(
       ],
       child: MaterialApp(
         debugShowCheckedModeBanner: false,
-        locale: const Locale('de'),
+        navigatorKey: rootNavigatorKey,
+        locale: locale,
         localizationsDelegates: fluxerLocalizationsDelegates,
         supportedLocales: FluxerLocalizations.supportedLocales,
         theme: buildFluxerTheme(
@@ -237,11 +328,99 @@ void main() {
     expect(billing.prices, ['price_ultra_yearly']);
   });
 
+  testWidgets('compares the plans for everyone', (WidgetTester tester) async {
+    await _pump(tester);
+    expect(find.byType(PremiumStoreTierTable), findsOneWidget);
+    expect(find.text('25 MB'), findsOneWidget);
+    expect(find.text('1 GB'), findsOneWidget);
+    expect(find.text('6.000'), findsOneWidget);
+    expect(find.text('Dein Plan'), findsOneWidget);
+    expect(find.text('Upgrade auf Ultra'), findsNothing);
+  });
+
+  testWidgets('moves a Premium member up to Ultra', (
+    WidgetTester tester,
+  ) async {
+    final _Server server = _Server();
+    final _Billing billing = await _pump(
+      tester,
+      premium: () => _Premium(tier: 'plus'),
+      server: server,
+    );
+    expect(find.byType(PremiumStoreTierTable), findsOneWidget);
+    expect(find.byType(PremiumStoreUltraPlans), findsNothing);
+    final Finder upgrade = find.text('Upgrade auf Ultra');
+    expect(upgrade, findsOneWidget);
+    await tester.ensureVisible(upgrade);
+    await tester.pump(const Duration(milliseconds: 300));
+    await tester.tap(upgrade);
+    for (int i = 0; i < 5; i++) {
+      await tester.pump(const Duration(milliseconds: 300));
+    }
+    expect(find.text('Upgrade auf Premium Ultra?'), findsOneWidget);
+    expect(find.textContaining('nur die Differenz'), findsOneWidget);
+    expect(server.requests, isEmpty);
+    await tester.tap(find.text('Upgrade auf Ultra').last);
+    await tester.pump();
+    await tester.pump(const Duration(milliseconds: 600));
+    await tester.pump(const Duration(milliseconds: 600));
+    expect(server.requests, hasLength(1));
+    expect(server.requests.single.$1, '/premium/change-subscription');
+    expect(server.requests.single.$2, <String, Object?>{
+      'billing_cycle': 'monthly',
+      'tier': 'ultra',
+      'effective_at': 'now',
+    });
+    expect(billing.prices, isEmpty);
+    await tester.pump(const Duration(seconds: 10));
+  });
+
+  testWidgets('shows why an upgrade failed', (WidgetTester tester) async {
+    await _pump(
+      tester,
+      premium: () => _Premium(tier: 'plus'),
+      server: _Server(declined: true),
+    );
+    final Finder upgrade = find.text('Upgrade auf Ultra');
+    await tester.ensureVisible(upgrade);
+    await tester.pump(const Duration(milliseconds: 300));
+    await tester.tap(upgrade);
+    for (int i = 0; i < 5; i++) {
+      await tester.pump(const Duration(milliseconds: 300));
+    }
+    await tester.tap(find.text('Upgrade auf Ultra').last);
+    for (int i = 0; i < 5; i++) {
+      await tester.pump(const Duration(milliseconds: 300));
+    }
+    expect(find.text('Upgrade nicht möglich'), findsOneWidget);
+    expect(find.text('Card declined.'), findsOneWidget);
+  });
+
+  testWidgets('offers an Ultra member no upgrade', (WidgetTester tester) async {
+    await _pump(tester, premium: () => _Premium(tier: 'ultra'));
+    expect(find.byType(PremiumStoreTierTable), findsOneWidget);
+    expect(find.text('Upgrade auf Ultra'), findsNothing);
+    expect(find.text('Du hast Premium Ultra.'), findsOneWidget);
+  });
+
+  testWidgets('offers no upgrade the server would refuse', (
+    WidgetTester tester,
+  ) async {
+    await _pump(tester, premium: () => _Premium(tier: 'plus', pending: true));
+    expect(find.text('Upgrade auf Ultra'), findsNothing);
+    await _pump(
+      tester,
+      premium: () => _Premium(tier: 'plus', currency: 'USD'),
+    );
+    expect(find.text('Upgrade auf Ultra'), findsNothing);
+  });
+
   testWidgets('leaves Ultra out when the server does not sell it', (
     WidgetTester tester,
   ) async {
     await _pump(tester, ultra: null);
     expect(find.byType(PremiumStoreUltraPlans), findsNothing);
+    expect(find.byType(PremiumStoreTierTable), findsNothing);
     expect(find.textContaining('29,99'), findsWidgets);
   });
 }

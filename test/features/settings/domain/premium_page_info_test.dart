@@ -148,6 +148,37 @@ void main() {
     );
   });
 
+  test('reads the Ultra tier, or its defaults without a server rule', () {
+    expect(_info(null).limits.ultra(LimitKeys.maxMessageLength), 6000);
+    final PremiumTierLimits limits = _info(
+      _wellKnown(
+        rules: const <WellKnownFluxerResponseLimitsRules>[
+          WellKnownFluxerResponseLimitsRules(
+            id: 'ultra',
+            filters: WellKnownFluxerResponseLimitsRulesFilters(
+              traits: <String>['premium', 'ultra'],
+            ),
+            overrides: <String, num>{'max_message_length': 7000},
+          ),
+          WellKnownFluxerResponseLimitsRules(
+            id: 'premium',
+            filters: WellKnownFluxerResponseLimitsRulesFilters(
+              traits: <String>['premium'],
+            ),
+            overrides: <String, num>{'max_message_length': 5000},
+          ),
+          WellKnownFluxerResponseLimitsRules(
+            id: 'default',
+            overrides: <String, num>{'max_message_length': 3000},
+          ),
+        ],
+      ),
+    ).limits;
+    expect(limits.free(LimitKeys.maxMessageLength), 3000);
+    expect(limits.premium(LimitKeys.maxMessageLength), 5000);
+    expect(limits.ultra(LimitKeys.maxMessageLength), 7000);
+  });
+
   test('reads the free and premium tiers from the instance limits', () {
     final PremiumTierLimits limits = _info(
       _wellKnown(
